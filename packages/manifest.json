@@ -21,7 +21,7 @@
       ],
       "file": "egfx-0.1.0.tar",
       "size": 1320960,
-      "sha256": "7c988af913de607cfb26c1df22258f360cf6d186f4355e220ca716160f757b43"
+      "sha256": "4fa2a9c4f5d856543ceab9ccdb1166d48a217c4d4b863161e433a167d4037d90"
     },
     {
       "name": "egfx-arcade",
@@ -56,8 +56,8 @@
         "gpu"
       ],
       "file": "egfx-arcade-0.1.0.tar",
-      "size": 901120,
-      "sha256": "c3c414984491d53b46d45434d7606567a85c04f8485427839cdc4a4b77547824"
+      "size": 4331520,
+      "sha256": "16ca812d11a6d166be76e24f8bf9261d2cc7482d65c4cefdb8be43c425ae1660"
     },
     {
       "name": "egfx-audio",
@@ -76,13 +76,13 @@
         "audio"
       ],
       "file": "egfx-audio-0.1.0.tar",
-      "size": 122880,
-      "sha256": "de0d78671c795d153b4a8b56375e34eee5a74b8f3ed222f2dc05238618822e48"
+      "size": 337920,
+      "sha256": "ddab90fd5cd0c18fd453018f1eeb06c47a9329396482e64c5891439a40a2260d"
     },
     {
       "name": "egfx-bevy",
       "version": "0.1.0",
-      "summary": "Zero-copy Bevy 0.15 ECS 3D host for Emacs",
+      "summary": "Prism Orbit 3D Bevy 0.15 ECS game & live Emacs ECS editor",
       "requirements": [
         [
           "emacs",
@@ -95,6 +95,10 @@
         [
           "egfx-wgpu",
           "0.1.0"
+        ],
+        [
+          "egfx-game",
+          "0.1.0"
         ]
       ],
       "url": "https://github.com/emacs-gfx/egfx-games",
@@ -104,8 +108,8 @@
         "gpu"
       ],
       "file": "egfx-bevy-0.1.0.tar",
-      "size": 143360,
-      "sha256": "5643460fd48c2bbf8235d3829d983857ff2f189f87792b862c2208c4a031d687"
+      "size": 245760,
+      "sha256": "5c9d3788fbcab767f5e881edf14d7851d7a4348376c461397f482c0f7e71a9ad"
     },
     {
       "name": "egfx-browser",
@@ -129,7 +133,7 @@
       ],
       "file": "egfx-browser-0.6.0.tar",
       "size": 1628160,
-      "sha256": "512c4a8ee47bfedfe77b1e27c756979355d276b3bea1ddfbefb7a6260266ab5f"
+      "sha256": "590e7017e5daf65fc25b8488419ba84a8be4c9620170c6f2274c58457623b06e"
     },
     {
       "name": "egfx-doom",
@@ -156,8 +160,8 @@
         "gpu"
       ],
       "file": "egfx-doom-0.1.0.tar",
-      "size": 1822720,
-      "sha256": "223549730873d917b1f185f56142a2f3a437e8e206182bfa6129f03f19eea6c5"
+      "size": 1863680,
+      "sha256": "3eeaa752006f2a9f5526dc8eeecbbd28f18f9f40b38c403d6f46ef808795deb1"
     },
     {
       "name": "egfx-game",
@@ -188,8 +192,8 @@
         "gpu"
       ],
       "file": "egfx-game-0.1.0.tar",
-      "size": 266240,
-      "sha256": "78c2a2d09502b8142540f17843a9d8111cfae872fab85a97d0c4c057ab52d9ba"
+      "size": 409600,
+      "sha256": "e6bcf7c41b555964f2c2c2bdb388bd039ec3246c63caa62c61f9996f8cd0354c"
     },
     {
       "name": "egfx-retro",
@@ -216,8 +220,8 @@
         "gpu"
       ],
       "file": "egfx-retro-0.1.0.tar",
-      "size": 604160,
-      "sha256": "d646dc69cf473fcb35d0735f28d4f85b3ae75924199780e8371ae7d2a3d8eedf"
+      "size": 675840,
+      "sha256": "732738c6a75a917c265f64c03a5274456d601bf2aef21d9030feb1ef77874051"
     },
     {
       "name": "egfx-wgpu",
@@ -241,8 +245,8 @@
         "tools"
       ],
       "file": "egfx-wgpu-0.1.0.tar",
-      "size": 276480,
-      "sha256": "b007c7d1669d7a81643f188db18e9f744afb9661e7c5061618f1e05f067e5dea"
+      "size": 286720,
+      "sha256": "478117d3cde21e3a9b021f2c3d7a27fa9876e61d4e4a9656632f49a9fc31fff7"
     }
   ]
 }
