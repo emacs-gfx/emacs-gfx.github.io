@@ -1,0 +1,248 @@
+{
+  "schema": 1,
+  "archive_url": "https://emacs-gfx.github.io/packages/",
+  "packages": [
+    {
+      "name": "egfx",
+      "version": "0.1.0",
+      "summary": "Pure-Elisp hardware-accelerated canvas and graphics engine for Emacs",
+      "requirements": [
+        [
+          "emacs",
+          "29.1"
+        ]
+      ],
+      "url": "https://github.com/emacs-gfx/egfx",
+      "keywords": [
+        "multimedia",
+        "graphics",
+        "gpu",
+        "tools"
+      ],
+      "file": "egfx-0.1.0.tar",
+      "size": 1320960,
+      "sha256": "7c988af913de607cfb26c1df22258f360cf6d186f4355e220ca716160f757b43"
+    },
+    {
+      "name": "egfx-arcade",
+      "version": "0.1.0",
+      "summary": "Unified GPU cover-wall game hub & WebGL runner for Emacs",
+      "requirements": [
+        [
+          "emacs",
+          "29.1"
+        ],
+        [
+          "egfx",
+          "0.1.0"
+        ],
+        [
+          "egfx-game",
+          "0.1.0"
+        ],
+        [
+          "egfx-retro",
+          "0.1.0"
+        ],
+        [
+          "egfx-doom",
+          "0.1.0"
+        ]
+      ],
+      "url": "https://github.com/emacs-gfx/egfx-games",
+      "keywords": [
+        "games",
+        "multimedia",
+        "gpu"
+      ],
+      "file": "egfx-arcade-0.1.0.tar",
+      "size": 901120,
+      "sha256": "c3c414984491d53b46d45434d7606567a85c04f8485427839cdc4a4b77547824"
+    },
+    {
+      "name": "egfx-audio",
+      "version": "0.1.0",
+      "summary": "Shared zero-dependency native game audio library for Emacs",
+      "requirements": [
+        [
+          "emacs",
+          "29.1"
+        ]
+      ],
+      "url": "https://github.com/emacs-gfx/egfx-audio",
+      "keywords": [
+        "multimedia",
+        "games",
+        "audio"
+      ],
+      "file": "egfx-audio-0.1.0.tar",
+      "size": 122880,
+      "sha256": "de0d78671c795d153b4a8b56375e34eee5a74b8f3ed222f2dc05238618822e48"
+    },
+    {
+      "name": "egfx-bevy",
+      "version": "0.1.0",
+      "summary": "Zero-copy Bevy 0.15 ECS 3D host for Emacs",
+      "requirements": [
+        [
+          "emacs",
+          "29.1"
+        ],
+        [
+          "egfx",
+          "0.1.0"
+        ],
+        [
+          "egfx-wgpu",
+          "0.1.0"
+        ]
+      ],
+      "url": "https://github.com/emacs-gfx/egfx-games",
+      "keywords": [
+        "games",
+        "multimedia",
+        "gpu"
+      ],
+      "file": "egfx-bevy-0.1.0.tar",
+      "size": 143360,
+      "sha256": "5643460fd48c2bbf8235d3829d983857ff2f189f87792b862c2208c4a031d687"
+    },
+    {
+      "name": "egfx-browser",
+      "version": "0.6.0",
+      "summary": "Cross-platform native WebView browser for Emacs",
+      "requirements": [
+        [
+          "emacs",
+          "29.1"
+        ],
+        [
+          "egfx",
+          "0.1.0"
+        ]
+      ],
+      "url": "https://github.com/emacs-gfx/egfx-browser",
+      "keywords": [
+        "hypermedia",
+        "web",
+        "tools"
+      ],
+      "file": "egfx-browser-0.6.0.tar",
+      "size": 1628160,
+      "sha256": "512c4a8ee47bfedfe77b1e27c756979355d276b3bea1ddfbefb7a6260266ab5f"
+    },
+    {
+      "name": "egfx-doom",
+      "version": "0.1.0",
+      "summary": "Hardware-accelerated 3D DOOM / Freedoom FPS host for Emacs",
+      "requirements": [
+        [
+          "emacs",
+          "29.1"
+        ],
+        [
+          "egfx",
+          "0.1.0"
+        ],
+        [
+          "egfx-game",
+          "0.1.0"
+        ]
+      ],
+      "url": "https://github.com/emacs-gfx/egfx-games",
+      "keywords": [
+        "games",
+        "multimedia",
+        "gpu"
+      ],
+      "file": "egfx-doom-0.1.0.tar",
+      "size": 1822720,
+      "sha256": "223549730873d917b1f185f56142a2f3a437e8e206182bfa6129f03f19eea6c5"
+    },
+    {
+      "name": "egfx-game",
+      "version": "0.1.0",
+      "summary": "L1 game common layer, centered popups, IoC keys & 2D engine",
+      "requirements": [
+        [
+          "emacs",
+          "29.1"
+        ],
+        [
+          "egfx",
+          "0.1.0"
+        ],
+        [
+          "egfx-wgpu",
+          "0.1.0"
+        ],
+        [
+          "egfx-audio",
+          "0.1.0"
+        ]
+      ],
+      "url": "https://github.com/emacs-gfx/egfx-games",
+      "keywords": [
+        "games",
+        "multimedia",
+        "gpu"
+      ],
+      "file": "egfx-game-0.1.0.tar",
+      "size": 266240,
+      "sha256": "78c2a2d09502b8142540f17843a9d8111cfae872fab85a97d0c4c057ab52d9ba"
+    },
+    {
+      "name": "egfx-retro",
+      "version": "0.1.0",
+      "summary": "Hardware-accelerated Libretro retro game console for Emacs",
+      "requirements": [
+        [
+          "emacs",
+          "29.1"
+        ],
+        [
+          "egfx",
+          "0.1.0"
+        ],
+        [
+          "egfx-game",
+          "0.1.0"
+        ]
+      ],
+      "url": "https://github.com/emacs-gfx/egfx-games",
+      "keywords": [
+        "games",
+        "multimedia",
+        "gpu"
+      ],
+      "file": "egfx-retro-0.1.0.tar",
+      "size": 604160,
+      "sha256": "d646dc69cf473fcb35d0735f28d4f85b3ae75924199780e8371ae7d2a3d8eedf"
+    },
+    {
+      "name": "egfx-wgpu",
+      "version": "0.1.0",
+      "summary": "Zero-copy Rust wgpu direct-GPU & WGSL bridge for Emacs",
+      "requirements": [
+        [
+          "emacs",
+          "29.1"
+        ],
+        [
+          "egfx",
+          "0.1.0"
+        ]
+      ],
+      "url": "https://github.com/emacs-gfx/egfx-wgpu",
+      "keywords": [
+        "multimedia",
+        "graphics",
+        "gpu",
+        "tools"
+      ],
+      "file": "egfx-wgpu-0.1.0.tar",
+      "size": 276480,
+      "sha256": "b007c7d1669d7a81643f188db18e9f744afb9661e7c5061618f1e05f067e5dea"
+    }
+  ]
+}
