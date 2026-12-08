@@ -21,7 +21,7 @@
       ],
       "file": "egfx-0.1.0.tar",
       "size": 1382400,
-      "sha256": "f4776701c7d2b91c4219435d8ccda6ef484db1a1ac8f9df52785ab2a23182f07"
+      "sha256": "55c685598b286d87c484f1af761d69e6a5a83a10122225a9ef27f5a83aca93a9"
     },
     {
       "name": "egfx-arcade",
@@ -109,7 +109,7 @@
       ],
       "file": "egfx-bevy-0.1.0.tar",
       "size": 245760,
-      "sha256": "37a7f2dda34d58bc0cc4e049b0e8b4a49525f4e905ded771b2bf03dd5380d408"
+      "sha256": "20a84d08f309af63b678b69091b9324a12d1abc3665cbbbb96f3822c5a595611"
     },
     {
       "name": "egfx-browser",
@@ -132,8 +132,8 @@
         "tools"
       ],
       "file": "egfx-browser-0.6.0.tar",
-      "size": 1771520,
-      "sha256": "6ff2088f3986df81b9dc1f851e2079bdd0ec2d29b9e414d91f580ac09e672961"
+      "size": 1802240,
+      "sha256": "494a4e565041f692449e729e63c12090fcd55dd708facc27b78abe06c10f3a6f"
     },
     {
       "name": "egfx-doom",
@@ -246,7 +246,7 @@
       ],
       "file": "egfx-wgpu-0.1.0.tar",
       "size": 296960,
-      "sha256": "46c9c3b8986bf7a9a622d551f721e50b90621f7665e264cfe769d1f088675aae"
+      "sha256": "ec681c49a056d020b8f792b107f1dea9cdd5fe2cc54257e18ba920c406be6835"
     }
   ]
 }
