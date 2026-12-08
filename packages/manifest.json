@@ -132,8 +132,8 @@
         "tools"
       ],
       "file": "egfx-browser-0.6.0.tar",
-      "size": 1802240,
-      "sha256": "494a4e565041f692449e729e63c12090fcd55dd708facc27b78abe06c10f3a6f"
+      "size": 1873920,
+      "sha256": "479d517a0db8b278e760665de1f1d6b7d6f3b859e52063ff23df134ee3f86610"
     },
     {
       "name": "egfx-doom",
