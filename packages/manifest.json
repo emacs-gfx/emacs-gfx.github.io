@@ -20,8 +20,8 @@
         "tools"
       ],
       "file": "egfx-0.1.0.tar",
-      "size": 1320960,
-      "sha256": "bdd1ee556d83b373060736bfe15e792966f2c83aa8e6b9a75f08a1dfe13e1c0c"
+      "size": 1341440,
+      "sha256": "b545b8542ccf65994d9b165adbbfdbfa83616c5564c6c66fc3b7a6174bb7eb12"
     },
     {
       "name": "egfx-arcade",
@@ -77,7 +77,7 @@
       ],
       "file": "egfx-audio-0.1.0.tar",
       "size": 337920,
-      "sha256": "fef43b4e02732ba94dadf587b9010c52f6d4e37f5f2c86dccd7954502437045b"
+      "sha256": "073f8d85eebe5d8df4639dcce779053a37e9433c2067d42b3cd0201d3267bd59"
     },
     {
       "name": "egfx-bevy",
@@ -109,7 +109,7 @@
       ],
       "file": "egfx-bevy-0.1.0.tar",
       "size": 245760,
-      "sha256": "b14695bbc8d271481a0be219f799999254be1a54e2d5dba452d2e0a69bd1ffd7"
+      "sha256": "47f1184b8660b4fa177878a7166ad434b2c2b4bbad46251e24e62532874b3151"
     },
     {
       "name": "egfx-browser",
@@ -132,8 +132,8 @@
         "tools"
       ],
       "file": "egfx-browser-0.6.0.tar",
-      "size": 1628160,
-      "sha256": "50b9a8209451d4f0cffda3c3943ef955cd03d8b86b7591dbd0a5c0a9a7b60410"
+      "size": 1761280,
+      "sha256": "f755709379320402bb895d95ff58a66ef205ecff8a6b285d5681b7f845061a7c"
     },
     {
       "name": "egfx-doom",
@@ -161,7 +161,7 @@
       ],
       "file": "egfx-doom-0.1.0.tar",
       "size": 1873920,
-      "sha256": "ad1e7dd3b21ee715685f6c53554acc6b97f02798559f986d501dfd570292bc3b"
+      "sha256": "0f2ad2f95b02d5cf8c5a5acf384b6c144b574b18ca3af8a19516c5cb838d5551"
     },
     {
       "name": "egfx-game",
@@ -221,7 +221,7 @@
       ],
       "file": "egfx-retro-0.1.0.tar",
       "size": 686080,
-      "sha256": "6fb86dad395efb3b84ad31ea0f08d0893d52575d5ccd7db889d103aa42a830c6"
+      "sha256": "0736bf8da84c78617c117823cbe0e1626616e4d314d76417f25b3eb67f7570cf"
     },
     {
       "name": "egfx-wgpu",
@@ -246,7 +246,7 @@
       ],
       "file": "egfx-wgpu-0.1.0.tar",
       "size": 296960,
-      "sha256": "869af7d475e0b46ec0acd2f2ef37b50f249b19a2b78fea7cffa82aa43b8a26f6"
+      "sha256": "9b1384b2a80145efc595f1c27c5a768dbed504ef1a02491e9153df5ce3e877c3"
     }
   ]
 }
