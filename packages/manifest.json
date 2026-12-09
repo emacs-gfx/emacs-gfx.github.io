@@ -4,7 +4,7 @@
   "packages": [
     {
       "name": "egfx",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "summary": "Pure-Elisp hardware-accelerated canvas and graphics engine for Emacs",
       "requirements": [
         [
@@ -13,15 +13,35 @@
         ]
       ],
       "url": "https://github.com/emacs-gfx/egfx",
+      "repo": "emacs-gfx/egfx",
+      "group": "framework",
+      "relpath": "packages/egfx",
       "keywords": [
         "multimedia",
         "graphics",
         "gpu",
         "tools"
       ],
-      "file": "egfx-0.1.0.tar",
-      "size": 1392640,
-      "sha256": "2d9cefe94b7cf9570b21803f97e8db7695e75d2214ee0f74eb5447904f415717"
+      "file": "egfx-0.1.1.tar",
+      "files": 66,
+      "size": 1402880,
+      "sha256": "cdb764e8f8b50e8737a4eb5ea7238cb12992d5a27aa5690e485e20bb95ad11a0",
+      "commit": "7522dd730c2644f228df929c5b22745d89b54c54",
+      "updated": "2026-12-09T08:50:28+08:00",
+      "native_modules": [
+        {
+          "name": "egfx-core",
+          "version": "3",
+          "description": "Cross-platform GPU compositor microkernel + GPU-less native child-view containers, 2D SDF vector, image decoding, and native text shaping (CoreText/ImageIO, dlopen Pango/GdkPixbuf, DirectWrite/WIC).",
+          "platforms": [
+            "darwin-arm64",
+            "darwin-x86_64",
+            "linux-arm64",
+            "linux-x86_64",
+            "windows-x86_64"
+          ]
+        }
+      ]
     },
     {
       "name": "egfx-arcade",
@@ -50,14 +70,21 @@
         ]
       ],
       "url": "https://github.com/emacs-gfx/egfx-games",
+      "repo": "emacs-gfx/egfx-games",
+      "group": "games",
+      "relpath": "games/egfx-arcade",
       "keywords": [
         "games",
         "multimedia",
         "gpu"
       ],
       "file": "egfx-arcade-0.1.0.tar",
+      "files": 33,
       "size": 4331520,
-      "sha256": "16ca812d11a6d166be76e24f8bf9261d2cc7482d65c4cefdb8be43c425ae1660"
+      "sha256": "16ca812d11a6d166be76e24f8bf9261d2cc7482d65c4cefdb8be43c425ae1660",
+      "commit": "303b9f45182001bc9fb4e7edc6f23c23c8bd25ba",
+      "updated": "2026-12-06T16:14:03+08:00",
+      "native_modules": []
     },
     {
       "name": "egfx-audio",
@@ -70,14 +97,34 @@
         ]
       ],
       "url": "https://github.com/emacs-gfx/egfx-audio",
+      "repo": "emacs-gfx/egfx-audio",
+      "group": "framework",
+      "relpath": "packages/egfx-audio",
       "keywords": [
         "multimedia",
         "games",
         "audio"
       ],
       "file": "egfx-audio-0.1.0.tar",
+      "files": 12,
       "size": 337920,
-      "sha256": "bb6fa6475f38bc03d5b4548d813e3bf93aef30177ba603baa08374a93c3dcef3"
+      "sha256": "bb6fa6475f38bc03d5b4548d813e3bf93aef30177ba603baa08374a93c3dcef3",
+      "commit": "d36cff0c383b1a90bbb9b6f541ff7f6f90ebf958",
+      "updated": "2026-12-08T23:38:19+08:00",
+      "native_modules": [
+        {
+          "name": "egfx-audio-native",
+          "version": "1",
+          "description": "Zero-dependency OS-native low-latency streaming PCM & 32-voice BGM/SFX audio mixer (CoreAudio, WinMM waveOut, dlopen PulseAudio).",
+          "platforms": [
+            "darwin-arm64",
+            "darwin-x86_64",
+            "linux-arm64",
+            "linux-x86_64",
+            "windows-x86_64"
+          ]
+        }
+      ]
     },
     {
       "name": "egfx-bevy",
@@ -102,18 +149,38 @@
         ]
       ],
       "url": "https://github.com/emacs-gfx/egfx-games",
+      "repo": "emacs-gfx/egfx-games",
+      "group": "games",
+      "relpath": "games/egfx-bevy",
       "keywords": [
         "games",
         "multimedia",
         "gpu"
       ],
       "file": "egfx-bevy-0.1.0.tar",
+      "files": 11,
       "size": 245760,
-      "sha256": "35ac0488124fa1f40364013747426cd9aae79a31d6626d0f746644c3ed279fb6"
+      "sha256": "35ac0488124fa1f40364013747426cd9aae79a31d6626d0f746644c3ed279fb6",
+      "commit": "ae18166a729c8f04c4ca65b05555b38d0e90de0f",
+      "updated": "2026-12-09T00:41:39+08:00",
+      "native_modules": [
+        {
+          "name": "egfx-bevy-native",
+          "version": "1",
+          "description": "Zero-copy Bevy 0.15 ECS 3D host prototype mounted on egfx via egfx-wgpu-core.",
+          "platforms": [
+            "darwin-arm64",
+            "darwin-x86_64",
+            "linux-arm64",
+            "linux-x86_64",
+            "windows-x86_64"
+          ]
+        }
+      ]
     },
     {
       "name": "egfx-browser",
-      "version": "0.6.0",
+      "version": "0.6.1",
       "summary": "Cross-platform native WebView browser for Emacs",
       "requirements": [
         [
@@ -122,18 +189,38 @@
         ],
         [
           "egfx",
-          "0.1.0"
+          "0.1.1"
         ]
       ],
       "url": "https://github.com/emacs-gfx/egfx-browser",
+      "repo": "emacs-gfx/egfx-browser",
+      "group": "applications",
+      "relpath": "apps/egfx-browser",
       "keywords": [
         "hypermedia",
         "web",
         "tools"
       ],
-      "file": "egfx-browser-0.6.0.tar",
+      "file": "egfx-browser-0.6.1.tar",
+      "files": 40,
       "size": 1996800,
-      "sha256": "4ac7e4c6729ad51d67d2937f0d028431a0c6ae585d2cdaab17e053265d7a28c1"
+      "sha256": "267a3d21daca259d29ad0fcc541c859d339fe7fd1506507c3fd45413417ebfb8",
+      "commit": "7522dd730c2644f228df929c5b22745d89b54c54",
+      "updated": "2026-12-09T08:50:28+08:00",
+      "native_modules": [
+        {
+          "name": "egfx-browser-webview",
+          "version": "2",
+          "description": "Cross-platform native OS WebView provider for egfx-browser (macOS WKWebView, Linux dlopen WebKitGTK, Windows Edge WebView2).",
+          "platforms": [
+            "darwin-arm64",
+            "darwin-x86_64",
+            "linux-arm64",
+            "linux-x86_64",
+            "windows-x86_64"
+          ]
+        }
+      ]
     },
     {
       "name": "egfx-doom",
@@ -154,14 +241,34 @@
         ]
       ],
       "url": "https://github.com/emacs-gfx/egfx-games",
+      "repo": "emacs-gfx/egfx-games",
+      "group": "games",
+      "relpath": "games/egfx-doom",
       "keywords": [
         "games",
         "multimedia",
         "gpu"
       ],
       "file": "egfx-doom-0.1.0.tar",
+      "files": 191,
       "size": 1873920,
-      "sha256": "0f2ad2f95b02d5cf8c5a5acf384b6c144b574b18ca3af8a19516c5cb838d5551"
+      "sha256": "0f2ad2f95b02d5cf8c5a5acf384b6c144b574b18ca3af8a19516c5cb838d5551",
+      "commit": "631c9922ee815b49de00e272fb71384e34672f0f",
+      "updated": "2026-12-07T21:17:01+08:00",
+      "native_modules": [
+        {
+          "name": "egfx-doom-native",
+          "version": "1",
+          "description": "Native 3D DOOM / Freedoom FPS provider over egfx ABI v3 with Pointer Lock, Gamepad, and DMX digital SFX.",
+          "platforms": [
+            "darwin-arm64",
+            "darwin-x86_64",
+            "linux-arm64",
+            "linux-x86_64",
+            "windows-x86_64"
+          ]
+        }
+      ]
     },
     {
       "name": "egfx-game",
@@ -186,14 +293,21 @@
         ]
       ],
       "url": "https://github.com/emacs-gfx/egfx-games",
+      "repo": "emacs-gfx/egfx-games",
+      "group": "games",
+      "relpath": "games/egfx-game",
       "keywords": [
         "games",
         "multimedia",
         "gpu"
       ],
       "file": "egfx-game-0.1.0.tar",
+      "files": 25,
       "size": 409600,
-      "sha256": "e6bcf7c41b555964f2c2c2bdb388bd039ec3246c63caa62c61f9996f8cd0354c"
+      "sha256": "e6bcf7c41b555964f2c2c2bdb388bd039ec3246c63caa62c61f9996f8cd0354c",
+      "commit": "303b9f45182001bc9fb4e7edc6f23c23c8bd25ba",
+      "updated": "2026-12-06T16:14:03+08:00",
+      "native_modules": []
     },
     {
       "name": "egfx-retro",
@@ -214,14 +328,34 @@
         ]
       ],
       "url": "https://github.com/emacs-gfx/egfx-games",
+      "repo": "emacs-gfx/egfx-games",
+      "group": "games",
+      "relpath": "games/egfx-retro",
       "keywords": [
         "games",
         "multimedia",
         "gpu"
       ],
       "file": "egfx-retro-0.1.0.tar",
+      "files": 14,
       "size": 686080,
-      "sha256": "0736bf8da84c78617c117823cbe0e1626616e4d314d76417f25b3eb67f7570cf"
+      "sha256": "0736bf8da84c78617c117823cbe0e1626616e4d314d76417f25b3eb67f7570cf",
+      "commit": "631c9922ee815b49de00e272fb71384e34672f0f",
+      "updated": "2026-12-07T21:17:01+08:00",
+      "native_modules": [
+        {
+          "name": "egfx-retro-native",
+          "version": "1",
+          "description": "Libretro console host dynamic module with 4-port Gamepad, rewind ring buffer, and shared egfx-audio sink.",
+          "platforms": [
+            "darwin-arm64",
+            "darwin-x86_64",
+            "linux-arm64",
+            "linux-x86_64",
+            "windows-x86_64"
+          ]
+        }
+      ]
     },
     {
       "name": "egfx-wgpu",
@@ -238,6 +372,9 @@
         ]
       ],
       "url": "https://github.com/emacs-gfx/egfx-wgpu",
+      "repo": "emacs-gfx/egfx-wgpu",
+      "group": "framework",
+      "relpath": "packages/egfx-wgpu",
       "keywords": [
         "multimedia",
         "graphics",
@@ -245,8 +382,25 @@
         "tools"
       ],
       "file": "egfx-wgpu-0.1.0.tar",
+      "files": 19,
       "size": 296960,
-      "sha256": "b7b4c06c4068d823d129662096ba8b4062bb96b97992546791e6fae1e16d6f62"
+      "sha256": "b7b4c06c4068d823d129662096ba8b4062bb96b97992546791e6fae1e16d6f62",
+      "commit": "ae18166a729c8f04c4ca65b05555b38d0e90de0f",
+      "updated": "2026-12-09T00:41:39+08:00",
+      "native_modules": [
+        {
+          "name": "egfx-wgpu-native",
+          "version": "2",
+          "description": "Zero-copy Rust wgpu 2.0 direct-GPU provider (WGSL hot-reload, PNG textures, 2D sprite batch, 3D depth mesh, CRT/Bloom post-fx).",
+          "platforms": [
+            "darwin-arm64",
+            "darwin-x86_64",
+            "linux-arm64",
+            "linux-x86_64",
+            "windows-x86_64"
+          ]
+        }
+      ]
     }
   ]
 }

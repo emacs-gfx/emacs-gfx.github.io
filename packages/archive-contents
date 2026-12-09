@@ -1,9 +1,9 @@
 (1
- (egfx . [(0 1 0) ((emacs (29 1))) "Pure-Elisp hardware-accelerated canvas and graphics engine for Emacs" tar ((:url . "https://github.com/emacs-gfx/egfx") (:keywords "multimedia" "graphics" "gpu" "tools"))])
+ (egfx . [(0 1 1) ((emacs (29 1))) "Pure-Elisp hardware-accelerated canvas and graphics engine for Emacs" tar ((:url . "https://github.com/emacs-gfx/egfx") (:keywords "multimedia" "graphics" "gpu" "tools"))])
  (egfx-arcade . [(0 1 0) ((emacs (29 1)) (egfx (0 1 0)) (egfx-game (0 1 0)) (egfx-retro (0 1 0)) (egfx-doom (0 1 0))) "Unified GPU cover-wall game hub & WebGL runner for Emacs" tar ((:url . "https://github.com/emacs-gfx/egfx-games") (:keywords "games" "multimedia" "gpu"))])
  (egfx-audio . [(0 1 0) ((emacs (29 1))) "Shared zero-dependency native game audio library for Emacs" tar ((:url . "https://github.com/emacs-gfx/egfx-audio") (:keywords "multimedia" "games" "audio"))])
  (egfx-bevy . [(0 1 0) ((emacs (29 1)) (egfx (0 1 0)) (egfx-wgpu (0 1 0)) (egfx-game (0 1 0))) "Prism Orbit 3D Bevy 0.15 ECS game & live Emacs ECS editor" tar ((:url . "https://github.com/emacs-gfx/egfx-games") (:keywords "games" "multimedia" "gpu"))])
- (egfx-browser . [(0 6 0) ((emacs (29 1)) (egfx (0 1 0))) "Cross-platform native WebView browser for Emacs" tar ((:url . "https://github.com/emacs-gfx/egfx-browser") (:keywords "hypermedia" "web" "tools"))])
+ (egfx-browser . [(0 6 1) ((emacs (29 1)) (egfx (0 1 1))) "Cross-platform native WebView browser for Emacs" tar ((:url . "https://github.com/emacs-gfx/egfx-browser") (:keywords "hypermedia" "web" "tools"))])
  (egfx-doom . [(0 1 0) ((emacs (29 1)) (egfx (0 1 0)) (egfx-game (0 1 0))) "Hardware-accelerated 3D DOOM / Freedoom FPS host for Emacs" tar ((:url . "https://github.com/emacs-gfx/egfx-games") (:keywords "games" "multimedia" "gpu"))])
  (egfx-game . [(0 1 0) ((emacs (29 1)) (egfx (0 1 0)) (egfx-wgpu (0 1 0)) (egfx-audio (0 1 0))) "L1 game common layer, centered popups, IoC keys & 2D engine" tar ((:url . "https://github.com/emacs-gfx/egfx-games") (:keywords "games" "multimedia" "gpu"))])
  (egfx-retro . [(0 1 0) ((emacs (29 1)) (egfx (0 1 0)) (egfx-game (0 1 0))) "Hardware-accelerated Libretro retro game console for Emacs" tar ((:url . "https://github.com/emacs-gfx/egfx-games") (:keywords "games" "multimedia" "gpu"))])
