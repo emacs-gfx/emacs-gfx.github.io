@@ -4,7 +4,7 @@
   "packages": [
     {
       "name": "egfx",
-      "version": "0.1.3",
+      "version": "0.1.4",
       "summary": "Pure-Elisp hardware-accelerated canvas and graphics engine for Emacs",
       "requirements": [
         [
@@ -22,12 +22,12 @@
         "gpu",
         "tools"
       ],
-      "file": "egfx-0.1.3.tar",
+      "file": "egfx-0.1.4.tar",
       "files": 66,
-      "size": 1402880,
-      "sha256": "40037dfbaf86f1081ff813d84ca9022dc3de274417e000d41bfa26666fc7e316",
-      "commit": "8b4106fb2d46107797b47ef977060eec70aaa2ee",
-      "updated": "2026-12-09T09:59:44+08:00",
+      "size": 1413120,
+      "sha256": "82d6ab2ac39461e1fc9df93cbe5b02b97be9b644855fb5427ab7ab49aec6f5af",
+      "commit": "1c9c8d679c1ed985de9b0217f365b00e4bd84909",
+      "updated": "2026-12-09T16:31:00+08:00",
       "native_modules": [
         {
           "name": "egfx-core",
@@ -45,7 +45,7 @@
     },
     {
       "name": "egfx-arcade",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "summary": "Unified GPU cover-wall game hub & WebGL runner for Emacs",
       "requirements": [
         [
@@ -54,7 +54,7 @@
         ],
         [
           "egfx",
-          "0.1.0"
+          "0.1.4"
         ],
         [
           "egfx-game",
@@ -67,6 +67,10 @@
         [
           "egfx-doom",
           "0.1.0"
+        ],
+        [
+          "egfx-tyrian",
+          "0.1.0"
         ]
       ],
       "url": "https://github.com/emacs-gfx/egfx-games",
@@ -78,12 +82,12 @@
         "multimedia",
         "gpu"
       ],
-      "file": "egfx-arcade-0.1.0.tar",
-      "files": 33,
-      "size": 4331520,
-      "sha256": "16ca812d11a6d166be76e24f8bf9261d2cc7482d65c4cefdb8be43c425ae1660",
-      "commit": "303b9f45182001bc9fb4e7edc6f23c23c8bd25ba",
-      "updated": "2026-12-06T16:14:03+08:00",
+      "file": "egfx-arcade-0.1.1.tar",
+      "files": 35,
+      "size": 5130240,
+      "sha256": "b033c0e1121a56e878f51c3c22e65038ec6f8bdd01056773b1aee3d6b81fc76e",
+      "commit": "1c9c8d679c1ed985de9b0217f365b00e4bd84909",
+      "updated": "2026-12-09T16:31:00+08:00",
       "native_modules": []
     },
     {
@@ -128,7 +132,7 @@
     },
     {
       "name": "egfx-bevy",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "summary": "Prism Orbit 3D Bevy 0.15 ECS game & live Emacs ECS editor",
       "requirements": [
         [
@@ -137,11 +141,11 @@
         ],
         [
           "egfx",
-          "0.1.2"
+          "0.1.4"
         ],
         [
           "egfx-wgpu",
-          "0.1.1"
+          "0.1.2"
         ],
         [
           "egfx-game",
@@ -157,12 +161,12 @@
         "multimedia",
         "gpu"
       ],
-      "file": "egfx-bevy-0.1.1.tar",
+      "file": "egfx-bevy-0.1.2.tar",
       "files": 11,
       "size": 245760,
-      "sha256": "171a8e310034aec2e69d7a57c4c93d78c545579e58505a8c957bb9ebe985c462",
-      "commit": "e75203553b8d1e52071b1c81554a6e74214b1e83",
-      "updated": "2026-12-09T09:55:26+08:00",
+      "sha256": "e4f622378c36190099e2edea06030e265fed503374da02bfd620584c051d9f30",
+      "commit": "1c9c8d679c1ed985de9b0217f365b00e4bd84909",
+      "updated": "2026-12-09T16:31:00+08:00",
       "native_modules": [
         {
           "name": "egfx-bevy-native",
@@ -180,7 +184,7 @@
     },
     {
       "name": "egfx-browser",
-      "version": "0.6.2",
+      "version": "0.6.3",
       "summary": "Cross-platform native WebView browser for Emacs",
       "requirements": [
         [
@@ -189,7 +193,7 @@
         ],
         [
           "egfx",
-          "0.1.2"
+          "0.1.4"
         ]
       ],
       "url": "https://github.com/emacs-gfx/egfx-browser",
@@ -201,12 +205,12 @@
         "web",
         "tools"
       ],
-      "file": "egfx-browser-0.6.2.tar",
-      "files": 40,
-      "size": 2007040,
-      "sha256": "c8f88fedd106e98602577a0e39d44d4dcf4b9cff894cf41c99922ca5a81bab80",
-      "commit": "e75203553b8d1e52071b1c81554a6e74214b1e83",
-      "updated": "2026-12-09T09:55:26+08:00",
+      "file": "egfx-browser-0.6.3.tar",
+      "files": 43,
+      "size": 2938880,
+      "sha256": "562271c14fcbd5b9f09edff284a3bf296305ce29948af92c155a91c703d20d41",
+      "commit": "1c9c8d679c1ed985de9b0217f365b00e4bd84909",
+      "updated": "2026-12-09T16:31:00+08:00",
       "native_modules": [
         {
           "name": "egfx-browser-webview",
@@ -358,8 +362,56 @@
       ]
     },
     {
+      "name": "egfx-tyrian",
+      "version": "0.1.0",
+      "summary": "Hardware-accelerated native OpenTyrian shoot-'em-up for Emacs",
+      "requirements": [
+        [
+          "emacs",
+          "29.1"
+        ],
+        [
+          "egfx",
+          "0.1.4"
+        ],
+        [
+          "egfx-game",
+          "0.1.0"
+        ]
+      ],
+      "url": "https://github.com/emacs-gfx/egfx-games",
+      "repo": "emacs-gfx/egfx-games",
+      "group": "games",
+      "relpath": "games/egfx-tyrian",
+      "keywords": [
+        "games",
+        "multimedia",
+        "gpu"
+      ],
+      "file": "egfx-tyrian-0.1.0.tar",
+      "files": 121,
+      "size": 1474560,
+      "sha256": "3cb97aa4f037567af6288ae5ac5464e9d76524cbce31d294d27fc3816ac82fac",
+      "commit": "1c9c8d679c1ed985de9b0217f365b00e4bd84909",
+      "updated": "2026-12-09T16:31:00+08:00",
+      "native_modules": [
+        {
+          "name": "egfx-tyrian-native",
+          "version": "1",
+          "description": "Zero-SDL native OpenTyrian vertical shoot-'em-up provider over egfx ABI v3 with AdLib OPL2 FM music & digital SFX.",
+          "platforms": [
+            "darwin-arm64",
+            "darwin-x86_64",
+            "linux-arm64",
+            "linux-x86_64",
+            "windows-x86_64"
+          ]
+        }
+      ]
+    },
+    {
       "name": "egfx-wgpu",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "summary": "Zero-copy Rust wgpu direct-GPU & WGSL bridge for Emacs",
       "requirements": [
         [
@@ -368,7 +420,7 @@
         ],
         [
           "egfx",
-          "0.1.2"
+          "0.1.4"
         ]
       ],
       "url": "https://github.com/emacs-gfx/egfx-wgpu",
@@ -381,12 +433,12 @@
         "gpu",
         "tools"
       ],
-      "file": "egfx-wgpu-0.1.1.tar",
+      "file": "egfx-wgpu-0.1.2.tar",
       "files": 19,
       "size": 296960,
-      "sha256": "c4ff11093e3239ae6800ceda661aa1d37449f942f9ba7d1478d0ec61c4e4c7d5",
-      "commit": "e75203553b8d1e52071b1c81554a6e74214b1e83",
-      "updated": "2026-12-09T09:55:26+08:00",
+      "sha256": "e0c67dcdb34ac8ead44257e375cffaacd107035492426dec2296e69b7875388e",
+      "commit": "1c9c8d679c1ed985de9b0217f365b00e4bd84909",
+      "updated": "2026-12-09T16:31:00+08:00",
       "native_modules": [
         {
           "name": "egfx-wgpu-native",
