@@ -26,8 +26,8 @@
       "files": 66,
       "size": 1433600,
       "sha256": "6e45cf67969f0740ecb62146d07de4e8843df6a65748a85ddedbb413fdf9187a",
-      "commit": "08f47b491748d758a4b6c59f1f5130ed5b8e6461",
-      "updated": "2026-12-10T09:14:03+08:00",
+      "commit": "",
+      "updated": "",
       "native_modules": [
         {
           "name": "egfx-core",
@@ -86,8 +86,8 @@
       "files": 35,
       "size": 5130240,
       "sha256": "b033c0e1121a56e878f51c3c22e65038ec6f8bdd01056773b1aee3d6b81fc76e",
-      "commit": "1c9c8d679c1ed985de9b0217f365b00e4bd84909",
-      "updated": "2026-12-09T16:31:00+08:00",
+      "commit": "",
+      "updated": "",
       "native_modules": []
     },
     {
@@ -113,8 +113,8 @@
       "files": 12,
       "size": 337920,
       "sha256": "bb6fa6475f38bc03d5b4548d813e3bf93aef30177ba603baa08374a93c3dcef3",
-      "commit": "d36cff0c383b1a90bbb9b6f541ff7f6f90ebf958",
-      "updated": "2026-12-08T23:38:52+08:00",
+      "commit": "",
+      "updated": "",
       "native_modules": [
         {
           "name": "egfx-audio-native",
@@ -165,8 +165,8 @@
       "files": 11,
       "size": 245760,
       "sha256": "9faff2ff6184dfb17dd057991adc263ea8d83a8537d76dd4e71a37b317de7253",
-      "commit": "0000838c30997f6e451ff134d9ac84a8d33aad25",
-      "updated": "2026-12-09T23:51:50+08:00",
+      "commit": "",
+      "updated": "",
       "native_modules": [
         {
           "name": "egfx-bevy-native",
@@ -184,7 +184,7 @@
     },
     {
       "name": "egfx-browser",
-      "version": "0.6.8",
+      "version": "0.6.9",
       "summary": "Cross-platform native WebView browser for Emacs",
       "requirements": [
         [
@@ -205,12 +205,12 @@
         "web",
         "tools"
       ],
-      "file": "egfx-browser-0.6.8.tar",
+      "file": "egfx-browser-0.6.9.tar",
       "files": 43,
       "size": 3123200,
-      "sha256": "ab4df829a752c7f716a290c9e0ec5abc4e2cb8dafa82f8f60954b52331da75eb",
-      "commit": "2fb26a3fd685a9e260f5c20ac40b90f2f97458d7",
-      "updated": "2026-12-11T15:13:55+08:00",
+      "sha256": "06fd254ac61324fa035b98b2820a5b10fb3060474ef5f1763a6dfc3852d0a747",
+      "commit": "",
+      "updated": "",
       "native_modules": [
         {
           "name": "egfx-browser-webview",
@@ -257,8 +257,8 @@
       "files": 191,
       "size": 1873920,
       "sha256": "0f2ad2f95b02d5cf8c5a5acf384b6c144b574b18ca3af8a19516c5cb838d5551",
-      "commit": "631c9922ee815b49de00e272fb71384e34672f0f",
-      "updated": "2026-12-07T21:25:55+08:00",
+      "commit": "",
+      "updated": "",
       "native_modules": [
         {
           "name": "egfx-doom-native",
@@ -309,8 +309,8 @@
       "files": 25,
       "size": 409600,
       "sha256": "e6bcf7c41b555964f2c2c2bdb388bd039ec3246c63caa62c61f9996f8cd0354c",
-      "commit": "303b9f45182001bc9fb4e7edc6f23c23c8bd25ba",
-      "updated": "2026-12-06T16:14:03+08:00",
+      "commit": "",
+      "updated": "",
       "native_modules": []
     },
     {
@@ -344,8 +344,8 @@
       "files": 14,
       "size": 686080,
       "sha256": "0736bf8da84c78617c117823cbe0e1626616e4d314d76417f25b3eb67f7570cf",
-      "commit": "631c9922ee815b49de00e272fb71384e34672f0f",
-      "updated": "2026-12-07T21:25:55+08:00",
+      "commit": "",
+      "updated": "",
       "native_modules": [
         {
           "name": "egfx-retro-native",
@@ -392,8 +392,8 @@
       "files": 121,
       "size": 1474560,
       "sha256": "3cb97aa4f037567af6288ae5ac5464e9d76524cbce31d294d27fc3816ac82fac",
-      "commit": "1c9c8d679c1ed985de9b0217f365b00e4bd84909",
-      "updated": "2026-12-09T16:31:00+08:00",
+      "commit": "",
+      "updated": "",
       "native_modules": [
         {
           "name": "egfx-tyrian-native",
@@ -437,8 +437,8 @@
       "files": 19,
       "size": 296960,
       "sha256": "57ce88576a1dc4ca44713831f51b30ab4f9dac2a2fe9a9b1647bce4115cfc2b6",
-      "commit": "0000838c30997f6e451ff134d9ac84a8d33aad25",
-      "updated": "2026-12-09T23:51:50+08:00",
+      "commit": "",
+      "updated": "",
       "native_modules": [
         {
           "name": "egfx-wgpu-native",
