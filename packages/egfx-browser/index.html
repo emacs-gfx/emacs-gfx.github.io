@@ -260,12 +260,12 @@ th.src, td.src { width: 1%; text-align: right; white-space: nowrap; }
 <nav class="crumbs" aria-label="Breadcrumb"><a href="../">Packages</a>
 <span aria-hidden="true">/</span><span>egfx-browser</span></nav>
 <section class="hero detail">
-<div class="title-row"><h1>egfx-browser</h1><span class="version">0.6.9</span><span class="when">updated <time datetime="2026-12-11T15:44:51+08:00">11 Dec 2026</time></span></div>
+<div class="title-row"><h1>egfx-browser</h1><span class="version">0.6.10</span></div>
 <p class="lead">Cross-platform native WebView browser for Emacs</p>
 <div class="actions">
-<a class="button primary" href="../egfx-browser-0.6.9.tar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg><span>Download 0.6.9</span></a>
+<a class="button primary" href="../egfx-browser-0.6.10.tar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg><span>Download 0.6.10</span></a>
 <a class="button" href="https://github.com/emacs-gfx/egfx-browser">Repository</a>
-<span class="stat"><strong>43</strong> files <span class="dot" aria-hidden="true">·</span> <strong>3,050 KB</strong> <span class="dot" aria-hidden="true">·</span> prebuilt native module</span>
+<span class="stat"><strong>43</strong> files <span class="dot" aria-hidden="true">·</span> <strong>3,120 KB</strong> <span class="dot" aria-hidden="true">·</span> prebuilt native module</span>
 </div>
 </section>
 <section class="install" aria-labelledby="install-title">
@@ -283,27 +283,25 @@ th.src, td.src { width: 1%; text-align: right; white-space: nowrap; }
 <div class="group-head"><h2 id="changes-title">Latest changes</h2></div>
 <p class="note">Newest entries in the <code>CHANGELOG.md</code> shipped with this version.</p>
 <ul>
+<li>Layered user keybinding customization (egfx-browser-keybindings, egfx-browser-default-mode-map, and dynamic egfx-browser-mode-map parenting across default and vimium styles) with…</li>
+<li>Native cross-platform cookie export (export-cookies across macOS WKHTTPCookieStore, Linux WebKitCookieManager, and Windows ICoreWebView2CookieManager, exposing HttpOnly, Secure, and…</li>
 <li>Single-row theme-adaptive vector toolbar and configurable Tab UI (egfx-browser-tab-style, live-switchable via M y / egfx-browser-tab-style-set): strictly one header-line toolbar (never…</li>
 <li>Complete bilingual human &amp; AI Agent manuals (docs/manual.md, docs/manual.zh-CN.md) featuring a top-level capability index, complete keybinding reference, and step-by-step workflows for…</li>
-<li>Emacs ecosystem integration: browse-url handler with ordered regexp domain routing (egfx-browser-browse-url, egfx-browser-browse-url-rules, egfx-browser-browse-url-default-action…</li>
-<li>Built-in 1:1 mirror transient command menu (egfx-browser-menu on ?, C-c ;, and clickable ≡ toolbar button, plus direct semantic sub-menus egfx-browser-session-menu on M…</li>
 </ul>
-<a class="more" href="https://github.com/emacs-gfx/emacs-gfx/blob/f5711c8dc38881d28a92045a510f704511024726/apps/egfx-browser/CHANGELOG.md">Read the full changelog</a>
+<a class="more" href="https://github.com/emacs-gfx/emacs-gfx/blob/main/apps/egfx-browser/CHANGELOG.md">Read the full changelog</a>
 </section>
 <section class="details" aria-labelledby="details-title">
 <div class="group-head"><h2 id="details-title">Package details</h2></div>
 <dl class="facts">
-<div><dt>Version</dt><dd><code>0.6.9</code></dd></div>
-<div><dt>Updated</dt><dd><time datetime="2026-12-11T15:44:51+08:00">11 December 2026</time><span class="fact-note">newest commit that changed the files this package ships — f5711c8dc388</span></dd></div>
+<div><dt>Version</dt><dd><code>0.6.10</code></dd></div>
 <div><dt>Group</dt><dd>Applications</dd></div>
 <div><dt>Native module</dt><dd><code>egfx-browser-webview</code> (ABI v2)<span class="fact-note">prebuilt for darwin-arm64, darwin-x86_64, linux-arm64, linux-x86_64, windows-x86_64</span></dd></div>
-<div><dt>Requires</dt><dd>emacs 29.1, <a href="../egfx/">egfx 0.1.7</a></dd></div>
-<div><dt>Installs</dt><dd>43 files, 3,050 KB downloaded</dd></div>
+<div><dt>Requires</dt><dd>emacs 29.1, <a href="../egfx/">egfx 0.1.8</a></dd></div>
+<div><dt>Installs</dt><dd>43 files, 3,120 KB downloaded</dd></div>
 <div><dt>Repository</dt><dd><a href="https://github.com/emacs-gfx/egfx-browser">emacs-gfx/egfx-browser</a></dd></div>
-<div><dt>Source commit</dt><dd><a href="https://github.com/emacs-gfx/emacs-gfx/commit/f5711c8dc38881d28a92045a510f704511024726"><code>f5711c8dc388</code></a></dd></div>
 <div><dt>License</dt><dd>GPL-3.0-or-later</dd></div>
-<div><dt>SHA-256</dt><dd><code>06fd254ac61324fa035b98b2820a5b10fb3060474ef5f1763a6dfc3852d0a747</code></dd></div>
-<div><dt>Archive file</dt><dd><a href="../egfx-browser-0.6.9.tar"><code>egfx-browser-0.6.9.tar</code></a> — the exact bytes <code>package.el</code> installs, byte-compiled locally on install</dd></div>
+<div><dt>SHA-256</dt><dd><code>d8cdbf320fc30c5aa4c654486b22c80caf4c5a404015fa55991e8736e8c5f082</code></dd></div>
+<div><dt>Archive file</dt><dd><a href="../egfx-browser-0.6.10.tar"><code>egfx-browser-0.6.10.tar</code></a> — the exact bytes <code>package.el</code> installs, byte-compiled locally on install</dd></div>
 </dl>
 </section>
 <footer class="site-footer">
