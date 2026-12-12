@@ -17,7 +17,7 @@
         ]
       ],
       "url": "https://github.com/emacs-gfx/emacs-gfx",
-      "repo": "emacs-gfx/emacs-gfx",
+      "repo": "emacs-gfx/egaf",
       "group": "framework",
       "relpath": "packages/egaf",
       "keywords": [
@@ -58,7 +58,7 @@
         ]
       ],
       "url": "https://github.com/emacs-gfx/emacs-gfx",
-      "repo": "emacs-gfx/emacs-gfx",
+      "repo": "emacs-gfx/egaf-mesh",
       "group": "applications",
       "relpath": "apps/egaf-mesh",
       "keywords": [
@@ -95,7 +95,7 @@
         ]
       ],
       "url": "https://github.com/emacs-gfx/emacs-gfx",
-      "repo": "emacs-gfx/emacs-gfx",
+      "repo": "emacs-gfx/egaf-monitor",
       "group": "applications",
       "relpath": "apps/egaf-monitor",
       "keywords": [
@@ -132,7 +132,7 @@
         ]
       ],
       "url": "https://github.com/emacs-gfx/emacs-gfx",
-      "repo": "emacs-gfx/emacs-gfx",
+      "repo": "emacs-gfx/egaf-ncm",
       "group": "applications",
       "relpath": "apps/egaf-ncm",
       "keywords": [
@@ -479,7 +479,7 @@
         ]
       ],
       "url": "https://github.com/emacs-gfx/emacs-gfx",
-      "repo": "emacs-gfx/emacs-gfx",
+      "repo": "emacs-gfx/egfx-mesh",
       "group": "framework",
       "relpath": "packages/egfx-mesh",
       "keywords": [
