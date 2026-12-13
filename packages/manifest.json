@@ -4,7 +4,7 @@
   "packages": [
     {
       "name": "egaf",
-      "version": "0.1.2",
+      "version": "0.1.3",
       "summary": "Emacs Graphical Application Framework over EGFX",
       "requirements": [
         [
@@ -27,17 +27,17 @@
         "framework",
         "tools"
       ],
-      "file": "egaf-0.1.2.tar",
+      "file": "egaf-0.1.3.tar",
       "files": 26,
       "size": 1382400,
-      "sha256": "ab3ebac671b231e36860977664adbe0f422f54b2826c483297df4d3ee26c4bff",
-      "commit": "0339e6bd30874b86740a8e0ab4bf10006576a917",
-      "updated": "2026-12-13T00:34:53+08:00",
+      "sha256": "e89308f36c2377c924d71b237a663dfc7630bbf02317e7c43b351fa73c83613b",
+      "commit": "59c9d6e026dbb9a0a1fbe41b116d31a5a66b495d",
+      "updated": "2026-12-13T09:28:24+08:00",
       "native_modules": []
     },
     {
       "name": "egaf-mesh",
-      "version": "0.3.1",
+      "version": "0.3.2",
       "summary": "Minimalist multi-machine workspace sidebar & workbench",
       "requirements": [
         [
@@ -46,15 +46,15 @@
         ],
         [
           "egfx",
-          "0.2.0"
+          "0.2.1"
         ],
         [
           "egaf",
-          "0.1.1"
+          "0.1.3"
         ],
         [
           "egfx-mesh",
-          "0.1.1"
+          "0.1.3"
         ]
       ],
       "url": "https://github.com/emacs-gfx/emacs-gfx",
@@ -68,17 +68,17 @@
         "gui",
         "graphics"
       ],
-      "file": "egaf-mesh-0.3.1.tar",
+      "file": "egaf-mesh-0.3.2.tar",
       "files": 7,
       "size": 143360,
-      "sha256": "c495b631c0e35ed2f2759fe1f3922f6d7b145318623a66035065f765720de5f7",
-      "commit": "39ce005a0b6e713e523f37b3f26515212556d458",
-      "updated": "2026-12-12T23:11:53+08:00",
+      "sha256": "1c7785f670f33732fb64687175dbf8d1a9ec7a202f415def83dff416cfad58f2",
+      "commit": "59c9d6e026dbb9a0a1fbe41b116d31a5a66b495d",
+      "updated": "2026-12-13T09:28:24+08:00",
       "native_modules": []
     },
     {
       "name": "egaf-monitor",
-      "version": "0.2.1",
+      "version": "0.2.2",
       "summary": "Graphical system & Emacs activity monitor",
       "requirements": [
         [
@@ -87,11 +87,11 @@
         ],
         [
           "egfx",
-          "0.2.0"
+          "0.2.1"
         ],
         [
           "egaf",
-          "0.1.1"
+          "0.1.3"
         ]
       ],
       "url": "https://github.com/emacs-gfx/emacs-gfx",
@@ -105,17 +105,17 @@
         "graphics",
         "hardware"
       ],
-      "file": "egaf-monitor-0.2.1.tar",
+      "file": "egaf-monitor-0.2.2.tar",
       "files": 7,
       "size": 133120,
-      "sha256": "640031595ee4b80d9de14c75236e1ca3a69da39c4e12e8c0309124dee19da529",
-      "commit": "39ce005a0b6e713e523f37b3f26515212556d458",
-      "updated": "2026-12-12T23:11:53+08:00",
+      "sha256": "84758f9f6b0bc7dfbd248749bdabed7464b05f393ad1f13a622597b3cd963119",
+      "commit": "59c9d6e026dbb9a0a1fbe41b116d31a5a66b495d",
+      "updated": "2026-12-13T09:28:24+08:00",
       "native_modules": []
     },
     {
       "name": "egaf-ncm",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "summary": "NetEase Cloud Music 3.x GUI client for Emacs",
       "requirements": [
         [
@@ -124,11 +124,11 @@
         ],
         [
           "egfx",
-          "0.2.0"
+          "0.2.1"
         ],
         [
           "egaf",
-          "0.1.1"
+          "0.1.3"
         ]
       ],
       "url": "https://github.com/emacs-gfx/emacs-gfx",
@@ -141,12 +141,12 @@
         "ui",
         "egaf"
       ],
-      "file": "egaf-ncm-0.1.1.tar",
+      "file": "egaf-ncm-0.1.2.tar",
       "files": 9,
       "size": 604160,
-      "sha256": "6b4be1256428308e97d702e794bd0d2ef17cbd59339b9c96a2fb65e6a9df761d",
-      "commit": "39ce005a0b6e713e523f37b3f26515212556d458",
-      "updated": "2026-12-12T23:11:53+08:00",
+      "sha256": "c83829203d10a9e0aa86df91dedbc243237f4e88663726d47296f42721ea4efd",
+      "commit": "59c9d6e026dbb9a0a1fbe41b116d31a5a66b495d",
+      "updated": "2026-12-13T09:28:24+08:00",
       "native_modules": []
     },
     {
@@ -335,7 +335,7 @@
     },
     {
       "name": "egfx-browser",
-      "version": "0.7.0",
+      "version": "0.7.1",
       "summary": "Cross-platform native WebView browser for Emacs",
       "requirements": [
         [
@@ -344,7 +344,7 @@
         ],
         [
           "egfx",
-          "0.2.0"
+          "0.2.1"
         ]
       ],
       "url": "https://github.com/emacs-gfx/egfx-browser",
@@ -356,12 +356,12 @@
         "web",
         "tools"
       ],
-      "file": "egfx-browser-0.7.0.tar",
+      "file": "egfx-browser-0.7.1.tar",
       "files": 63,
       "size": 4147200,
-      "sha256": "0ee9e17848df4531b1ecf9c2a55592f384126900109e50c56f3b80e10894b0d9",
-      "commit": "ecd665a143e95a05216909286c4feb6781af0303",
-      "updated": "2026-12-12T22:10:15+08:00",
+      "sha256": "1978ca10d5fe6796362af4302a5a3c805a8c2d7f374ce5f19e888373a452f6a2",
+      "commit": "59c9d6e026dbb9a0a1fbe41b116d31a5a66b495d",
+      "updated": "2026-12-13T09:28:24+08:00",
       "native_modules": [
         {
           "name": "egfx-browser-webview",
@@ -466,7 +466,7 @@
     },
     {
       "name": "egfx-mesh",
-      "version": "0.1.2",
+      "version": "0.1.3",
       "summary": "Multi-machine P2P persistent terminal, VFS & Agent runtime",
       "requirements": [
         [
@@ -489,12 +489,12 @@
         "files",
         "tools"
       ],
-      "file": "egfx-mesh-0.1.2.tar",
+      "file": "egfx-mesh-0.1.3.tar",
       "files": 14,
       "size": 286720,
-      "sha256": "6cc72770edf520fd9f93e22c7ec804d7b540ee532096686c2d8b777383c6c262",
-      "commit": "0339e6bd30874b86740a8e0ab4bf10006576a917",
-      "updated": "2026-12-13T00:34:53+08:00",
+      "sha256": "92e4493365c785859521f51ec704b3af94a4e448cebee117ab8b3add13d190a8",
+      "commit": "59c9d6e026dbb9a0a1fbe41b116d31a5a66b495d",
+      "updated": "2026-12-13T09:28:24+08:00",
       "native_modules": [
         {
           "name": "egfx-meshd",
