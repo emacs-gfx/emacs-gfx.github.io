@@ -115,7 +115,7 @@
     },
     {
       "name": "egaf-ncm",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "summary": "NetEase Cloud Music 3.x GUI client for Emacs",
       "requirements": [
         [
@@ -141,12 +141,12 @@
         "ui",
         "egaf"
       ],
-      "file": "egaf-ncm-0.1.4.tar",
+      "file": "egaf-ncm-0.1.5.tar",
       "files": 10,
       "size": 675840,
-      "sha256": "d30b36b4bb87faadfe86c38b50e1ed1b4b79fe1b2693a82b5185ff6c230754fb",
-      "commit": "31d3c09e51391e1f755a390f7609dffcaa800a05",
-      "updated": "2026-12-13T17:54:54+08:00",
+      "sha256": "c2125936b034d04ad27fc57a5d3e1606292153b02c58cb7db80db027b21191d2",
+      "commit": "6e8ffa4cacbd7ebb10581547d45e6b621ef7c201",
+      "updated": "2026-12-13T19:46:02+08:00",
       "native_modules": []
     },
     {
