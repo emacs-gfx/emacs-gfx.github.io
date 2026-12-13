@@ -4,7 +4,7 @@
   "packages": [
     {
       "name": "egaf",
-      "version": "0.1.3",
+      "version": "0.1.4",
       "summary": "Emacs Graphical Application Framework over EGFX",
       "requirements": [
         [
@@ -27,12 +27,12 @@
         "framework",
         "tools"
       ],
-      "file": "egaf-0.1.3.tar",
+      "file": "egaf-0.1.4.tar",
       "files": 26,
       "size": 1382400,
-      "sha256": "e89308f36c2377c924d71b237a663dfc7630bbf02317e7c43b351fa73c83613b",
-      "commit": "59c9d6e026dbb9a0a1fbe41b116d31a5a66b495d",
-      "updated": "2026-12-13T09:28:24+08:00",
+      "sha256": "5c67c2e8f5e87ac089a773f6665f8deeba469b2003b99051727026666223c49d",
+      "commit": "524ca6bba9704216dcf5925736649e290bb69150",
+      "updated": "2026-12-13T12:19:33+08:00",
       "native_modules": []
     },
     {
@@ -115,7 +115,7 @@
     },
     {
       "name": "egaf-ncm",
-      "version": "0.1.2",
+      "version": "0.1.3",
       "summary": "NetEase Cloud Music 3.x GUI client for Emacs",
       "requirements": [
         [
@@ -128,7 +128,7 @@
         ],
         [
           "egaf",
-          "0.1.3"
+          "0.1.4"
         ]
       ],
       "url": "https://github.com/emacs-gfx/emacs-gfx",
@@ -141,12 +141,12 @@
         "ui",
         "egaf"
       ],
-      "file": "egaf-ncm-0.1.2.tar",
+      "file": "egaf-ncm-0.1.3.tar",
       "files": 9,
-      "size": 604160,
-      "sha256": "c83829203d10a9e0aa86df91dedbc243237f4e88663726d47296f42721ea4efd",
-      "commit": "59c9d6e026dbb9a0a1fbe41b116d31a5a66b495d",
-      "updated": "2026-12-13T09:28:24+08:00",
+      "size": 614400,
+      "sha256": "fa20218a3df156727d7f8def62ee1352541ed44e8457b2b24aefdb37e8c3df52",
+      "commit": "524ca6bba9704216dcf5925736649e290bb69150",
+      "updated": "2026-12-13T12:19:33+08:00",
       "native_modules": []
     },
     {
@@ -466,7 +466,7 @@
     },
     {
       "name": "egfx-mesh",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "summary": "Multi-machine P2P persistent terminal, VFS & Agent runtime",
       "requirements": [
         [
@@ -489,12 +489,12 @@
         "files",
         "tools"
       ],
-      "file": "egfx-mesh-0.1.4.tar",
+      "file": "egfx-mesh-0.1.5.tar",
       "files": 14,
       "size": 286720,
-      "sha256": "7131cea6f2e98b5a68f5f91edd2142b0d4b2fd17d8585472884f89929f19ffca",
-      "commit": "a851bdb78042f5ad8fb09366728cb0f2ee2f8e4e",
-      "updated": "2026-12-13T10:54:13+08:00",
+      "sha256": "312deb0b7930f50572ebbe4108e4bb0c433e58182b6b96dafe6016cf3119d0c3",
+      "commit": "524ca6bba9704216dcf5925736649e290bb69150",
+      "updated": "2026-12-13T12:19:33+08:00",
       "native_modules": [
         {
           "name": "egfx-meshd",
