@@ -4,7 +4,7 @@
   "packages": [
     {
       "name": "egaf",
-      "version": "0.1.5",
+      "version": "0.1.6",
       "summary": "Emacs Graphical Application Framework over EGFX",
       "requirements": [
         [
@@ -13,7 +13,7 @@
         ],
         [
           "egfx",
-          "0.2.2"
+          "0.2.5"
         ]
       ],
       "url": "https://github.com/emacs-gfx/emacs-gfx",
@@ -27,12 +27,12 @@
         "framework",
         "tools"
       ],
-      "file": "egaf-0.1.5.tar",
-      "files": 27,
-      "size": 1423360,
-      "sha256": "634fca6c09a51f3fabd5d6dfa9f8b96629af837574db1d7f770e632ddd5e6744",
-      "commit": "31d3c09e51391e1f755a390f7609dffcaa800a05",
-      "updated": "2026-12-13T17:54:54+08:00",
+      "file": "egaf-0.1.6.tar",
+      "files": 28,
+      "size": 1474560,
+      "sha256": "cda28f796821bafa3f21b5e7af3417c6e1cc054af3cf07ee5b5b32c6a7e15f34",
+      "commit": "0cc2d546663b6030993170edc3c7dce2327de6d1",
+      "updated": "2026-12-14T16:40:19+08:00",
       "native_modules": []
     },
     {

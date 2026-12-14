@@ -1,5 +1,5 @@
 (1
- (egaf . [(0 1 5) ((emacs (29 1)) (egfx (0 2 2))) "Emacs Graphical Application Framework over EGFX" tar ((:url . "https://github.com/emacs-gfx/emacs-gfx") (:keywords "gui" "graphics" "gpu" "framework" "tools"))])
+ (egaf . [(0 1 6) ((emacs (29 1)) (egfx (0 2 5))) "Emacs Graphical Application Framework over EGFX" tar ((:url . "https://github.com/emacs-gfx/emacs-gfx") (:keywords "gui" "graphics" "gpu" "framework" "tools"))])
  (egaf-mesh . [(0 3 3) ((emacs (29 1)) (egfx (0 2 2)) (egaf (0 1 5)) (egfx-mesh (0 1 6))) "Minimalist multi-machine workspace sidebar & workbench" tar ((:url . "https://github.com/emacs-gfx/emacs-gfx") (:keywords "processes" "terminals" "comm" "gui" "graphics"))])
  (egaf-monitor . [(0 2 3) ((emacs (29 1)) (egfx (0 2 2)) (egaf (0 1 5))) "Graphical system & Emacs activity monitor" tar ((:url . "https://github.com/emacs-gfx/emacs-gfx") (:keywords "processes" "tools" "gui" "graphics" "hardware"))])
  (egaf-ncm . [(0 1 5) ((emacs (29 1)) (egfx (0 2 2)) (egaf (0 1 5))) "NetEase Cloud Music 3.x GUI client for Emacs" tar ((:url . "https://github.com/emacs-gfx/emacs-gfx") (:keywords "multimedia" "applications" "ui" "egaf"))])
