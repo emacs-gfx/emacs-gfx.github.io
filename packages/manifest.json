@@ -151,7 +151,7 @@
     },
     {
       "name": "egfx",
-      "version": "0.2.6",
+      "version": "0.2.7",
       "summary": "Pure-Elisp hardware-accelerated canvas and graphics engine for Emacs",
       "requirements": [
         [
@@ -169,10 +169,10 @@
         "gpu",
         "tools"
       ],
-      "file": "egfx-0.2.6.tar",
+      "file": "egfx-0.2.7.tar",
       "files": 67,
       "size": 1607680,
-      "sha256": "50e32f88a362e3bbdbb267286a8c62e4eb4735060ae2b3a7f922cde071c7b33c",
+      "sha256": "f8f7df72092f395a58ae6fbc5ead97cb5afa1aeefcef14c906b3c28be4f899d8",
       "commit": "",
       "updated": "",
       "native_modules": [
@@ -283,7 +283,7 @@
     },
     {
       "name": "egfx-bevy",
-      "version": "0.1.14",
+      "version": "0.1.15",
       "summary": "Prism Orbit 3D Bevy 0.15 ECS game & live Emacs ECS editor",
       "requirements": [
         [
@@ -292,11 +292,11 @@
         ],
         [
           "egfx",
-          "0.2.6"
+          "0.2.7"
         ],
         [
           "egfx-wgpu",
-          "0.1.14"
+          "0.1.15"
         ],
         [
           "egfx-game",
@@ -312,10 +312,10 @@
         "multimedia",
         "gpu"
       ],
-      "file": "egfx-bevy-0.1.14.tar",
+      "file": "egfx-bevy-0.1.15.tar",
       "files": 11,
       "size": 245760,
-      "sha256": "4358eb30934955a5cbd4c96488d4718e85533596d53d5d3001e57f62c93d3772",
+      "sha256": "87c6d6e22112c0d96a3101fc484a18e7b91943ce0a1d6b88b004a668f7ea0e11",
       "commit": "",
       "updated": "",
       "native_modules": [
@@ -335,7 +335,7 @@
     },
     {
       "name": "egfx-browser",
-      "version": "0.8.0",
+      "version": "0.8.1",
       "summary": "Cross-platform native WebView browser for Emacs",
       "requirements": [
         [
@@ -344,7 +344,7 @@
         ],
         [
           "egfx",
-          "0.2.6"
+          "0.2.7"
         ],
         [
           "egaf",
@@ -360,10 +360,10 @@
         "web",
         "tools"
       ],
-      "file": "egfx-browser-0.8.0.tar",
+      "file": "egfx-browser-0.8.1.tar",
       "files": 65,
-      "size": 4720640,
-      "sha256": "5a8b8eb0895e705663cfdd329bb17fef96d8d42e2e981df7de6c7192b7e4c1d8",
+      "size": 4730880,
+      "sha256": "6cdfe9f08a7116e02a12bfc6e35615119e4b5f4e65b16d559a02683a43772715",
       "commit": "",
       "updated": "",
       "native_modules": [
@@ -494,7 +494,7 @@
     },
     {
       "name": "egfx-mesh",
-      "version": "0.1.10",
+      "version": "0.1.11",
       "summary": "Multi-machine P2P persistent terminal, VFS & Agent runtime",
       "requirements": [
         [
@@ -503,7 +503,7 @@
         ],
         [
           "egfx",
-          "0.2.6"
+          "0.2.7"
         ]
       ],
       "url": "https://github.com/emacs-gfx/emacs-gfx",
@@ -517,10 +517,10 @@
         "files",
         "tools"
       ],
-      "file": "egfx-mesh-0.1.10.tar",
+      "file": "egfx-mesh-0.1.11.tar",
       "files": 14,
       "size": 286720,
-      "sha256": "9388cca8cfce32aa40b8daa05e10a4644366b46946f5c3943cbfcae6572a632e",
+      "sha256": "597aa76376c500cc62d447b7c4393a29aba86db11ee346e76db07ea93f5c9e38",
       "commit": "",
       "updated": "",
       "native_modules": [
@@ -636,7 +636,7 @@
     },
     {
       "name": "egfx-wgpu",
-      "version": "0.1.14",
+      "version": "0.1.15",
       "summary": "Zero-copy Rust wgpu direct-GPU & WGSL bridge for Emacs",
       "requirements": [
         [
@@ -645,7 +645,7 @@
         ],
         [
           "egfx",
-          "0.2.6"
+          "0.2.7"
         ]
       ],
       "url": "https://github.com/emacs-gfx/egfx-wgpu",
@@ -658,10 +658,10 @@
         "gpu",
         "tools"
       ],
-      "file": "egfx-wgpu-0.1.14.tar",
+      "file": "egfx-wgpu-0.1.15.tar",
       "files": 19,
       "size": 296960,
-      "sha256": "5e9317f9cedbaaed353c1d193878b0d8799f020f4db1742467966ce3fc183b27",
+      "sha256": "101fb9965a7e21952d467155275bd17591136b80b3d1ef5f49166dbb89373397",
       "commit": "",
       "updated": "",
       "native_modules": [
