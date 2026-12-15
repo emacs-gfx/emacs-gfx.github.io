@@ -335,7 +335,7 @@
     },
     {
       "name": "egfx-browser",
-      "version": "0.8.1",
+      "version": "0.8.2",
       "summary": "Cross-platform native WebView browser for Emacs",
       "requirements": [
         [
@@ -360,10 +360,10 @@
         "web",
         "tools"
       ],
-      "file": "egfx-browser-0.8.1.tar",
+      "file": "egfx-browser-0.8.2.tar",
       "files": 65,
-      "size": 4730880,
-      "sha256": "6cdfe9f08a7116e02a12bfc6e35615119e4b5f4e65b16d559a02683a43772715",
+      "size": 4741120,
+      "sha256": "962609f8665d7c4865c9bc55514da094a4f50d47de11571591b364463f6ff366",
       "commit": "",
       "updated": "",
       "native_modules": [

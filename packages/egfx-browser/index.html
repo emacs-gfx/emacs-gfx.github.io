@@ -260,12 +260,12 @@ th.src, td.src { width: 1%; text-align: right; white-space: nowrap; }
 <nav class="crumbs" aria-label="Breadcrumb"><a href="../">Packages</a>
 <span aria-hidden="true">/</span><span>egfx-browser</span></nav>
 <section class="hero detail">
-<div class="title-row"><h1>egfx-browser</h1><span class="version">0.8.1</span></div>
+<div class="title-row"><h1>egfx-browser</h1><span class="version">0.8.2</span></div>
 <p class="lead">Cross-platform native WebView browser for Emacs</p>
 <div class="actions">
-<a class="button primary" href="../egfx-browser-0.8.1.tar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg><span>Download 0.8.1</span></a>
+<a class="button primary" href="../egfx-browser-0.8.2.tar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg><span>Download 0.8.2</span></a>
 <a class="button" href="https://github.com/emacs-gfx/egfx-browser">Repository</a>
-<span class="stat"><strong>65</strong> files <span class="dot" aria-hidden="true">·</span> <strong>4,620 KB</strong> <span class="dot" aria-hidden="true">·</span> prebuilt native module</span>
+<span class="stat"><strong>65</strong> files <span class="dot" aria-hidden="true">·</span> <strong>4,630 KB</strong> <span class="dot" aria-hidden="true">·</span> prebuilt native module</span>
 </div>
 </section>
 <section class="install" aria-labelledby="install-title">
@@ -283,25 +283,23 @@ th.src, td.src { width: 1%; text-align: right; white-space: nowrap; }
 <div class="group-head"><h2 id="changes-title">Latest changes</h2></div>
 <p class="note">Newest entries in the <code>CHANGELOG.md</code> shipped with this version.</p>
 <ul>
-<li>macOS vertical scroll tearing / ripples (&quot;波纹&quot;) and mid-scroll frame drops on 60 Hz Apple Silicon displays (requiring egfx &gt;= 0.2.7): enable CAMetalLayer.displaySyncEnabled = YES with triple…</li>
-<li>Eliminate mid-scroll UIProcess stalls during SPA history.replaceState navigation (e.g. Discourse topic scroll-spy): GPU-downscale tab preview thumbnails to 360px wide and offload PNG…</li>
-<li>Enforce cursor-type = nil across after-change-major-mode-hook and pre-redisplay-functions so global modal minor modes cannot re-enable cursor blinking (EmacsLayer 20 MB IOSurface copies)…</li>
-<li>Batch custom-font MutationObserver icon checks into two-phase read-then-write slices deferred until scrolling settles, make applyFont idempotent, drop redundant…</li>
+<li>Redesign Sidebar Tab Groups into a clean folder-tree hierarchy (egfx-browser-shell.el): replace solid colored pill headers and 4-sided group outline boxes with custom open/closed colored…</li>
+<li>Isolate Sidebar group-header and tab-row hover states in egaf-defcomponent local signals (egfx-browser--sb-group-header, egfx-browser--sb-tab-row): group headers display a quiet tab count…</li>
 </ul>
 <a class="more" href="https://github.com/emacs-gfx/emacs-gfx/blob/main/apps/egfx-browser/CHANGELOG.md">Read the full changelog</a>
 </section>
 <section class="details" aria-labelledby="details-title">
 <div class="group-head"><h2 id="details-title">Package details</h2></div>
 <dl class="facts">
-<div><dt>Version</dt><dd><code>0.8.1</code></dd></div>
+<div><dt>Version</dt><dd><code>0.8.2</code></dd></div>
 <div><dt>Group</dt><dd>Applications</dd></div>
 <div><dt>Native module</dt><dd><code>egfx-browser-webview</code> (ABI v2)<span class="fact-note">prebuilt for darwin-arm64, darwin-x86_64, linux-arm64, linux-x86_64, windows-x86_64</span><br><code>egfx-meshd</code> (ABI v1)<span class="fact-note">prebuilt for darwin-arm64, darwin-x86_64, linux-arm64, linux-x86_64, windows-x86_64</span><br><code>egfx-browser-host</code> (ABI v2)<span class="fact-note">prebuilt for darwin-arm64, darwin-x86_64, linux-arm64, linux-x86_64, windows-x86_64</span></dd></div>
 <div><dt>Requires</dt><dd>emacs 29.1, <a href="../egfx/">egfx 0.2.7</a>, <a href="../egaf/">egaf 0.1.7</a></dd></div>
-<div><dt>Installs</dt><dd>65 files, 4,620 KB downloaded</dd></div>
+<div><dt>Installs</dt><dd>65 files, 4,630 KB downloaded</dd></div>
 <div><dt>Repository</dt><dd><a href="https://github.com/emacs-gfx/egfx-browser">emacs-gfx/egfx-browser</a></dd></div>
 <div><dt>License</dt><dd>GPL-3.0-or-later</dd></div>
-<div><dt>SHA-256</dt><dd><code>6cdfe9f08a7116e02a12bfc6e35615119e4b5f4e65b16d559a02683a43772715</code></dd></div>
-<div><dt>Archive file</dt><dd><a href="../egfx-browser-0.8.1.tar"><code>egfx-browser-0.8.1.tar</code></a> — the exact bytes <code>package.el</code> installs, byte-compiled locally on install</dd></div>
+<div><dt>SHA-256</dt><dd><code>962609f8665d7c4865c9bc55514da094a4f50d47de11571591b364463f6ff366</code></dd></div>
+<div><dt>Archive file</dt><dd><a href="../egfx-browser-0.8.2.tar"><code>egfx-browser-0.8.2.tar</code></a> — the exact bytes <code>package.el</code> installs, byte-compiled locally on install</dd></div>
 </dl>
 </section>
 <footer class="site-footer">
