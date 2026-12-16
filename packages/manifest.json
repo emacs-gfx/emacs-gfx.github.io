@@ -4,7 +4,7 @@
   "packages": [
     {
       "name": "egaf",
-      "version": "0.1.11",
+      "version": "0.1.12",
       "summary": "Emacs Graphical Application Framework over EGFX",
       "requirements": [
         [
@@ -13,7 +13,7 @@
         ],
         [
           "egfx",
-          "0.2.11"
+          "0.2.13"
         ]
       ],
       "url": "https://github.com/emacs-gfx/emacs-gfx",
@@ -27,12 +27,12 @@
         "framework",
         "tools"
       ],
-      "file": "egaf-0.1.11.tar",
+      "file": "egaf-0.1.12.tar",
       "files": 27,
       "size": 1443840,
-      "sha256": "4792885b0aa70b78c86d5e61588910de5c5c54bba01c36a2c44139c5bf1d4123",
-      "commit": "02c3feb1798a48ecaa8dd836ed4fbdca97104695",
-      "updated": "2026-12-16T13:37:59+08:00",
+      "sha256": "2fed262d04585824677d5c1d5eb8c79844cd94ed0fa9fa8102383a34d09f0301",
+      "commit": "3cc499528e9aae88df15e727052c8f1fafc74dcb",
+      "updated": "2026-12-16T19:08:57+08:00",
       "native_modules": []
     },
     {
@@ -115,7 +115,7 @@
     },
     {
       "name": "egaf-ncm",
-      "version": "0.1.6",
+      "version": "0.1.7",
       "summary": "NetEase Cloud Music 3.x GUI client for Emacs",
       "requirements": [
         [
@@ -124,11 +124,11 @@
         ],
         [
           "egfx",
-          "0.2.11"
+          "0.2.13"
         ],
         [
           "egaf",
-          "0.1.11"
+          "0.1.12"
         ]
       ],
       "url": "https://github.com/emacs-gfx/emacs-gfx",
@@ -141,12 +141,12 @@
         "ui",
         "egaf"
       ],
-      "file": "egaf-ncm-0.1.6.tar",
+      "file": "egaf-ncm-0.1.7.tar",
       "files": 10,
-      "size": 675840,
-      "sha256": "c1a138321ab4305bfc64f11fb3364f35b7c9cf9695d2a0397c4511f767dad5aa",
-      "commit": "02c3feb1798a48ecaa8dd836ed4fbdca97104695",
-      "updated": "2026-12-16T13:37:59+08:00",
+      "size": 737280,
+      "sha256": "0b81d2846108eac7cda6359dec5243d216bc845ceef8634661efed292585180d",
+      "commit": "3cc499528e9aae88df15e727052c8f1fafc74dcb",
+      "updated": "2026-12-16T19:08:57+08:00",
       "native_modules": []
     },
     {
@@ -364,8 +364,8 @@
       "files": 67,
       "size": 4853760,
       "sha256": "9cf57d0c9f708f2730cc43b19f36280a595ad319db8b5932edadea0d4574064d",
-      "commit": "0f8a22921b69bf8bf0a4de26943fb37c3ae06441",
-      "updated": "2026-12-16T19:05:38+08:00",
+      "commit": "ed064bcc63a5aa548c101aa95425e516d77d2562",
+      "updated": "2026-12-16T19:09:53+08:00",
       "native_modules": [
         {
           "name": "egfx-browser-webview",
