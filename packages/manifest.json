@@ -4,7 +4,7 @@
   "packages": [
     {
       "name": "egaf",
-      "version": "0.1.12",
+      "version": "0.1.13",
       "summary": "Emacs Graphical Application Framework over EGFX",
       "requirements": [
         [
@@ -13,7 +13,7 @@
         ],
         [
           "egfx",
-          "0.2.13"
+          "0.2.14"
         ]
       ],
       "url": "https://github.com/emacs-gfx/emacs-gfx",
@@ -27,12 +27,12 @@
         "framework",
         "tools"
       ],
-      "file": "egaf-0.1.12.tar",
+      "file": "egaf-0.1.13.tar",
       "files": 27,
       "size": 1443840,
-      "sha256": "2fed262d04585824677d5c1d5eb8c79844cd94ed0fa9fa8102383a34d09f0301",
-      "commit": "3cc499528e9aae88df15e727052c8f1fafc74dcb",
-      "updated": "2026-12-16T19:08:57+08:00",
+      "sha256": "033805f8ed834bf95fc2ee85f39c6269e39ff50f6d6be99f269ae10a9f5df3e3",
+      "commit": "cbcbd80d2df290c636a537d5b4fe8c6e5dade7c7",
+      "updated": "2026-12-18T20:15:44+08:00",
       "native_modules": []
     },
     {
@@ -151,7 +151,7 @@
     },
     {
       "name": "egfx",
-      "version": "0.2.13",
+      "version": "0.2.14",
       "summary": "Pure-Elisp hardware-accelerated canvas and graphics engine for Emacs",
       "requirements": [
         [
@@ -169,12 +169,12 @@
         "gpu",
         "tools"
       ],
-      "file": "egfx-0.2.13.tar",
+      "file": "egfx-0.2.14.tar",
       "files": 67,
-      "size": 1628160,
-      "sha256": "6915ecc0218679b9d501c0d881021f8a5a11169ddb316cc46701fbe43af6c043",
-      "commit": "4fd117ed5918d387cd880fea3ef70c277771f1fc",
-      "updated": "2026-12-16T17:09:06+08:00",
+      "size": 1638400,
+      "sha256": "4be55ab5a0b2763c2891ea26a4082fd416207d9a0c7986a58af7ab340083288c",
+      "commit": "cbcbd80d2df290c636a537d5b4fe8c6e5dade7c7",
+      "updated": "2026-12-18T20:15:44+08:00",
       "native_modules": [
         {
           "name": "egfx-core",
@@ -243,7 +243,7 @@
     },
     {
       "name": "egfx-audio",
-      "version": "0.1.3",
+      "version": "0.1.4",
       "summary": "Shared zero-dependency native game audio library for Emacs",
       "requirements": [
         [
@@ -260,12 +260,12 @@
         "games",
         "audio"
       ],
-      "file": "egfx-audio-0.1.3.tar",
+      "file": "egfx-audio-0.1.4.tar",
       "files": 12,
       "size": 337920,
-      "sha256": "8c9e10e3f572e10e1de51ca6fb498080055b2b8ad07864286f6eb8ce932d79b4",
-      "commit": "4e95ddfd6ced96adc4a5243feac4dd543d1c7569",
-      "updated": "2026-12-16T16:19:43+08:00",
+      "sha256": "d6e684b67cc19abc57352b3c0011333eaeb0180df24eb0346ed8086f32bb85a5",
+      "commit": "cbcbd80d2df290c636a537d5b4fe8c6e5dade7c7",
+      "updated": "2026-12-18T20:15:44+08:00",
       "native_modules": [
         {
           "name": "egfx-audio-native",
@@ -283,7 +283,7 @@
     },
     {
       "name": "egfx-bevy",
-      "version": "0.1.19",
+      "version": "0.1.20",
       "summary": "Prism Orbit 3D Bevy 0.15 ECS game & live Emacs ECS editor",
       "requirements": [
         [
@@ -292,11 +292,11 @@
         ],
         [
           "egfx",
-          "0.2.13"
+          "0.2.14"
         ],
         [
           "egfx-wgpu",
-          "0.1.19"
+          "0.1.20"
         ],
         [
           "egfx-game",
@@ -312,12 +312,12 @@
         "multimedia",
         "gpu"
       ],
-      "file": "egfx-bevy-0.1.19.tar",
+      "file": "egfx-bevy-0.1.20.tar",
       "files": 11,
       "size": 245760,
-      "sha256": "ea541e673f691b0c12a9ed7bcd06a3d1c42ff391fc940cbd015d923e1820b495",
-      "commit": "4fd117ed5918d387cd880fea3ef70c277771f1fc",
-      "updated": "2026-12-16T17:09:06+08:00",
+      "sha256": "fb894909f35697efe65d75fbadc771b5c9f7aa41d1f41fdd9b4d856adacb3bf8",
+      "commit": "cbcbd80d2df290c636a537d5b4fe8c6e5dade7c7",
+      "updated": "2026-12-18T20:15:44+08:00",
       "native_modules": [
         {
           "name": "egfx-bevy-native",
@@ -335,7 +335,7 @@
     },
     {
       "name": "egfx-browser",
-      "version": "0.8.10",
+      "version": "0.8.11",
       "summary": "Cross-platform native WebView browser for Emacs",
       "requirements": [
         [
@@ -344,11 +344,11 @@
         ],
         [
           "egfx",
-          "0.2.13"
+          "0.2.14"
         ],
         [
           "egaf",
-          "0.1.11"
+          "0.1.13"
         ]
       ],
       "url": "https://github.com/emacs-gfx/egfx-browser",
@@ -360,12 +360,12 @@
         "web",
         "tools"
       ],
-      "file": "egfx-browser-0.8.10.tar",
+      "file": "egfx-browser-0.8.11.tar",
       "files": 67,
-      "size": 4853760,
-      "sha256": "9cf57d0c9f708f2730cc43b19f36280a595ad319db8b5932edadea0d4574064d",
-      "commit": "ed064bcc63a5aa548c101aa95425e516d77d2562",
-      "updated": "2026-12-16T19:09:53+08:00",
+      "size": 4915200,
+      "sha256": "5b52bf51ea423264c9d47d907ed894c3837142a2d87c357e9bac0011d4ecd465",
+      "commit": "cbcbd80d2df290c636a537d5b4fe8c6e5dade7c7",
+      "updated": "2026-12-18T20:15:44+08:00",
       "native_modules": [
         {
           "name": "egfx-browser-webview",
@@ -407,7 +407,7 @@
     },
     {
       "name": "egfx-doom",
-      "version": "0.1.3",
+      "version": "0.1.4",
       "summary": "Hardware-accelerated 3D DOOM / Freedoom FPS host for Emacs",
       "requirements": [
         [
@@ -416,7 +416,7 @@
         ],
         [
           "egfx",
-          "0.2.13"
+          "0.2.14"
         ],
         [
           "egfx-game",
@@ -432,12 +432,12 @@
         "multimedia",
         "gpu"
       ],
-      "file": "egfx-doom-0.1.3.tar",
+      "file": "egfx-doom-0.1.4.tar",
       "files": 191,
       "size": 1884160,
-      "sha256": "2d8f74ebfdbefb9a2e0386a0a2a9bd5c025f0269b7600be2596848fe4bb13101",
-      "commit": "4fd117ed5918d387cd880fea3ef70c277771f1fc",
-      "updated": "2026-12-16T17:09:06+08:00",
+      "sha256": "f73b57410f15083a785c497720cddccbb22617bbe496d097c316d5f0c31f3aa6",
+      "commit": "cbcbd80d2df290c636a537d5b4fe8c6e5dade7c7",
+      "updated": "2026-12-18T20:15:44+08:00",
       "native_modules": [
         {
           "name": "egfx-doom-native",
@@ -494,7 +494,7 @@
     },
     {
       "name": "egfx-mesh",
-      "version": "0.1.15",
+      "version": "0.1.16",
       "summary": "Multi-machine P2P persistent terminal, VFS & Agent runtime",
       "requirements": [
         [
@@ -503,7 +503,7 @@
         ],
         [
           "egfx",
-          "0.2.13"
+          "0.2.14"
         ]
       ],
       "url": "https://github.com/emacs-gfx/emacs-gfx",
@@ -517,12 +517,12 @@
         "files",
         "tools"
       ],
-      "file": "egfx-mesh-0.1.15.tar",
+      "file": "egfx-mesh-0.1.16.tar",
       "files": 14,
       "size": 286720,
-      "sha256": "3783d08e2195f5b2f29c23c00e73327b11c1ac5fc7c34e9fd46e119e958e35e1",
-      "commit": "4fd117ed5918d387cd880fea3ef70c277771f1fc",
-      "updated": "2026-12-16T17:09:06+08:00",
+      "sha256": "0bcfa335056e1078c32c9703cf4042cf05f6fd92c3ae961df075a4ece05315bf",
+      "commit": "cbcbd80d2df290c636a537d5b4fe8c6e5dade7c7",
+      "updated": "2026-12-18T20:15:44+08:00",
       "native_modules": [
         {
           "name": "egfx-meshd",
@@ -540,7 +540,7 @@
     },
     {
       "name": "egfx-retro",
-      "version": "0.1.3",
+      "version": "0.1.4",
       "summary": "Hardware-accelerated Libretro retro game console for Emacs",
       "requirements": [
         [
@@ -549,7 +549,7 @@
         ],
         [
           "egfx",
-          "0.2.13"
+          "0.2.14"
         ],
         [
           "egfx-game",
@@ -565,12 +565,12 @@
         "multimedia",
         "gpu"
       ],
-      "file": "egfx-retro-0.1.3.tar",
+      "file": "egfx-retro-0.1.4.tar",
       "files": 14,
       "size": 686080,
-      "sha256": "59206c3e7e2b6571ce5bfe2b6ab752c89aacbe7cb9db6cc4437dabb2545f655d",
-      "commit": "4fd117ed5918d387cd880fea3ef70c277771f1fc",
-      "updated": "2026-12-16T17:09:06+08:00",
+      "sha256": "086a5faff912ff7c879a628011216ba3a474bbfd14ad723d7f71b9f6a436fa7d",
+      "commit": "cbcbd80d2df290c636a537d5b4fe8c6e5dade7c7",
+      "updated": "2026-12-18T20:15:44+08:00",
       "native_modules": [
         {
           "name": "egfx-retro-native",
@@ -588,7 +588,7 @@
     },
     {
       "name": "egfx-tyrian",
-      "version": "0.1.3",
+      "version": "0.1.4",
       "summary": "Hardware-accelerated native OpenTyrian shoot-'em-up for Emacs",
       "requirements": [
         [
@@ -597,7 +597,7 @@
         ],
         [
           "egfx",
-          "0.2.13"
+          "0.2.14"
         ],
         [
           "egfx-game",
@@ -613,12 +613,12 @@
         "multimedia",
         "gpu"
       ],
-      "file": "egfx-tyrian-0.1.3.tar",
+      "file": "egfx-tyrian-0.1.4.tar",
       "files": 121,
       "size": 1474560,
-      "sha256": "292329c4624ee73a70d207a96fd43e66874975dced6f8d8a2a0b7428fa1bf1a2",
-      "commit": "4fd117ed5918d387cd880fea3ef70c277771f1fc",
-      "updated": "2026-12-16T17:09:06+08:00",
+      "sha256": "0d2dc562bfb368803740cc844554c18cb162961192a90238d73065bf8344f934",
+      "commit": "cbcbd80d2df290c636a537d5b4fe8c6e5dade7c7",
+      "updated": "2026-12-18T20:15:44+08:00",
       "native_modules": [
         {
           "name": "egfx-tyrian-native",
@@ -636,7 +636,7 @@
     },
     {
       "name": "egfx-wgpu",
-      "version": "0.1.19",
+      "version": "0.1.20",
       "summary": "Zero-copy Rust wgpu direct-GPU & WGSL bridge for Emacs",
       "requirements": [
         [
@@ -645,7 +645,7 @@
         ],
         [
           "egfx",
-          "0.2.13"
+          "0.2.14"
         ]
       ],
       "url": "https://github.com/emacs-gfx/egfx-wgpu",
@@ -658,12 +658,12 @@
         "gpu",
         "tools"
       ],
-      "file": "egfx-wgpu-0.1.19.tar",
+      "file": "egfx-wgpu-0.1.20.tar",
       "files": 19,
       "size": 296960,
-      "sha256": "01ca93153e95251c41714b1888cc2397151eb7739a4e847bd4439c0bdaf17f8b",
-      "commit": "4fd117ed5918d387cd880fea3ef70c277771f1fc",
-      "updated": "2026-12-16T17:09:06+08:00",
+      "sha256": "c0d3a596a9f02ec42556779577a406e1584d384ea3c0753b88c0bdb6570a70d7",
+      "commit": "cbcbd80d2df290c636a537d5b4fe8c6e5dade7c7",
+      "updated": "2026-12-18T20:15:44+08:00",
       "native_modules": [
         {
           "name": "egfx-wgpu-native",
@@ -678,6 +678,42 @@
           ]
         }
       ]
+    },
+    {
+      "name": "evoke",
+      "version": "0.1.0",
+      "summary": "Unified GPU search, completion, preview & action hub for Emacs",
+      "requirements": [
+        [
+          "emacs",
+          "29.1"
+        ],
+        [
+          "egfx",
+          "0.2.14"
+        ],
+        [
+          "egaf",
+          "0.1.13"
+        ]
+      ],
+      "url": "https://github.com/emacs-gfx/evoke",
+      "repo": "emacs-gfx/evoke",
+      "group": "framework",
+      "relpath": "packages/evoke",
+      "keywords": [
+        "convenience",
+        "matching",
+        "tools",
+        "gui"
+      ],
+      "file": "evoke-0.1.0.tar",
+      "files": 14,
+      "size": 276480,
+      "sha256": "6e024d08df89ef22dff1f347230057d46c88e23ae66e3cc108c21584ddde4685",
+      "commit": "cbcbd80d2df290c636a537d5b4fe8c6e5dade7c7",
+      "updated": "2026-12-18T20:15:44+08:00",
+      "native_modules": []
     }
   ]
 }
