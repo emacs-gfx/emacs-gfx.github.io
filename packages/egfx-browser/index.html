@@ -260,12 +260,12 @@ th.src, td.src { width: 1%; text-align: right; white-space: nowrap; }
 <nav class="crumbs" aria-label="Breadcrumb"><a href="../">Packages</a>
 <span aria-hidden="true">/</span><span>egfx-browser</span></nav>
 <section class="hero detail">
-<div class="title-row"><h1>egfx-browser</h1><span class="version">0.8.11</span><span class="when">updated <time datetime="2026-12-18T20:15:44+08:00">18 Dec 2026</time></span></div>
+<div class="title-row"><h1>egfx-browser</h1><span class="version">0.8.12</span><span class="when">updated <time datetime="2026-12-19T10:59:34+08:00">19 Dec 2026</time></span></div>
 <p class="lead">Cross-platform native WebView browser for Emacs</p>
 <div class="actions">
-<a class="button primary" href="../egfx-browser-0.8.11.tar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg><span>Download 0.8.11</span></a>
+<a class="button primary" href="../egfx-browser-0.8.12.tar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg><span>Download 0.8.12</span></a>
 <a class="button" href="https://github.com/emacs-gfx/egfx-browser">Repository</a>
-<span class="stat"><strong>67</strong> files <span class="dot" aria-hidden="true">·</span> <strong>4,800 KB</strong> <span class="dot" aria-hidden="true">·</span> prebuilt native module</span>
+<span class="stat"><strong>67</strong> files <span class="dot" aria-hidden="true">·</span> <strong>4,810 KB</strong> <span class="dot" aria-hidden="true">·</span> prebuilt native module</span>
 </div>
 </section>
 <section class="install" aria-labelledby="install-title">
@@ -283,27 +283,24 @@ th.src, td.src { width: 1%; text-align: right; white-space: nowrap; }
 <div class="group-head"><h2 id="changes-title">Latest changes</h2></div>
 <p class="note">Newest entries in the <code>CHANGELOG.md</code> shipped with this version.</p>
 <ul>
-<li>Sub-16 ms virtualized Browser Hub &amp; Command Palette switching: Replace 6-per-row synchronous stat calls and UI-thread curl process spawning in egfx-browser-favicon.el with an O(1) in-memory…</li>
-<li>Synchronized popup cards &amp; translucent dark backdrop scrim: Pre-warm the hidden backdrop scrim surface with the browser shell, batch child-frame geometry, GPU card pre-render…</li>
-<li>Windows input, Precision Touchpad focus, auto-modal-mode &amp; EGAF shell routing: Deliver forwarded accelerator keys synchronously via SendMessageTimeoutW in wv2_forward_key_to_parent…</li>
-<li>Windows two-row header flash on restore / focus return: Keep egfx-browser--primary-browser-window anchored to iconified (&#x27;icon) GUI browser frames when no t-visible browser frame is active…</li>
+<li>Real-time egfx-browser-auto-stack toggle &amp; manual group isolation: Watch egfx-browser-auto-stack via add-variable-watcher and defcustom :set so setting it to nil (via setq, setopt, or…</li>
 </ul>
-<a class="more" href="https://github.com/emacs-gfx/emacs-gfx/blob/cbcbd80d2df290c636a537d5b4fe8c6e5dade7c7/apps/egfx-browser/CHANGELOG.md">Read the full changelog</a>
+<a class="more" href="https://github.com/emacs-gfx/emacs-gfx/blob/f647a88dddd328cb7b2b4a2be280c48f3d73e213/apps/egfx-browser/CHANGELOG.md">Read the full changelog</a>
 </section>
 <section class="details" aria-labelledby="details-title">
 <div class="group-head"><h2 id="details-title">Package details</h2></div>
 <dl class="facts">
-<div><dt>Version</dt><dd><code>0.8.11</code></dd></div>
-<div><dt>Updated</dt><dd><time datetime="2026-12-18T20:15:44+08:00">18 December 2026</time><span class="fact-note">newest commit that changed the files this package ships — cbcbd80d2df2</span></dd></div>
+<div><dt>Version</dt><dd><code>0.8.12</code></dd></div>
+<div><dt>Updated</dt><dd><time datetime="2026-12-19T10:59:34+08:00">19 December 2026</time><span class="fact-note">newest commit that changed the files this package ships — f647a88dddd3</span></dd></div>
 <div><dt>Group</dt><dd>Applications</dd></div>
 <div><dt>Native module</dt><dd><code>egfx-browser-webview</code> (ABI v2)<span class="fact-note">prebuilt for darwin-arm64, darwin-x86_64, linux-arm64, linux-x86_64, windows-x86_64</span><br><code>egfx-meshd</code> (ABI v1)<span class="fact-note">prebuilt for darwin-arm64, darwin-x86_64, linux-arm64, linux-x86_64, windows-x86_64</span><br><code>egfx-browser-host</code> (ABI v2)<span class="fact-note">prebuilt for darwin-arm64, darwin-x86_64, linux-arm64, linux-x86_64, windows-x86_64</span></dd></div>
 <div><dt>Requires</dt><dd>emacs 29.1, <a href="../egfx/">egfx 0.2.14</a>, <a href="../egaf/">egaf 0.1.13</a></dd></div>
-<div><dt>Installs</dt><dd>67 files, 4,800 KB downloaded</dd></div>
+<div><dt>Installs</dt><dd>67 files, 4,810 KB downloaded</dd></div>
 <div><dt>Repository</dt><dd><a href="https://github.com/emacs-gfx/egfx-browser">emacs-gfx/egfx-browser</a></dd></div>
-<div><dt>Source commit</dt><dd><a href="https://github.com/emacs-gfx/emacs-gfx/commit/cbcbd80d2df290c636a537d5b4fe8c6e5dade7c7"><code>cbcbd80d2df2</code></a></dd></div>
+<div><dt>Source commit</dt><dd><a href="https://github.com/emacs-gfx/emacs-gfx/commit/f647a88dddd328cb7b2b4a2be280c48f3d73e213"><code>f647a88dddd3</code></a></dd></div>
 <div><dt>License</dt><dd>GPL-3.0-or-later</dd></div>
-<div><dt>SHA-256</dt><dd><code>5b52bf51ea423264c9d47d907ed894c3837142a2d87c357e9bac0011d4ecd465</code></dd></div>
-<div><dt>Archive file</dt><dd><a href="../egfx-browser-0.8.11.tar"><code>egfx-browser-0.8.11.tar</code></a> — the exact bytes <code>package.el</code> installs, byte-compiled locally on install</dd></div>
+<div><dt>SHA-256</dt><dd><code>992108edb081a826cc848626f0ce0968876ebf476e1628673f10be1122b2f92c</code></dd></div>
+<div><dt>Archive file</dt><dd><a href="../egfx-browser-0.8.12.tar"><code>egfx-browser-0.8.12.tar</code></a> — the exact bytes <code>package.el</code> installs, byte-compiled locally on install</dd></div>
 </dl>
 </section>
 <footer class="site-footer">
