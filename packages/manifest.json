@@ -151,7 +151,7 @@
     },
     {
       "name": "egfx",
-      "version": "0.2.16",
+      "version": "0.2.17",
       "summary": "Pure-Elisp hardware-accelerated canvas and graphics engine for Emacs",
       "requirements": [
         [
@@ -169,10 +169,10 @@
         "gpu",
         "tools"
       ],
-      "file": "egfx-0.2.16.tar",
-      "files": 67,
-      "size": 1699840,
-      "sha256": "9debac9b287a41348033ec5828747a4805b452959f73ac96ff8e776de24c3dbc",
+      "file": "egfx-0.2.17.tar",
+      "files": 69,
+      "size": 1802240,
+      "sha256": "f263625a12874bb123167f5fb850d36f28d3c873021b3029a6057bf26cc41fb4",
       "commit": "",
       "updated": "",
       "native_modules": [
@@ -283,7 +283,7 @@
     },
     {
       "name": "egfx-bevy",
-      "version": "0.1.22",
+      "version": "0.1.23",
       "summary": "Prism Orbit 3D Bevy 0.15 ECS game & live Emacs ECS editor",
       "requirements": [
         [
@@ -292,11 +292,11 @@
         ],
         [
           "egfx",
-          "0.2.16"
+          "0.2.17"
         ],
         [
           "egfx-wgpu",
-          "0.1.22"
+          "0.1.23"
         ],
         [
           "egfx-game",
@@ -312,10 +312,10 @@
         "multimedia",
         "gpu"
       ],
-      "file": "egfx-bevy-0.1.22.tar",
+      "file": "egfx-bevy-0.1.23.tar",
       "files": 11,
       "size": 245760,
-      "sha256": "55a8f26b2a1a35f32f4b78ef2af09b88545b35b7bee4e52de1154df5ca1cc7d2",
+      "sha256": "4eed90c9a6935380ab496cd33744c3af7f145acc0921f7ec6dac9c0d4626cb3f",
       "commit": "",
       "updated": "",
       "native_modules": [
@@ -335,7 +335,7 @@
     },
     {
       "name": "egfx-browser",
-      "version": "0.8.14",
+      "version": "0.8.15",
       "summary": "Cross-platform native WebView browser for Emacs",
       "requirements": [
         [
@@ -344,7 +344,7 @@
         ],
         [
           "egfx",
-          "0.2.16"
+          "0.2.17"
         ],
         [
           "egaf",
@@ -360,10 +360,10 @@
         "web",
         "tools"
       ],
-      "file": "egfx-browser-0.8.14.tar",
+      "file": "egfx-browser-0.8.15.tar",
       "files": 67,
-      "size": 4986880,
-      "sha256": "46f106e5410c02f927c91864a338660aa7d1101559dcad39d8237663fb293047",
+      "size": 5099520,
+      "sha256": "9738f04c7b6c7e9ed42431ec81997eb4aa40a5fb418d8b430e40eada41007ae7",
       "commit": "",
       "updated": "",
       "native_modules": [
@@ -494,7 +494,7 @@
     },
     {
       "name": "egfx-mesh",
-      "version": "0.1.18",
+      "version": "0.1.19",
       "summary": "Multi-machine P2P persistent terminal, VFS & Agent runtime",
       "requirements": [
         [
@@ -503,7 +503,7 @@
         ],
         [
           "egfx",
-          "0.2.16"
+          "0.2.17"
         ]
       ],
       "url": "https://github.com/emacs-gfx/emacs-gfx",
@@ -517,10 +517,10 @@
         "files",
         "tools"
       ],
-      "file": "egfx-mesh-0.1.18.tar",
+      "file": "egfx-mesh-0.1.19.tar",
       "files": 14,
       "size": 286720,
-      "sha256": "ad8752ae967160fef24fa36885fbd227f9d63cf14a65d4ce595afa8d3d5af24e",
+      "sha256": "40f7fd0511e881d3ddc49c74042ad4bfafcbb0c2111a65bd8b72192fb50441e4",
       "commit": "",
       "updated": "",
       "native_modules": [
@@ -636,7 +636,7 @@
     },
     {
       "name": "egfx-wgpu",
-      "version": "0.1.22",
+      "version": "0.1.23",
       "summary": "Zero-copy Rust wgpu direct-GPU & WGSL bridge for Emacs",
       "requirements": [
         [
@@ -645,7 +645,7 @@
         ],
         [
           "egfx",
-          "0.2.16"
+          "0.2.17"
         ]
       ],
       "url": "https://github.com/emacs-gfx/egfx-wgpu",
@@ -658,10 +658,10 @@
         "gpu",
         "tools"
       ],
-      "file": "egfx-wgpu-0.1.22.tar",
+      "file": "egfx-wgpu-0.1.23.tar",
       "files": 19,
       "size": 296960,
-      "sha256": "658fb81257997148259291792060293bbd2fd75f09ed40b99289c84de9748d27",
+      "sha256": "2729f629c0712b17635bb0bd798ffc2b0ec877e1eb3e5d9e4dcebf14259d17aa",
       "commit": "",
       "updated": "",
       "native_modules": [
