@@ -4,7 +4,7 @@
   "packages": [
     {
       "name": "egaf",
-      "version": "0.1.14",
+      "version": "0.1.15",
       "summary": "Emacs Graphical Application Framework over EGFX",
       "requirements": [
         [
@@ -13,7 +13,7 @@
         ],
         [
           "egfx",
-          "0.2.18"
+          "0.2.19"
         ]
       ],
       "url": "https://github.com/emacs-gfx/emacs-gfx",
@@ -27,12 +27,12 @@
         "framework",
         "tools"
       ],
-      "file": "egaf-0.1.14.tar",
+      "file": "egaf-0.1.15.tar",
       "files": 27,
-      "size": 1443840,
-      "sha256": "a5706903c72df0ad1c09af6079c74498388db0178f6aef19e9290d1b6d46d1a2",
-      "commit": "4091b910881f5759d953f427e5168d11551d0a88",
-      "updated": "2026-12-22T14:24:33+08:00",
+      "size": 1454080,
+      "sha256": "988bdeae30362fbfcaa2945f68d282218195a4c806f52abdfc36076d7d2279d1",
+      "commit": "2335e2e5c0cf157e9c24337c708b94104cef01c6",
+      "updated": "2026-12-22T16:07:27+08:00",
       "native_modules": []
     },
     {
@@ -151,7 +151,7 @@
     },
     {
       "name": "egfx",
-      "version": "0.2.18",
+      "version": "0.2.19",
       "summary": "Pure-Elisp hardware-accelerated canvas and graphics engine for Emacs",
       "requirements": [
         [
@@ -169,12 +169,12 @@
         "gpu",
         "tools"
       ],
-      "file": "egfx-0.2.18.tar",
+      "file": "egfx-0.2.19.tar",
       "files": 71,
-      "size": 1832960,
-      "sha256": "34fac80a3392bb9fe7a88fd90959a18ab75816695b2420508839cbc628c51ea6",
-      "commit": "4091b910881f5759d953f427e5168d11551d0a88",
-      "updated": "2026-12-22T14:24:33+08:00",
+      "size": 1853440,
+      "sha256": "21fcf93ca9a0531e5b560c5944b2f56bc57c071883aab08199bb8e8a1bcfdcac",
+      "commit": "2335e2e5c0cf157e9c24337c708b94104cef01c6",
+      "updated": "2026-12-22T16:07:27+08:00",
       "native_modules": [
         {
           "name": "egfx-core",
@@ -335,7 +335,7 @@
     },
     {
       "name": "egfx-browser",
-      "version": "0.8.17",
+      "version": "0.8.18",
       "summary": "Cross-platform native WebView browser for Emacs",
       "requirements": [
         [
@@ -344,11 +344,11 @@
         ],
         [
           "egfx",
-          "0.2.18"
+          "0.2.19"
         ],
         [
           "egaf",
-          "0.1.14"
+          "0.1.15"
         ]
       ],
       "url": "https://github.com/emacs-gfx/egfx-browser",
@@ -360,12 +360,12 @@
         "web",
         "tools"
       ],
-      "file": "egfx-browser-0.8.17.tar",
+      "file": "egfx-browser-0.8.18.tar",
       "files": 68,
       "size": 5140480,
-      "sha256": "bf26ed2a08bc5099715aa8e0b30a0ee1c5b0745c161fb935d3e6397de9f4788f",
-      "commit": "a4412c41e101c00a82d0d4748530e1fc3782dfa9",
-      "updated": "2026-12-22T15:35:57+08:00",
+      "sha256": "7ba58cf8ee2edbd7f8f6b2c26fdf14d0cce31eaba3373fc913868bfc39548450",
+      "commit": "2335e2e5c0cf157e9c24337c708b94104cef01c6",
+      "updated": "2026-12-22T16:07:27+08:00",
       "native_modules": [
         {
           "name": "egfx-browser-webview",
