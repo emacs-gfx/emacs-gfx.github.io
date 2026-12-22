@@ -260,12 +260,12 @@ th.src, td.src { width: 1%; text-align: right; white-space: nowrap; }
 <nav class="crumbs" aria-label="Breadcrumb"><a href="../">Packages</a>
 <span aria-hidden="true">/</span><span>egfx</span></nav>
 <section class="hero detail">
-<div class="title-row"><h1>egfx</h1><span class="version">0.2.17</span></div>
+<div class="title-row"><h1>egfx</h1><span class="version">0.2.18</span><span class="when">updated <time datetime="2026-12-22T14:24:33+08:00">22 Dec 2026</time></span></div>
 <p class="lead">Pure-Elisp hardware-accelerated canvas and graphics engine for Emacs</p>
 <div class="actions">
-<a class="button primary" href="../egfx-0.2.17.tar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg><span>Download 0.2.17</span></a>
+<a class="button primary" href="../egfx-0.2.18.tar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg><span>Download 0.2.18</span></a>
 <a class="button" href="https://github.com/emacs-gfx/egfx">Repository</a>
-<span class="stat"><strong>69</strong> files <span class="dot" aria-hidden="true">·</span> <strong>1,760 KB</strong> <span class="dot" aria-hidden="true">·</span> prebuilt native module</span>
+<span class="stat"><strong>71</strong> files <span class="dot" aria-hidden="true">·</span> <strong>1,790 KB</strong> <span class="dot" aria-hidden="true">·</span> prebuilt native module</span>
 </div>
 </section>
 <section class="install" aria-labelledby="install-title">
@@ -283,25 +283,26 @@ th.src, td.src { width: 1%; text-align: right; white-space: nowrap; }
 <div class="group-head"><h2 id="changes-title">Latest changes</h2></div>
 <p class="note">Newest entries in the <code>CHANGELOG.md</code> shipped with this version.</p>
 <ul>
-<li>Windows DirectComposition + SetWindowPos atomic modal batching &amp; child-frame Z-order: Implement egfx_host_sync_batch_begin / egfx_host_sync_batch_end in native/core/egfx_host_win32.c…</li>
-<li>Windows minimized (IsIconic) GPU &amp; native-container availability: Measure GetWindowPlacement (rcNormalPosition) instead of GetClientRect (0x0) for minimized Win32 frames in w32_enum_cb…</li>
-<li>package-quickstart synchronization: Automatically refresh package-quickstart (egfx-install--maybe-refresh-quickstart in lisp/egfx-install.el) after egfx-install, egfx-install-ensure…</li>
+<li>Single-source 2D GPU shader pipeline &amp; watertight terminal cell geometry: Generate Vulkan GLSL 450 (SPIR-V), macOS Metal MSL, and Windows D3D11 HLSL 2D shaders from a single specification…</li>
+<li>Platform-independent L0 native surface state machine: Unify native host surface lifecycle transitions (UNREALIZED -&gt; REALIZED_HIDDEN -&gt; VISIBLE / DESTROYED), atomic creation rollback, and…</li>
 </ul>
-<a class="more" href="https://github.com/emacs-gfx/emacs-gfx/blob/main/packages/egfx/CHANGELOG.md">Read the full changelog</a>
+<a class="more" href="https://github.com/emacs-gfx/emacs-gfx/blob/4091b910881f5759d953f427e5168d11551d0a88/packages/egfx/CHANGELOG.md">Read the full changelog</a>
 </section>
 <section class="details" aria-labelledby="details-title">
 <div class="group-head"><h2 id="details-title">Package details</h2></div>
 <dl class="facts">
-<div><dt>Version</dt><dd><code>0.2.17</code></dd></div>
+<div><dt>Version</dt><dd><code>0.2.18</code></dd></div>
+<div><dt>Updated</dt><dd><time datetime="2026-12-22T14:24:33+08:00">22 December 2026</time><span class="fact-note">newest commit that changed the files this package ships — 4091b910881f</span></dd></div>
 <div><dt>Group</dt><dd>Framework</dd></div>
 <div><dt>Native module</dt><dd><code>egfx-core</code> (ABI v3)<span class="fact-note">prebuilt for darwin-arm64, darwin-x86_64, linux-arm64, linux-x86_64, windows-x86_64</span></dd></div>
 <div><dt>Requires</dt><dd>emacs 29.1</dd></div>
 <div><dt>Used by</dt><dd><a href="../egaf/">egaf</a>, <a href="../egaf-mesh/">egaf-mesh</a>, <a href="../egaf-monitor/">egaf-monitor</a>, <a href="../egaf-ncm/">egaf-ncm</a>, <a href="../egfx-arcade/">egfx-arcade</a>, <a href="../egfx-bevy/">egfx-bevy</a>, <a href="../egfx-browser/">egfx-browser</a>, <a href="../egfx-doom/">egfx-doom</a>, <a href="../egfx-game/">egfx-game</a>, <a href="../egfx-mesh/">egfx-mesh</a>, <a href="../egfx-retro/">egfx-retro</a>, <a href="../egfx-tyrian/">egfx-tyrian</a>, <a href="../egfx-wgpu/">egfx-wgpu</a>, <a href="../evoke/">evoke</a></dd></div>
-<div><dt>Installs</dt><dd>69 files, 1,760 KB downloaded</dd></div>
+<div><dt>Installs</dt><dd>71 files, 1,790 KB downloaded</dd></div>
 <div><dt>Repository</dt><dd><a href="https://github.com/emacs-gfx/egfx">emacs-gfx/egfx</a></dd></div>
+<div><dt>Source commit</dt><dd><a href="https://github.com/emacs-gfx/emacs-gfx/commit/4091b910881f5759d953f427e5168d11551d0a88"><code>4091b910881f</code></a></dd></div>
 <div><dt>License</dt><dd>GPL-3.0-or-later</dd></div>
-<div><dt>SHA-256</dt><dd><code>f263625a12874bb123167f5fb850d36f28d3c873021b3029a6057bf26cc41fb4</code></dd></div>
-<div><dt>Archive file</dt><dd><a href="../egfx-0.2.17.tar"><code>egfx-0.2.17.tar</code></a> — the exact bytes <code>package.el</code> installs, byte-compiled locally on install</dd></div>
+<div><dt>SHA-256</dt><dd><code>34fac80a3392bb9fe7a88fd90959a18ab75816695b2420508839cbc628c51ea6</code></dd></div>
+<div><dt>Archive file</dt><dd><a href="../egfx-0.2.18.tar"><code>egfx-0.2.18.tar</code></a> — the exact bytes <code>package.el</code> installs, byte-compiled locally on install</dd></div>
 </dl>
 </section>
 <footer class="site-footer">
