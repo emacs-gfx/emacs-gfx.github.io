@@ -37,7 +37,7 @@
     },
     {
       "name": "egaf-mesh",
-      "version": "0.3.4",
+      "version": "0.3.5",
       "summary": "Minimalist multi-machine workspace sidebar & workbench",
       "requirements": [
         [
@@ -46,15 +46,15 @@
         ],
         [
           "egfx",
-          "0.2.11"
+          "0.2.18"
         ],
         [
           "egaf",
-          "0.1.11"
+          "0.1.14"
         ],
         [
           "egfx-mesh",
-          "0.1.13"
+          "0.1.20"
         ]
       ],
       "url": "https://github.com/emacs-gfx/emacs-gfx",
@@ -68,12 +68,12 @@
         "gui",
         "graphics"
       ],
-      "file": "egaf-mesh-0.3.4.tar",
+      "file": "egaf-mesh-0.3.5.tar",
       "files": 7,
       "size": 143360,
-      "sha256": "b3e7d6f866bf699f6c164dd33cfaff54c60276e3c5e91c870a98d6f198af640e",
-      "commit": "02c3feb1798a48ecaa8dd836ed4fbdca97104695",
-      "updated": "2026-12-16T13:37:59+08:00",
+      "sha256": "17ce3a4fd4ce5035c07697256aaf5c54d76f3ac5545c884ddea8684da32c355d",
+      "commit": "a4412c41e101c00a82d0d4748530e1fc3782dfa9",
+      "updated": "2026-12-22T15:35:57+08:00",
       "native_modules": []
     },
     {
@@ -335,7 +335,7 @@
     },
     {
       "name": "egfx-browser",
-      "version": "0.8.16",
+      "version": "0.8.17",
       "summary": "Cross-platform native WebView browser for Emacs",
       "requirements": [
         [
@@ -360,12 +360,12 @@
         "web",
         "tools"
       ],
-      "file": "egfx-browser-0.8.16.tar",
+      "file": "egfx-browser-0.8.17.tar",
       "files": 68,
       "size": 5140480,
-      "sha256": "b36e8f2c021cc0578dcd74064281b69906df110702271220b67213d13398cbba",
-      "commit": "4091b910881f5759d953f427e5168d11551d0a88",
-      "updated": "2026-12-22T14:24:33+08:00",
+      "sha256": "bf26ed2a08bc5099715aa8e0b30a0ee1c5b0745c161fb935d3e6397de9f4788f",
+      "commit": "a4412c41e101c00a82d0d4748530e1fc3782dfa9",
+      "updated": "2026-12-22T15:35:57+08:00",
       "native_modules": [
         {
           "name": "egfx-browser-webview",
