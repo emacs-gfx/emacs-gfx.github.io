@@ -151,7 +151,7 @@
     },
     {
       "name": "egfx",
-      "version": "0.2.19",
+      "version": "0.2.20",
       "summary": "Pure-Elisp hardware-accelerated canvas and graphics engine for Emacs",
       "requirements": [
         [
@@ -169,12 +169,12 @@
         "gpu",
         "tools"
       ],
-      "file": "egfx-0.2.19.tar",
+      "file": "egfx-0.2.20.tar",
       "files": 71,
-      "size": 1853440,
-      "sha256": "21fcf93ca9a0531e5b560c5944b2f56bc57c071883aab08199bb8e8a1bcfdcac",
-      "commit": "2335e2e5c0cf157e9c24337c708b94104cef01c6",
-      "updated": "2026-12-22T16:07:27+08:00",
+      "size": 1863680,
+      "sha256": "6a240760d99fedb05e0a385c068e06e92e01c2c74197a132c64d028f69a5352c",
+      "commit": "2b32be498e0ee05b314656ed6be21fd6185fa80b",
+      "updated": "2026-12-24T11:50:04+08:00",
       "native_modules": [
         {
           "name": "egfx-core",
