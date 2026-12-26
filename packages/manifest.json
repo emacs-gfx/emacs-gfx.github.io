@@ -31,8 +31,8 @@
       "files": 27,
       "size": 1454080,
       "sha256": "988bdeae30362fbfcaa2945f68d282218195a4c806f52abdfc36076d7d2279d1",
-      "commit": "2335e2e5c0cf157e9c24337c708b94104cef01c6",
-      "updated": "2026-12-22T16:07:27+08:00",
+      "commit": "",
+      "updated": "",
       "native_modules": []
     },
     {
@@ -72,8 +72,8 @@
       "files": 7,
       "size": 143360,
       "sha256": "17ce3a4fd4ce5035c07697256aaf5c54d76f3ac5545c884ddea8684da32c355d",
-      "commit": "a4412c41e101c00a82d0d4748530e1fc3782dfa9",
-      "updated": "2026-12-22T15:35:57+08:00",
+      "commit": "",
+      "updated": "",
       "native_modules": []
     },
     {
@@ -109,13 +109,13 @@
       "files": 7,
       "size": 143360,
       "sha256": "76c0a1227490ae2848eb6e51475844499862357c8377112eb6c5dc49ddb84764",
-      "commit": "02c3feb1798a48ecaa8dd836ed4fbdca97104695",
-      "updated": "2026-12-16T13:37:59+08:00",
+      "commit": "",
+      "updated": "",
       "native_modules": []
     },
     {
       "name": "egaf-ncm",
-      "version": "0.1.8",
+      "version": "0.1.9",
       "summary": "NetEase Cloud Music 3.x GUI client for Emacs",
       "requirements": [
         [
@@ -141,12 +141,12 @@
         "ui",
         "egaf"
       ],
-      "file": "egaf-ncm-0.1.8.tar",
+      "file": "egaf-ncm-0.1.9.tar",
       "files": 10,
-      "size": 747520,
-      "sha256": "e97c6429832edbee6d61e4901b7077734eede580d959fa564e980aaa9e0d7996",
-      "commit": "bc7b56fafebd3c7f82b3c6bdde8e8d31b2e28e94",
-      "updated": "2026-12-26T11:13:35+08:00",
+      "size": 757760,
+      "sha256": "76b35c1c30ec6cb813fd732889babe3ddf11f71e0b22970c69dfa90c0dd87cd3",
+      "commit": "",
+      "updated": "",
       "native_modules": []
     },
     {
@@ -173,8 +173,8 @@
       "files": 71,
       "size": 1863680,
       "sha256": "6a240760d99fedb05e0a385c068e06e92e01c2c74197a132c64d028f69a5352c",
-      "commit": "2b32be498e0ee05b314656ed6be21fd6185fa80b",
-      "updated": "2026-12-24T11:50:04+08:00",
+      "commit": "",
+      "updated": "",
       "native_modules": [
         {
           "name": "egfx-core",
@@ -237,8 +237,8 @@
       "files": 35,
       "size": 5120000,
       "sha256": "9eb1146011b918598f2d566fd7a1502c1621fe938148e4cae3c63cb4fbb5ec13",
-      "commit": "4fd117ed5918d387cd880fea3ef70c277771f1fc",
-      "updated": "2026-12-16T17:09:06+08:00",
+      "commit": "",
+      "updated": "",
       "native_modules": []
     },
     {
@@ -264,8 +264,8 @@
       "files": 12,
       "size": 337920,
       "sha256": "d6e684b67cc19abc57352b3c0011333eaeb0180df24eb0346ed8086f32bb85a5",
-      "commit": "cbcbd80d2df290c636a537d5b4fe8c6e5dade7c7",
-      "updated": "2026-12-18T20:15:44+08:00",
+      "commit": "",
+      "updated": "",
       "native_modules": [
         {
           "name": "egfx-audio-native",
@@ -316,8 +316,8 @@
       "files": 11,
       "size": 245760,
       "sha256": "44d793bb2eca0d8dd50706a04352cd4990e426067ffa006fa1d8b489af20edcd",
-      "commit": "4091b910881f5759d953f427e5168d11551d0a88",
-      "updated": "2026-12-22T14:24:33+08:00",
+      "commit": "",
+      "updated": "",
       "native_modules": [
         {
           "name": "egfx-bevy-native",
@@ -364,8 +364,8 @@
       "files": 68,
       "size": 5191680,
       "sha256": "2ce9c8f12e2dcad5b0c564e228cb826e1a99cce88ebdff2460a4ff7ed0edc166",
-      "commit": "0debefd549856fc14e0e6c90e4c1dc23c278bf9d",
-      "updated": "2026-12-24T11:00:40+08:00",
+      "commit": "",
+      "updated": "",
       "native_modules": [
         {
           "name": "egfx-browser-webview",
@@ -436,8 +436,8 @@
       "files": 191,
       "size": 1884160,
       "sha256": "f73b57410f15083a785c497720cddccbb22617bbe496d097c316d5f0c31f3aa6",
-      "commit": "cbcbd80d2df290c636a537d5b4fe8c6e5dade7c7",
-      "updated": "2026-12-18T20:15:44+08:00",
+      "commit": "",
+      "updated": "",
       "native_modules": [
         {
           "name": "egfx-doom-native",
@@ -488,8 +488,8 @@
       "files": 25,
       "size": 430080,
       "sha256": "cd93098d50854347ecb4cb164335bae34140066ebb1338d84848c92d71161a7b",
-      "commit": "4fd117ed5918d387cd880fea3ef70c277771f1fc",
-      "updated": "2026-12-16T17:09:06+08:00",
+      "commit": "",
+      "updated": "",
       "native_modules": []
     },
     {
@@ -521,8 +521,8 @@
       "files": 14,
       "size": 286720,
       "sha256": "525e5881614c09eec40bb85bb9c78fa2f0223c3404b42000ba8a010d4e13e2f5",
-      "commit": "4091b910881f5759d953f427e5168d11551d0a88",
-      "updated": "2026-12-22T14:24:33+08:00",
+      "commit": "",
+      "updated": "",
       "native_modules": [
         {
           "name": "egfx-meshd",
@@ -569,8 +569,8 @@
       "files": 14,
       "size": 686080,
       "sha256": "086a5faff912ff7c879a628011216ba3a474bbfd14ad723d7f71b9f6a436fa7d",
-      "commit": "cbcbd80d2df290c636a537d5b4fe8c6e5dade7c7",
-      "updated": "2026-12-18T20:15:44+08:00",
+      "commit": "",
+      "updated": "",
       "native_modules": [
         {
           "name": "egfx-retro-native",
@@ -617,8 +617,8 @@
       "files": 121,
       "size": 1474560,
       "sha256": "0d2dc562bfb368803740cc844554c18cb162961192a90238d73065bf8344f934",
-      "commit": "cbcbd80d2df290c636a537d5b4fe8c6e5dade7c7",
-      "updated": "2026-12-18T20:15:44+08:00",
+      "commit": "",
+      "updated": "",
       "native_modules": [
         {
           "name": "egfx-tyrian-native",
@@ -662,8 +662,8 @@
       "files": 19,
       "size": 296960,
       "sha256": "1f8ca1f43b5458c53673d1c501ae65b046a792896021b297159c30c3f8eeedc5",
-      "commit": "4091b910881f5759d953f427e5168d11551d0a88",
-      "updated": "2026-12-22T14:24:33+08:00",
+      "commit": "",
+      "updated": "",
       "native_modules": [
         {
           "name": "egfx-wgpu-native",
@@ -711,8 +711,8 @@
       "files": 14,
       "size": 276480,
       "sha256": "d7f6a8ffdb251594577265f58fa841a2ec19cd828e46ec2934ee1afaf5a9f78c",
-      "commit": "4091b910881f5759d953f427e5168d11551d0a88",
-      "updated": "2026-12-22T14:24:33+08:00",
+      "commit": "",
+      "updated": "",
       "native_modules": []
     }
   ]
