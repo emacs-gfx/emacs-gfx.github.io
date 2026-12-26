@@ -31,8 +31,8 @@
       "files": 27,
       "size": 1464320,
       "sha256": "3924a674b5710d63b14f12f9dc37df2b3f60ceafc5566e2f54c9a45193cb0365",
-      "commit": "",
-      "updated": "",
+      "commit": "a7761083aaf1a1d8a60adccca6d79dadc847da53",
+      "updated": "2026-12-26T18:24:26+08:00",
       "native_modules": []
     },
     {
@@ -72,8 +72,8 @@
       "files": 7,
       "size": 143360,
       "sha256": "17ce3a4fd4ce5035c07697256aaf5c54d76f3ac5545c884ddea8684da32c355d",
-      "commit": "",
-      "updated": "",
+      "commit": "a4412c41e101c00a82d0d4748530e1fc3782dfa9",
+      "updated": "2026-12-22T15:35:57+08:00",
       "native_modules": []
     },
     {
@@ -109,8 +109,8 @@
       "files": 7,
       "size": 143360,
       "sha256": "76c0a1227490ae2848eb6e51475844499862357c8377112eb6c5dc49ddb84764",
-      "commit": "",
-      "updated": "",
+      "commit": "02c3feb1798a48ecaa8dd836ed4fbdca97104695",
+      "updated": "2026-12-16T13:37:59+08:00",
       "native_modules": []
     },
     {
@@ -145,8 +145,8 @@
       "files": 10,
       "size": 757760,
       "sha256": "76b35c1c30ec6cb813fd732889babe3ddf11f71e0b22970c69dfa90c0dd87cd3",
-      "commit": "",
-      "updated": "",
+      "commit": "7a7dcd87396f6732a9780d3890d7fdbead186de2",
+      "updated": "2026-12-26T12:48:17+08:00",
       "native_modules": []
     },
     {
@@ -173,8 +173,8 @@
       "files": 71,
       "size": 1894400,
       "sha256": "662b6eaa64d2e35929ade2d35db8c5546dbcbcef0f77029eb61e48b7040c716d",
-      "commit": "",
-      "updated": "",
+      "commit": "a7761083aaf1a1d8a60adccca6d79dadc847da53",
+      "updated": "2026-12-26T18:24:26+08:00",
       "native_modules": [
         {
           "name": "egfx-core",
@@ -237,8 +237,8 @@
       "files": 35,
       "size": 5120000,
       "sha256": "9eb1146011b918598f2d566fd7a1502c1621fe938148e4cae3c63cb4fbb5ec13",
-      "commit": "",
-      "updated": "",
+      "commit": "4fd117ed5918d387cd880fea3ef70c277771f1fc",
+      "updated": "2026-12-16T17:09:06+08:00",
       "native_modules": []
     },
     {
@@ -264,8 +264,8 @@
       "files": 12,
       "size": 337920,
       "sha256": "d6e684b67cc19abc57352b3c0011333eaeb0180df24eb0346ed8086f32bb85a5",
-      "commit": "",
-      "updated": "",
+      "commit": "cbcbd80d2df290c636a537d5b4fe8c6e5dade7c7",
+      "updated": "2026-12-18T20:15:44+08:00",
       "native_modules": [
         {
           "name": "egfx-audio-native",
@@ -316,8 +316,8 @@
       "files": 11,
       "size": 245760,
       "sha256": "81a4296adb3a53f0bf8a1ab22f145b2f991c940423d180f974d6b4f1ce34ebf3",
-      "commit": "",
-      "updated": "",
+      "commit": "482bae0ed82837f3f33fa942a1eae59261264166",
+      "updated": "2026-12-26T20:42:12+08:00",
       "native_modules": [
         {
           "name": "egfx-bevy-native",
@@ -335,7 +335,7 @@
     },
     {
       "name": "egfx-browser",
-      "version": "0.8.25",
+      "version": "0.8.26",
       "summary": "Cross-platform native WebView browser for Emacs",
       "requirements": [
         [
@@ -360,12 +360,12 @@
         "web",
         "tools"
       ],
-      "file": "egfx-browser-0.8.25.tar",
+      "file": "egfx-browser-0.8.26.tar",
       "files": 68,
-      "size": 5294080,
-      "sha256": "0e242d639e70ca00c41c5d5a5e4c416c197e92fa0b1c62e301892b76509fc4e0",
-      "commit": "",
-      "updated": "",
+      "size": 5324800,
+      "sha256": "c76bd0da35b3c0a5ef0de882f758805a4a693b8a70eff14fbce36f0757839818",
+      "commit": "cbb999429adecdd64dc7d71a8f06928a209ab66e",
+      "updated": "2026-12-26T21:04:21+08:00",
       "native_modules": [
         {
           "name": "egfx-browser-webview",
@@ -436,8 +436,8 @@
       "files": 191,
       "size": 1884160,
       "sha256": "f73b57410f15083a785c497720cddccbb22617bbe496d097c316d5f0c31f3aa6",
-      "commit": "",
-      "updated": "",
+      "commit": "cbcbd80d2df290c636a537d5b4fe8c6e5dade7c7",
+      "updated": "2026-12-18T20:15:44+08:00",
       "native_modules": [
         {
           "name": "egfx-doom-native",
@@ -488,8 +488,8 @@
       "files": 25,
       "size": 430080,
       "sha256": "cd93098d50854347ecb4cb164335bae34140066ebb1338d84848c92d71161a7b",
-      "commit": "",
-      "updated": "",
+      "commit": "4fd117ed5918d387cd880fea3ef70c277771f1fc",
+      "updated": "2026-12-16T17:09:06+08:00",
       "native_modules": []
     },
     {
@@ -521,8 +521,8 @@
       "files": 14,
       "size": 286720,
       "sha256": "c57a57e2227aa1336f524a8900b36499112253abb81da5e0b8987e3aafc70c6e",
-      "commit": "",
-      "updated": "",
+      "commit": "482bae0ed82837f3f33fa942a1eae59261264166",
+      "updated": "2026-12-26T20:42:12+08:00",
       "native_modules": [
         {
           "name": "egfx-meshd",
@@ -569,8 +569,8 @@
       "files": 14,
       "size": 686080,
       "sha256": "086a5faff912ff7c879a628011216ba3a474bbfd14ad723d7f71b9f6a436fa7d",
-      "commit": "",
-      "updated": "",
+      "commit": "cbcbd80d2df290c636a537d5b4fe8c6e5dade7c7",
+      "updated": "2026-12-18T20:15:44+08:00",
       "native_modules": [
         {
           "name": "egfx-retro-native",
@@ -617,8 +617,8 @@
       "files": 121,
       "size": 1474560,
       "sha256": "0d2dc562bfb368803740cc844554c18cb162961192a90238d73065bf8344f934",
-      "commit": "",
-      "updated": "",
+      "commit": "cbcbd80d2df290c636a537d5b4fe8c6e5dade7c7",
+      "updated": "2026-12-18T20:15:44+08:00",
       "native_modules": [
         {
           "name": "egfx-tyrian-native",
@@ -662,8 +662,8 @@
       "files": 19,
       "size": 296960,
       "sha256": "f78506b1c2ebc39f37b4bb26fc10b22510cb918bab06bd698d7879f1f3999959",
-      "commit": "",
-      "updated": "",
+      "commit": "482bae0ed82837f3f33fa942a1eae59261264166",
+      "updated": "2026-12-26T20:42:12+08:00",
       "native_modules": [
         {
           "name": "egfx-wgpu-native",
@@ -711,8 +711,8 @@
       "files": 14,
       "size": 276480,
       "sha256": "d7f6a8ffdb251594577265f58fa841a2ec19cd828e46ec2934ee1afaf5a9f78c",
-      "commit": "",
-      "updated": "",
+      "commit": "4091b910881f5759d953f427e5168d11551d0a88",
+      "updated": "2026-12-22T14:24:33+08:00",
       "native_modules": []
     }
   ]
