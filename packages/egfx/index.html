@@ -260,12 +260,12 @@ th.src, td.src { width: 1%; text-align: right; white-space: nowrap; }
 <nav class="crumbs" aria-label="Breadcrumb"><a href="../">Packages</a>
 <span aria-hidden="true">/</span><span>egfx</span></nav>
 <section class="hero detail">
-<div class="title-row"><h1>egfx</h1><span class="version">0.2.20</span></div>
+<div class="title-row"><h1>egfx</h1><span class="version">0.2.21</span><span class="when">updated <time datetime="2026-12-26T13:30:26+08:00">26 Dec 2026</time></span></div>
 <p class="lead">Pure-Elisp hardware-accelerated canvas and graphics engine for Emacs</p>
 <div class="actions">
-<a class="button primary" href="../egfx-0.2.20.tar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg><span>Download 0.2.20</span></a>
+<a class="button primary" href="../egfx-0.2.21.tar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg><span>Download 0.2.21</span></a>
 <a class="button" href="https://github.com/emacs-gfx/egfx">Repository</a>
-<span class="stat"><strong>71</strong> files <span class="dot" aria-hidden="true">·</span> <strong>1,820 KB</strong> <span class="dot" aria-hidden="true">·</span> prebuilt native module</span>
+<span class="stat"><strong>71</strong> files <span class="dot" aria-hidden="true">·</span> <strong>1,830 KB</strong> <span class="dot" aria-hidden="true">·</span> prebuilt native module</span>
 </div>
 </section>
 <section class="install" aria-labelledby="install-title">
@@ -283,24 +283,25 @@ th.src, td.src { width: 1%; text-align: right; white-space: nowrap; }
 <div class="group-head"><h2 id="changes-title">Latest changes</h2></div>
 <p class="note">Newest entries in the <code>CHANGELOG.md</code> shipped with this version.</p>
 <ul>
-<li>Automatic stale native module refresh on interactive GUI load: When egfx-install-auto-native is non-nil (default), egfx--load-module and egfx-load-native-module compare cached binaries…</li>
-<li>straight.el copy-mode &amp; .eln manifest discovery: Add egfx--package-root-candidates in lisp/egfx-install.el to skip .eln native-comp paths, follow symlinks, and resolve straight/build/&lt;pkg&gt;/…</li>
+<li>macOS AppKit Z-stacked NSTrackingArea occlusion &amp; cursor ownership: Enforce topmost-Z active EgfxClipView ownership (egfx_macos_top_active_clip) and non-destructive subtree NSTrackingArea…</li>
 </ul>
-<a class="more" href="https://github.com/emacs-gfx/emacs-gfx/blob/main/packages/egfx/CHANGELOG.md">Read the full changelog</a>
+<a class="more" href="https://github.com/emacs-gfx/emacs-gfx/blob/1299910dd6b28af91c7ef03c53da96825e7d4f1b/packages/egfx/CHANGELOG.md">Read the full changelog</a>
 </section>
 <section class="details" aria-labelledby="details-title">
 <div class="group-head"><h2 id="details-title">Package details</h2></div>
 <dl class="facts">
-<div><dt>Version</dt><dd><code>0.2.20</code></dd></div>
+<div><dt>Version</dt><dd><code>0.2.21</code></dd></div>
+<div><dt>Updated</dt><dd><time datetime="2026-12-26T13:30:26+08:00">26 December 2026</time><span class="fact-note">newest commit that changed the files this package ships — 1299910dd6b2</span></dd></div>
 <div><dt>Group</dt><dd>Framework</dd></div>
 <div><dt>Native module</dt><dd><code>egfx-core</code> (ABI v3)<span class="fact-note">prebuilt for darwin-arm64, darwin-x86_64, linux-arm64, linux-x86_64, windows-x86_64</span></dd></div>
 <div><dt>Requires</dt><dd>emacs 29.1</dd></div>
 <div><dt>Used by</dt><dd><a href="../egaf/">egaf</a>, <a href="../egaf-mesh/">egaf-mesh</a>, <a href="../egaf-monitor/">egaf-monitor</a>, <a href="../egaf-ncm/">egaf-ncm</a>, <a href="../egfx-arcade/">egfx-arcade</a>, <a href="../egfx-bevy/">egfx-bevy</a>, <a href="../egfx-browser/">egfx-browser</a>, <a href="../egfx-doom/">egfx-doom</a>, <a href="../egfx-game/">egfx-game</a>, <a href="../egfx-mesh/">egfx-mesh</a>, <a href="../egfx-retro/">egfx-retro</a>, <a href="../egfx-tyrian/">egfx-tyrian</a>, <a href="../egfx-wgpu/">egfx-wgpu</a>, <a href="../evoke/">evoke</a></dd></div>
-<div><dt>Installs</dt><dd>71 files, 1,820 KB downloaded</dd></div>
+<div><dt>Installs</dt><dd>71 files, 1,830 KB downloaded</dd></div>
 <div><dt>Repository</dt><dd><a href="https://github.com/emacs-gfx/egfx">emacs-gfx/egfx</a></dd></div>
+<div><dt>Source commit</dt><dd><a href="https://github.com/emacs-gfx/emacs-gfx/commit/1299910dd6b28af91c7ef03c53da96825e7d4f1b"><code>1299910dd6b2</code></a></dd></div>
 <div><dt>License</dt><dd>GPL-3.0-or-later</dd></div>
-<div><dt>SHA-256</dt><dd><code>6a240760d99fedb05e0a385c068e06e92e01c2c74197a132c64d028f69a5352c</code></dd></div>
-<div><dt>Archive file</dt><dd><a href="../egfx-0.2.20.tar"><code>egfx-0.2.20.tar</code></a> — the exact bytes <code>package.el</code> installs, byte-compiled locally on install</dd></div>
+<div><dt>SHA-256</dt><dd><code>5ea5a2d84e7b55f0fb0f6fe5fff87b72ec96d271f60893429ef15ef47efdbe79</code></dd></div>
+<div><dt>Archive file</dt><dd><a href="../egfx-0.2.21.tar"><code>egfx-0.2.21.tar</code></a> — the exact bytes <code>package.el</code> installs, byte-compiled locally on install</dd></div>
 </dl>
 </section>
 <footer class="site-footer">
