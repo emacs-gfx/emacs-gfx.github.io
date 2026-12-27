@@ -4,7 +4,7 @@
   "packages": [
     {
       "name": "egaf",
-      "version": "0.1.17",
+      "version": "0.1.18",
       "summary": "Emacs Graphical Application Framework over EGFX",
       "requirements": [
         [
@@ -13,7 +13,7 @@
         ],
         [
           "egfx",
-          "0.2.23"
+          "0.2.24"
         ]
       ],
       "url": "https://github.com/emacs-gfx/emacs-gfx",
@@ -27,17 +27,17 @@
         "framework",
         "tools"
       ],
-      "file": "egaf-0.1.17.tar",
-      "files": 27,
-      "size": 1464320,
-      "sha256": "3924a674b5710d63b14f12f9dc37df2b3f60ceafc5566e2f54c9a45193cb0365",
+      "file": "egaf-0.1.18.tar",
+      "files": 31,
+      "size": 1802240,
+      "sha256": "d16962961bfd5bf5750500f927fdc308730c20dbc307c96167f16dc929a4dbab",
       "commit": "",
       "updated": "",
       "native_modules": []
     },
     {
       "name": "egaf-mesh",
-      "version": "0.3.5",
+      "version": "0.3.6",
       "summary": "Minimalist multi-machine workspace sidebar & workbench",
       "requirements": [
         [
@@ -46,15 +46,15 @@
         ],
         [
           "egfx",
-          "0.2.18"
+          "0.2.24"
         ],
         [
           "egaf",
-          "0.1.14"
+          "0.1.18"
         ],
         [
           "egfx-mesh",
-          "0.1.20"
+          "0.1.24"
         ]
       ],
       "url": "https://github.com/emacs-gfx/emacs-gfx",
@@ -68,17 +68,17 @@
         "gui",
         "graphics"
       ],
-      "file": "egaf-mesh-0.3.5.tar",
+      "file": "egaf-mesh-0.3.6.tar",
       "files": 7,
       "size": 143360,
-      "sha256": "17ce3a4fd4ce5035c07697256aaf5c54d76f3ac5545c884ddea8684da32c355d",
+      "sha256": "dd51d77e8abd6587cfe74d8cf4d8b5fa5a25dc0846a052351b16a83569fbe600",
       "commit": "",
       "updated": "",
       "native_modules": []
     },
     {
       "name": "egaf-monitor",
-      "version": "0.2.4",
+      "version": "0.2.5",
       "summary": "Graphical system & Emacs activity monitor",
       "requirements": [
         [
@@ -87,11 +87,11 @@
         ],
         [
           "egfx",
-          "0.2.11"
+          "0.2.24"
         ],
         [
           "egaf",
-          "0.1.11"
+          "0.1.18"
         ]
       ],
       "url": "https://github.com/emacs-gfx/emacs-gfx",
@@ -105,17 +105,17 @@
         "graphics",
         "hardware"
       ],
-      "file": "egaf-monitor-0.2.4.tar",
+      "file": "egaf-monitor-0.2.5.tar",
       "files": 7,
       "size": 143360,
-      "sha256": "76c0a1227490ae2848eb6e51475844499862357c8377112eb6c5dc49ddb84764",
+      "sha256": "ff25144eacdb4b7d51f76d7b2f41e65b842cc6462a119bff6785f5b60db1b7aa",
       "commit": "",
       "updated": "",
       "native_modules": []
     },
     {
       "name": "egaf-ncm",
-      "version": "0.1.9",
+      "version": "0.1.10",
       "summary": "NetEase Cloud Music 3.x GUI client for Emacs",
       "requirements": [
         [
@@ -124,11 +124,11 @@
         ],
         [
           "egfx",
-          "0.2.20"
+          "0.2.24"
         ],
         [
           "egaf",
-          "0.1.15"
+          "0.1.18"
         ]
       ],
       "url": "https://github.com/emacs-gfx/emacs-gfx",
@@ -141,17 +141,54 @@
         "ui",
         "egaf"
       ],
-      "file": "egaf-ncm-0.1.9.tar",
+      "file": "egaf-ncm-0.1.10.tar",
       "files": 10,
       "size": 757760,
-      "sha256": "76b35c1c30ec6cb813fd732889babe3ddf11f71e0b22970c69dfa90c0dd87cd3",
+      "sha256": "3a12ad33dfc824e999f4d75c5d0f42b7a2b8e49db543f7601f77831b8086282f",
+      "commit": "",
+      "updated": "",
+      "native_modules": []
+    },
+    {
+      "name": "egaf-xyz",
+      "version": "0.1.0",
+      "summary": "Xiaoyuzhou FM podcast desktop GUI client",
+      "requirements": [
+        [
+          "emacs",
+          "29.1"
+        ],
+        [
+          "egfx",
+          "0.2.24"
+        ],
+        [
+          "egaf",
+          "0.1.18"
+        ]
+      ],
+      "url": "https://github.com/emacs-gfx/egaf-xyz",
+      "repo": "emacs-gfx/egaf-xyz",
+      "group": "applications",
+      "relpath": "apps/egaf-xyz",
+      "keywords": [
+        "multimedia",
+        "applications",
+        "podcast",
+        "ui",
+        "egaf"
+      ],
+      "file": "egaf-xyz-0.1.0.tar",
+      "files": 10,
+      "size": 491520,
+      "sha256": "24a197a54da9eef7940b7412255594e7e0e53e0321ac8579ab5b78c5c93bfc13",
       "commit": "",
       "updated": "",
       "native_modules": []
     },
     {
       "name": "egfx",
-      "version": "0.2.23",
+      "version": "0.2.24",
       "summary": "Pure-Elisp hardware-accelerated canvas and graphics engine for Emacs",
       "requirements": [
         [
@@ -169,10 +206,10 @@
         "gpu",
         "tools"
       ],
-      "file": "egfx-0.2.23.tar",
+      "file": "egfx-0.2.24.tar",
       "files": 71,
       "size": 1894400,
-      "sha256": "662b6eaa64d2e35929ade2d35db8c5546dbcbcef0f77029eb61e48b7040c716d",
+      "sha256": "a66d99b6150b6386317b822f83ae6dd3ac5a585deed73fc7574997f2cdded8d0",
       "commit": "",
       "updated": "",
       "native_modules": [
@@ -192,7 +229,7 @@
     },
     {
       "name": "egfx-arcade",
-      "version": "0.2.2",
+      "version": "0.2.3",
       "summary": "Unified GPU cover-wall game hub & WebGL runner for Emacs",
       "requirements": [
         [
@@ -201,11 +238,11 @@
         ],
         [
           "egfx",
-          "0.2.13"
+          "0.2.24"
         ],
         [
           "egaf",
-          "0.1.11"
+          "0.1.18"
         ],
         [
           "egfx-game",
@@ -213,15 +250,15 @@
         ],
         [
           "egfx-retro",
-          "0.1.3"
+          "0.1.4"
         ],
         [
           "egfx-doom",
-          "0.1.3"
+          "0.1.4"
         ],
         [
           "egfx-tyrian",
-          "0.1.3"
+          "0.1.4"
         ]
       ],
       "url": "https://github.com/emacs-gfx/egfx-games",
@@ -233,10 +270,10 @@
         "multimedia",
         "gpu"
       ],
-      "file": "egfx-arcade-0.2.2.tar",
+      "file": "egfx-arcade-0.2.3.tar",
       "files": 35,
       "size": 5120000,
-      "sha256": "9eb1146011b918598f2d566fd7a1502c1621fe938148e4cae3c63cb4fbb5ec13",
+      "sha256": "bd1a321f0fd43d4d323e572e8abe051e085b9db14ad42aa39f53d6d1f3c59897",
       "commit": "",
       "updated": "",
       "native_modules": []
@@ -335,7 +372,7 @@
     },
     {
       "name": "egfx-browser",
-      "version": "0.8.27",
+      "version": "0.8.28",
       "summary": "Cross-platform native WebView browser for Emacs",
       "requirements": [
         [
@@ -344,11 +381,11 @@
         ],
         [
           "egfx",
-          "0.2.23"
+          "0.2.24"
         ],
         [
           "egaf",
-          "0.1.17"
+          "0.1.18"
         ]
       ],
       "url": "https://github.com/emacs-gfx/egfx-browser",
@@ -360,10 +397,10 @@
         "web",
         "tools"
       ],
-      "file": "egfx-browser-0.8.27.tar",
+      "file": "egfx-browser-0.8.28.tar",
       "files": 68,
       "size": 5345280,
-      "sha256": "17d3dc2aaac5bd77dd1dfa4ee6c47a0646fdeb3b5b23aa9404ddba989f9917ac",
+      "sha256": "5b612212f01dfcad2b9534c1fbfd6e439febfa4f631b7ef4e06686db93f9cdb8",
       "commit": "",
       "updated": "",
       "native_modules": [
@@ -681,7 +718,7 @@
     },
     {
       "name": "evoke",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "summary": "Unified GPU search, completion, preview & action hub for Emacs",
       "requirements": [
         [
@@ -690,11 +727,11 @@
         ],
         [
           "egfx",
-          "0.2.18"
+          "0.2.24"
         ],
         [
           "egaf",
-          "0.1.14"
+          "0.1.18"
         ]
       ],
       "url": "https://github.com/emacs-gfx/evoke",
@@ -707,10 +744,10 @@
         "tools",
         "gui"
       ],
-      "file": "evoke-0.1.1.tar",
+      "file": "evoke-0.1.2.tar",
       "files": 14,
       "size": 276480,
-      "sha256": "d7f6a8ffdb251594577265f58fa841a2ec19cd828e46ec2934ee1afaf5a9f78c",
+      "sha256": "fc617ca8d3b5f4cd9bd8909b9a9c6237d5e1e901d461ee8e59e8b016d7e0182b",
       "commit": "",
       "updated": "",
       "native_modules": []
