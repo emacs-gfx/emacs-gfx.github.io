@@ -4,7 +4,7 @@
   "packages": [
     {
       "name": "egaf",
-      "version": "0.1.22",
+      "version": "0.1.23",
       "summary": "Emacs Graphical Application Framework over EGFX",
       "requirements": [
         [
@@ -13,7 +13,7 @@
         ],
         [
           "egfx",
-          "0.2.28"
+          "0.2.29"
         ]
       ],
       "url": "https://github.com/emacs-gfx/emacs-gfx",
@@ -27,10 +27,10 @@
         "framework",
         "tools"
       ],
-      "file": "egaf-0.1.22.tar",
+      "file": "egaf-0.1.23.tar",
       "files": 32,
       "size": 1873920,
-      "sha256": "47120e04a71010645965016140602c63eeec3de501f604c25d4df560f3be89ac",
+      "sha256": "ae995749c05b07a00a0d2997fe8fe130cb30bb6d47b165a1226c54160ebc2ba6",
       "commit": "",
       "updated": "",
       "native_modules": []
@@ -225,45 +225,8 @@
       "native_modules": []
     },
     {
-      "name": "egaf-xyz",
-      "version": "0.1.2",
-      "summary": "Xiaoyuzhou FM podcast desktop GUI client",
-      "requirements": [
-        [
-          "emacs",
-          "29.1"
-        ],
-        [
-          "egfx",
-          "0.2.28"
-        ],
-        [
-          "egaf",
-          "0.1.22"
-        ]
-      ],
-      "url": "https://github.com/emacs-gfx/egaf-xyz",
-      "repo": "emacs-gfx/egaf-xyz",
-      "group": "applications",
-      "relpath": "apps/egaf-xyz",
-      "keywords": [
-        "multimedia",
-        "applications",
-        "podcast",
-        "ui",
-        "egaf"
-      ],
-      "file": "egaf-xyz-0.1.2.tar",
-      "files": 10,
-      "size": 491520,
-      "sha256": "810f7be1443b4b5fe1f1249cb32f7bd97c039ec8e0b4051f9381d1414169a346",
-      "commit": "",
-      "updated": "",
-      "native_modules": []
-    },
-    {
       "name": "egfx",
-      "version": "0.2.28",
+      "version": "0.2.29",
       "summary": "Pure-Elisp hardware-accelerated canvas and graphics engine for Emacs",
       "requirements": [
         [
@@ -281,10 +244,10 @@
         "gpu",
         "tools"
       ],
-      "file": "egfx-0.2.28.tar",
+      "file": "egfx-0.2.29.tar",
       "files": 71,
       "size": 1914880,
-      "sha256": "9633fab703a5b54b72c77d7789f1f978a6e0c713b47413bbe4a23e8f493ab3e6",
+      "sha256": "bac1f15830a94e0528b6d20be5df6ce8c39380423982ab72f12fc0a3e73512d5",
       "commit": "",
       "updated": "",
       "native_modules": [
