@@ -4,7 +4,7 @@
   "packages": [
     {
       "name": "egaf",
-      "version": "0.1.24",
+      "version": "0.1.25",
       "summary": "Emacs Graphical Application Framework over EGFX",
       "requirements": [
         [
@@ -13,7 +13,7 @@
         ],
         [
           "egfx",
-          "0.2.30"
+          "0.2.31"
         ]
       ],
       "url": "https://github.com/emacs-gfx/emacs-gfx",
@@ -27,17 +27,17 @@
         "framework",
         "tools"
       ],
-      "file": "egaf-0.1.24.tar",
+      "file": "egaf-0.1.25.tar",
       "files": 34,
-      "size": 1935360,
-      "sha256": "c3e0af6431d3fe43f3e31fa804d70f239651ef4353fd8d85118f787bba5a4737",
-      "commit": "a75c95eed8b1d8c97651a4c5f2a583c31ce058ed",
-      "updated": "2026-12-28T18:15:23+08:00",
+      "size": 1966080,
+      "sha256": "1b70c748431fd1830391bf682b3fe6c06e477f3d91e89bd590de3f4a928aa4d8",
+      "commit": "2e9da8dc5e610b0f76ad646f304efd70339e9057",
+      "updated": "2026-12-29T01:22:14+08:00",
       "native_modules": []
     },
     {
       "name": "egaf-market",
-      "version": "0.2.5",
+      "version": "0.2.6",
       "summary": "Multi-market F5/F9 research, screener & charting workstation",
       "requirements": [
         [
@@ -46,11 +46,11 @@
         ],
         [
           "egfx",
-          "0.2.30"
+          "0.2.31"
         ],
         [
           "egaf",
-          "0.1.24"
+          "0.1.25"
         ]
       ],
       "url": "https://github.com/emacs-gfx/egaf-market",
@@ -64,12 +64,12 @@
         "gui",
         "graphics"
       ],
-      "file": "egaf-market-0.2.5.tar",
-      "files": 33,
-      "size": 1710080,
-      "sha256": "e0fe558d864c6bc33fa3d2969bd81636c5e31be26d2662224fd2e3be94e03cf0",
-      "commit": "0634f0a5e60d7761209675d80c6bfda5acd2bf36",
-      "updated": "2026-12-28T19:35:05+08:00",
+      "file": "egaf-market-0.2.6.tar",
+      "files": 36,
+      "size": 1955840,
+      "sha256": "c6e6f452f0e6ec0df5c2662f0b8e2b5d631835a4de8337cb91f6b02c1e6296e4",
+      "commit": "2e9da8dc5e610b0f76ad646f304efd70339e9057",
+      "updated": "2026-12-29T01:22:14+08:00",
       "native_modules": []
     },
     {
@@ -187,8 +187,46 @@
       "native_modules": []
     },
     {
+      "name": "egaf-podcast",
+      "version": "0.1.0",
+      "summary": "Account-free open-protocol GPU podcast client",
+      "requirements": [
+        [
+          "emacs",
+          "29.1"
+        ],
+        [
+          "egfx",
+          "0.2.31"
+        ],
+        [
+          "egaf",
+          "0.1.25"
+        ]
+      ],
+      "url": "https://github.com/emacs-gfx/emacs-gfx",
+      "repo": "emacs-gfx/emacs-gfx",
+      "group": "applications",
+      "relpath": "apps/egaf-podcast",
+      "keywords": [
+        "multimedia",
+        "applications",
+        "podcast",
+        "rss",
+        "ui",
+        "egaf"
+      ],
+      "file": "egaf-podcast-0.1.0.tar",
+      "files": 11,
+      "size": 716800,
+      "sha256": "41b3ff6ac7c3c7807fabc101f450a7513f64e284e7cbb5bb4d9d6d44629e39d5",
+      "commit": "2e9da8dc5e610b0f76ad646f304efd70339e9057",
+      "updated": "2026-12-29T01:22:14+08:00",
+      "native_modules": []
+    },
+    {
       "name": "egaf-telegram",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "summary": "Declarative GPU Telegram Desktop client for Emacs",
       "requirements": [
         [
@@ -197,11 +235,11 @@
         ],
         [
           "egfx",
-          "0.2.27"
+          "0.2.31"
         ],
         [
           "egaf",
-          "0.1.20"
+          "0.1.25"
         ]
       ],
       "url": "https://github.com/emacs-gfx/emacs-gfx",
@@ -216,17 +254,17 @@
         "gui",
         "egaf"
       ],
-      "file": "egaf-telegram-0.1.1.tar",
+      "file": "egaf-telegram-0.1.2.tar",
       "files": 10,
-      "size": 737280,
-      "sha256": "dd55840ee82ceb331a0c97fc0dcc0406e2ae73c104c7f7d6b3ee8649d3a1c7c4",
-      "commit": "2445197e18f54afb7059a787fae24267aa623a99",
-      "updated": "2026-12-27T23:35:49+08:00",
+      "size": 1075200,
+      "sha256": "4e4d00c72d224bed4dd9fdfb33cfc67ac526a6eadd062546bd044d23f1c9ec7f",
+      "commit": "2e9da8dc5e610b0f76ad646f304efd70339e9057",
+      "updated": "2026-12-29T01:22:14+08:00",
       "native_modules": []
     },
     {
       "name": "egfx",
-      "version": "0.2.30",
+      "version": "0.2.31",
       "summary": "Pure-Elisp hardware-accelerated canvas and graphics engine for Emacs",
       "requirements": [
         [
@@ -244,12 +282,12 @@
         "gpu",
         "tools"
       ],
-      "file": "egfx-0.2.30.tar",
+      "file": "egfx-0.2.31.tar",
       "files": 71,
       "size": 1925120,
-      "sha256": "ad418f41a47d0a0352f096e00cc5de4d6b532020b4fb70d82cf01541e66d3bf3",
-      "commit": "a75c95eed8b1d8c97651a4c5f2a583c31ce058ed",
-      "updated": "2026-12-28T18:15:23+08:00",
+      "sha256": "de3b351cfa9420ec317b43c80ab30e64cf6c1744c64f0776807b9c870a8a5ee6",
+      "commit": "2e9da8dc5e610b0f76ad646f304efd70339e9057",
+      "updated": "2026-12-29T01:22:14+08:00",
       "native_modules": [
         {
           "name": "egfx-core",
@@ -410,7 +448,7 @@
     },
     {
       "name": "egfx-browser",
-      "version": "0.8.32",
+      "version": "0.8.33",
       "summary": "Cross-platform native WebView browser for Emacs",
       "requirements": [
         [
@@ -419,11 +457,11 @@
         ],
         [
           "egfx",
-          "0.2.28"
+          "0.2.31"
         ],
         [
           "egaf",
-          "0.1.21"
+          "0.1.25"
         ]
       ],
       "url": "https://github.com/emacs-gfx/egfx-browser",
@@ -435,12 +473,12 @@
         "web",
         "tools"
       ],
-      "file": "egfx-browser-0.8.32.tar",
+      "file": "egfx-browser-0.8.33.tar",
       "files": 71,
       "size": 5468160,
-      "sha256": "3e1cdfed45318d99c064b9f4f4e146cafbb44c5d2f6b0f0876d8a2ffd8e4e193",
-      "commit": "9f70825719513c3cb1d6c848c70c6165d365b677",
-      "updated": "2026-12-28T01:03:52+08:00",
+      "sha256": "430108aa1c9c579a54b5caf64ffa83e2a40c1e9c3cc63f51b08a0f50be57ec07",
+      "commit": "2e9da8dc5e610b0f76ad646f304efd70339e9057",
+      "updated": "2026-12-29T01:22:14+08:00",
       "native_modules": [
         {
           "name": "egfx-browser-webview",
