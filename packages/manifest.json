@@ -448,7 +448,7 @@
     },
     {
       "name": "egfx-browser",
-      "version": "0.8.33",
+      "version": "0.8.34",
       "summary": "Cross-platform native WebView browser for Emacs",
       "requirements": [
         [
@@ -457,11 +457,11 @@
         ],
         [
           "egfx",
-          "0.2.31"
+          "0.2.32"
         ],
         [
           "egaf",
-          "0.1.25"
+          "0.1.26"
         ]
       ],
       "url": "https://github.com/emacs-gfx/egfx-browser",
@@ -473,10 +473,10 @@
         "web",
         "tools"
       ],
-      "file": "egfx-browser-0.8.33.tar",
+      "file": "egfx-browser-0.8.34.tar",
       "files": 71,
-      "size": 5468160,
-      "sha256": "430108aa1c9c579a54b5caf64ffa83e2a40c1e9c3cc63f51b08a0f50be57ec07",
+      "size": 5478400,
+      "sha256": "61a67b4b75a7236fbee878c36d3d7fc51cd663e8b0a25da1580a14ce4715fa23",
       "commit": "",
       "updated": "",
       "native_modules": [
@@ -607,7 +607,7 @@
     },
     {
       "name": "egfx-mesh",
-      "version": "0.1.25",
+      "version": "0.1.26",
       "summary": "Multi-machine P2P persistent terminal, VFS & Agent runtime",
       "requirements": [
         [
@@ -616,7 +616,7 @@
         ],
         [
           "egfx",
-          "0.2.26"
+          "0.2.32"
         ]
       ],
       "url": "https://github.com/emacs-gfx/emacs-gfx",
@@ -630,10 +630,10 @@
         "files",
         "tools"
       ],
-      "file": "egfx-mesh-0.1.25.tar",
+      "file": "egfx-mesh-0.1.26.tar",
       "files": 14,
-      "size": 286720,
-      "sha256": "0cdcccd21525bf7419faa23c3b7419012b97398197d53d11774253607ad2dbf8",
+      "size": 296960,
+      "sha256": "381dc4ac18530fca0e787bbf835512f5e517a2e9096293f80d013bbadd0ddfb3",
       "commit": "",
       "updated": "",
       "native_modules": [
