@@ -188,7 +188,7 @@
     },
     {
       "name": "egaf-podcast",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "summary": "Account-free open-protocol GPU podcast client",
       "requirements": [
         [
@@ -204,8 +204,8 @@
           "0.1.27"
         ]
       ],
-      "url": "https://github.com/emacs-gfx/emacs-gfx",
-      "repo": "emacs-gfx/emacs-gfx",
+      "url": "https://github.com/emacs-gfx/egaf-podcast",
+      "repo": "emacs-gfx/egaf-podcast",
       "group": "applications",
       "relpath": "apps/egaf-podcast",
       "keywords": [
@@ -216,12 +216,12 @@
         "ui",
         "egaf"
       ],
-      "file": "egaf-podcast-0.1.1.tar",
+      "file": "egaf-podcast-0.1.2.tar",
       "files": 11,
-      "size": 727040,
-      "sha256": "4087ff4bdfa070e09005f48896797ff90063f89b150cd9ecab5eeb1806923687",
-      "commit": "4ab1e69dc15666ab90173d5412fc82459005b1bf",
-      "updated": "2026-12-30T08:49:39+08:00",
+      "size": 737280,
+      "sha256": "9071c85159fb2e440ef6ed38d4f794d35d5bccae97148e5b0612e21297ca853a",
+      "commit": "2e34b3ea3b37a020d203d99900ad01c6eee54eb0",
+      "updated": "2026-12-30T11:41:22+08:00",
       "native_modules": []
     },
     {
