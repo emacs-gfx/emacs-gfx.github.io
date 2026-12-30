@@ -4,7 +4,7 @@
   "packages": [
     {
       "name": "egaf",
-      "version": "0.1.26",
+      "version": "0.1.27",
       "summary": "Emacs Graphical Application Framework over EGFX",
       "requirements": [
         [
@@ -13,7 +13,7 @@
         ],
         [
           "egfx",
-          "0.2.32"
+          "0.2.33"
         ]
       ],
       "url": "https://github.com/emacs-gfx/emacs-gfx",
@@ -27,17 +27,17 @@
         "framework",
         "tools"
       ],
-      "file": "egaf-0.1.26.tar",
+      "file": "egaf-0.1.27.tar",
       "files": 34,
-      "size": 1996800,
-      "sha256": "5c7feaca8ade4e0dfe148f5344d6ce4d0c3834421bcb2a169eab051ed5cd81cd",
-      "commit": "",
-      "updated": "",
+      "size": 2099200,
+      "sha256": "901a11646afc16218c919ebd13a08f5aa93d2f4118743430c325fc81073f7434",
+      "commit": "4ab1e69dc15666ab90173d5412fc82459005b1bf",
+      "updated": "2026-12-30T08:49:39+08:00",
       "native_modules": []
     },
     {
       "name": "egaf-market",
-      "version": "0.2.7",
+      "version": "0.2.8",
       "summary": "Multi-market F5/F9 research, screener & charting workstation",
       "requirements": [
         [
@@ -46,11 +46,11 @@
         ],
         [
           "egfx",
-          "0.2.32"
+          "0.2.33"
         ],
         [
           "egaf",
-          "0.1.26"
+          "0.1.27"
         ]
       ],
       "url": "https://github.com/emacs-gfx/egaf-market",
@@ -64,17 +64,17 @@
         "gui",
         "graphics"
       ],
-      "file": "egaf-market-0.2.7.tar",
+      "file": "egaf-market-0.2.8.tar",
       "files": 36,
-      "size": 1976320,
-      "sha256": "42bb581a85076e2536989c8c1b724916969d30186074269b0894d3886b5d2c6b",
-      "commit": "",
-      "updated": "",
+      "size": 2232320,
+      "sha256": "10e4afdac016c640740e7b1cc6f3b018b5e462abdddb28a7658002d9287aea00",
+      "commit": "4ab1e69dc15666ab90173d5412fc82459005b1bf",
+      "updated": "2026-12-30T08:49:39+08:00",
       "native_modules": []
     },
     {
       "name": "egaf-mesh",
-      "version": "0.3.6",
+      "version": "0.3.7",
       "summary": "Minimalist multi-machine workspace sidebar & workbench",
       "requirements": [
         [
@@ -83,15 +83,15 @@
         ],
         [
           "egfx",
-          "0.2.24"
+          "0.2.33"
         ],
         [
           "egaf",
-          "0.1.18"
+          "0.1.27"
         ],
         [
           "egfx-mesh",
-          "0.1.24"
+          "0.1.26"
         ]
       ],
       "url": "https://github.com/emacs-gfx/emacs-gfx",
@@ -105,17 +105,17 @@
         "gui",
         "graphics"
       ],
-      "file": "egaf-mesh-0.3.6.tar",
+      "file": "egaf-mesh-0.3.7.tar",
       "files": 7,
       "size": 143360,
-      "sha256": "dd51d77e8abd6587cfe74d8cf4d8b5fa5a25dc0846a052351b16a83569fbe600",
-      "commit": "",
-      "updated": "",
+      "sha256": "4eb9872b7e1e595e666a6d54c015c1f24d878fd987acc8bc90eb191441d09c5e",
+      "commit": "4ab1e69dc15666ab90173d5412fc82459005b1bf",
+      "updated": "2026-12-30T08:49:39+08:00",
       "native_modules": []
     },
     {
       "name": "egaf-monitor",
-      "version": "0.2.5",
+      "version": "0.2.6",
       "summary": "Graphical system & Emacs activity monitor",
       "requirements": [
         [
@@ -124,11 +124,11 @@
         ],
         [
           "egfx",
-          "0.2.24"
+          "0.2.33"
         ],
         [
           "egaf",
-          "0.1.18"
+          "0.1.27"
         ]
       ],
       "url": "https://github.com/emacs-gfx/emacs-gfx",
@@ -142,17 +142,17 @@
         "graphics",
         "hardware"
       ],
-      "file": "egaf-monitor-0.2.5.tar",
+      "file": "egaf-monitor-0.2.6.tar",
       "files": 7,
       "size": 143360,
-      "sha256": "ff25144eacdb4b7d51f76d7b2f41e65b842cc6462a119bff6785f5b60db1b7aa",
-      "commit": "",
-      "updated": "",
+      "sha256": "239feff0ba6962706333b1de33bc1fe860d74ad92936885d9b6357cdb16ef921",
+      "commit": "4ab1e69dc15666ab90173d5412fc82459005b1bf",
+      "updated": "2026-12-30T08:49:39+08:00",
       "native_modules": []
     },
     {
       "name": "egaf-ncm",
-      "version": "0.1.12",
+      "version": "0.1.13",
       "summary": "NetEase Cloud Music 3.x GUI client for Emacs",
       "requirements": [
         [
@@ -161,11 +161,11 @@
         ],
         [
           "egfx",
-          "0.2.28"
+          "0.2.33"
         ],
         [
           "egaf",
-          "0.1.22"
+          "0.1.27"
         ]
       ],
       "url": "https://github.com/emacs-gfx/emacs-gfx",
@@ -178,17 +178,17 @@
         "ui",
         "egaf"
       ],
-      "file": "egaf-ncm-0.1.12.tar",
+      "file": "egaf-ncm-0.1.13.tar",
       "files": 10,
-      "size": 757760,
-      "sha256": "81a2301bb0565ac452f6e07ac4dd3a26b0765a2a76433cf56929706fd9bb31f1",
-      "commit": "",
-      "updated": "",
+      "size": 778240,
+      "sha256": "e3dc000340dfb3b8ba5fc2a3eb356491f91bee006493c43a72184308ebf1d1fa",
+      "commit": "4ab1e69dc15666ab90173d5412fc82459005b1bf",
+      "updated": "2026-12-30T08:49:39+08:00",
       "native_modules": []
     },
     {
       "name": "egaf-podcast",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "summary": "Account-free open-protocol GPU podcast client",
       "requirements": [
         [
@@ -197,11 +197,11 @@
         ],
         [
           "egfx",
-          "0.2.31"
+          "0.2.33"
         ],
         [
           "egaf",
-          "0.1.25"
+          "0.1.27"
         ]
       ],
       "url": "https://github.com/emacs-gfx/emacs-gfx",
@@ -216,17 +216,17 @@
         "ui",
         "egaf"
       ],
-      "file": "egaf-podcast-0.1.0.tar",
+      "file": "egaf-podcast-0.1.1.tar",
       "files": 11,
-      "size": 716800,
-      "sha256": "41b3ff6ac7c3c7807fabc101f450a7513f64e284e7cbb5bb4d9d6d44629e39d5",
-      "commit": "",
-      "updated": "",
+      "size": 727040,
+      "sha256": "4087ff4bdfa070e09005f48896797ff90063f89b150cd9ecab5eeb1806923687",
+      "commit": "4ab1e69dc15666ab90173d5412fc82459005b1bf",
+      "updated": "2026-12-30T08:49:39+08:00",
       "native_modules": []
     },
     {
       "name": "egaf-telegram",
-      "version": "0.1.3",
+      "version": "0.1.4",
       "summary": "Declarative GPU Telegram Desktop client for Emacs",
       "requirements": [
         [
@@ -235,11 +235,11 @@
         ],
         [
           "egfx",
-          "0.2.32"
+          "0.2.33"
         ],
         [
           "egaf",
-          "0.1.26"
+          "0.1.27"
         ]
       ],
       "url": "https://github.com/emacs-gfx/emacs-gfx",
@@ -254,17 +254,17 @@
         "gui",
         "egaf"
       ],
-      "file": "egaf-telegram-0.1.3.tar",
+      "file": "egaf-telegram-0.1.4.tar",
       "files": 10,
-      "size": 1075200,
-      "sha256": "748ad72920eb8ee1e85b64cac4d6feae3a18809246bc185702e59702672e7faf",
-      "commit": "",
-      "updated": "",
+      "size": 1085440,
+      "sha256": "f2463174d0161b71929bda852949fd8e470ee45e5bc04e1d8c6e71da6463d78d",
+      "commit": "4ab1e69dc15666ab90173d5412fc82459005b1bf",
+      "updated": "2026-12-30T08:49:39+08:00",
       "native_modules": []
     },
     {
       "name": "egfx",
-      "version": "0.2.32",
+      "version": "0.2.33",
       "summary": "Pure-Elisp hardware-accelerated canvas and graphics engine for Emacs",
       "requirements": [
         [
@@ -282,12 +282,12 @@
         "gpu",
         "tools"
       ],
-      "file": "egfx-0.2.32.tar",
+      "file": "egfx-0.2.33.tar",
       "files": 71,
-      "size": 1925120,
-      "sha256": "ef9b459c185d85d00f986ca0af374711f777555f82f95691164953eb46ba4bd9",
-      "commit": "",
-      "updated": "",
+      "size": 1935360,
+      "sha256": "3ab4298b1397de8746a7255992159f0e5b31cb6a86cbd5c2da2043d8f681b2c1",
+      "commit": "4ab1e69dc15666ab90173d5412fc82459005b1bf",
+      "updated": "2026-12-30T08:49:39+08:00",
       "native_modules": [
         {
           "name": "egfx-core",
@@ -350,8 +350,8 @@
       "files": 35,
       "size": 5120000,
       "sha256": "bd1a321f0fd43d4d323e572e8abe051e085b9db14ad42aa39f53d6d1f3c59897",
-      "commit": "",
-      "updated": "",
+      "commit": "b71f6c75aa47ac8f3b608507332ef99032a73599",
+      "updated": "2026-12-27T10:54:29+08:00",
       "native_modules": []
     },
     {
@@ -377,8 +377,8 @@
       "files": 12,
       "size": 337920,
       "sha256": "d6e684b67cc19abc57352b3c0011333eaeb0180df24eb0346ed8086f32bb85a5",
-      "commit": "",
-      "updated": "",
+      "commit": "cbcbd80d2df290c636a537d5b4fe8c6e5dade7c7",
+      "updated": "2026-12-18T20:15:44+08:00",
       "native_modules": [
         {
           "name": "egfx-audio-native",
@@ -429,8 +429,8 @@
       "files": 11,
       "size": 245760,
       "sha256": "2275974044dfa21d9a23129d15b2b8d3948ef38592ebb82b588419f6089d5830",
-      "commit": "",
-      "updated": "",
+      "commit": "d9252898204b38923970f5fd4c7dec089c8d1600",
+      "updated": "2026-12-27T12:36:03+08:00",
       "native_modules": [
         {
           "name": "egfx-bevy-native",
@@ -477,8 +477,8 @@
       "files": 71,
       "size": 5478400,
       "sha256": "61a67b4b75a7236fbee878c36d3d7fc51cd663e8b0a25da1580a14ce4715fa23",
-      "commit": "",
-      "updated": "",
+      "commit": "24f6dfb47035026199c9365a1ea93893d3ae7bec",
+      "updated": "2026-12-29T23:50:45+08:00",
       "native_modules": [
         {
           "name": "egfx-browser-webview",
@@ -549,8 +549,8 @@
       "files": 191,
       "size": 1884160,
       "sha256": "f73b57410f15083a785c497720cddccbb22617bbe496d097c316d5f0c31f3aa6",
-      "commit": "",
-      "updated": "",
+      "commit": "cbcbd80d2df290c636a537d5b4fe8c6e5dade7c7",
+      "updated": "2026-12-18T20:15:44+08:00",
       "native_modules": [
         {
           "name": "egfx-doom-native",
@@ -601,8 +601,8 @@
       "files": 25,
       "size": 430080,
       "sha256": "cd93098d50854347ecb4cb164335bae34140066ebb1338d84848c92d71161a7b",
-      "commit": "",
-      "updated": "",
+      "commit": "4fd117ed5918d387cd880fea3ef70c277771f1fc",
+      "updated": "2026-12-16T17:09:06+08:00",
       "native_modules": []
     },
     {
@@ -634,8 +634,8 @@
       "files": 14,
       "size": 296960,
       "sha256": "381dc4ac18530fca0e787bbf835512f5e517a2e9096293f80d013bbadd0ddfb3",
-      "commit": "",
-      "updated": "",
+      "commit": "24f6dfb47035026199c9365a1ea93893d3ae7bec",
+      "updated": "2026-12-29T23:50:45+08:00",
       "native_modules": [
         {
           "name": "egfx-meshd",
@@ -682,8 +682,8 @@
       "files": 14,
       "size": 686080,
       "sha256": "086a5faff912ff7c879a628011216ba3a474bbfd14ad723d7f71b9f6a436fa7d",
-      "commit": "",
-      "updated": "",
+      "commit": "cbcbd80d2df290c636a537d5b4fe8c6e5dade7c7",
+      "updated": "2026-12-18T20:15:44+08:00",
       "native_modules": [
         {
           "name": "egfx-retro-native",
@@ -730,8 +730,8 @@
       "files": 121,
       "size": 1474560,
       "sha256": "0d2dc562bfb368803740cc844554c18cb162961192a90238d73065bf8344f934",
-      "commit": "",
-      "updated": "",
+      "commit": "cbcbd80d2df290c636a537d5b4fe8c6e5dade7c7",
+      "updated": "2026-12-18T20:15:44+08:00",
       "native_modules": [
         {
           "name": "egfx-tyrian-native",
@@ -775,8 +775,8 @@
       "files": 19,
       "size": 296960,
       "sha256": "5589855809711ade4a0b6f606dd3cc7db270f0f4999b3c8cf972dd021d404a6f",
-      "commit": "",
-      "updated": "",
+      "commit": "d9252898204b38923970f5fd4c7dec089c8d1600",
+      "updated": "2026-12-27T12:36:03+08:00",
       "native_modules": [
         {
           "name": "egfx-wgpu-native",
@@ -824,8 +824,45 @@
       "files": 14,
       "size": 276480,
       "sha256": "cef7007f80ef9022f6721fcdf547a0a28a58cfaadfb25ea8e26fe5ae4ace8d3f",
-      "commit": "",
-      "updated": "",
+      "commit": "9f70825719513c3cb1d6c848c70c6165d365b677",
+      "updated": "2026-12-28T01:03:52+08:00",
+      "native_modules": []
+    },
+    {
+      "name": "reel",
+      "version": "0.3.0",
+      "summary": "Industrial GPU screen packager, Auto-Zoom & multi-track NLE",
+      "requirements": [
+        [
+          "emacs",
+          "29.1"
+        ],
+        [
+          "egfx",
+          "0.2.33"
+        ],
+        [
+          "egaf",
+          "0.1.27"
+        ]
+      ],
+      "url": "https://github.com/emacs-gfx/emacs-gfx",
+      "repo": "emacs-gfx/emacs-gfx",
+      "group": "applications",
+      "relpath": "apps/reel",
+      "keywords": [
+        "multimedia",
+        "video",
+        "tools",
+        "gui",
+        "graphics"
+      ],
+      "file": "reel-0.3.0.tar",
+      "files": 13,
+      "size": 563200,
+      "sha256": "3f6a76c3ca75d2ca6af0c84f964501925e7b7b3d7656242bd143b356a1fa0aef",
+      "commit": "4ab1e69dc15666ab90173d5412fc82459005b1bf",
+      "updated": "2026-12-30T08:49:39+08:00",
       "native_modules": []
     }
   ]
