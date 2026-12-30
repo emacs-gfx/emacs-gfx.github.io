@@ -4,7 +4,7 @@
   "packages": [
     {
       "name": "egaf",
-      "version": "0.1.29",
+      "version": "0.1.30",
       "summary": "Emacs Graphical Application Framework over EGFX",
       "requirements": [
         [
@@ -27,17 +27,17 @@
         "framework",
         "tools"
       ],
-      "file": "egaf-0.1.29.tar",
+      "file": "egaf-0.1.30.tar",
       "files": 34,
-      "size": 2129920,
-      "sha256": "af423461d2c7a3a0f47df6c250769d64935c2228b79d54b648abc650fe159a1c",
-      "commit": "5b0314fb6ded95ade51712d6cca7876cbaec933b",
-      "updated": "2026-12-30T20:09:23+08:00",
+      "size": 2140160,
+      "sha256": "237425fc0a6c3312aa9070fd067627ff394400e05b7068355d3b0134f32f1f1f",
+      "commit": "82a7c4da70260559f3ae0b3e1a4bbcb8f14d0263",
+      "updated": "2026-12-30T22:40:57+08:00",
       "native_modules": []
     },
     {
       "name": "egaf-market",
-      "version": "0.2.10",
+      "version": "0.2.11",
       "summary": "Multi-market F5/F9 research, screener & charting workstation",
       "requirements": [
         [
@@ -50,7 +50,7 @@
         ],
         [
           "egaf",
-          "0.1.29"
+          "0.1.30"
         ]
       ],
       "url": "https://github.com/emacs-gfx/egaf-market",
@@ -64,12 +64,12 @@
         "gui",
         "graphics"
       ],
-      "file": "egaf-market-0.2.10.tar",
+      "file": "egaf-market-0.2.11.tar",
       "files": 36,
-      "size": 2406400,
-      "sha256": "d4d7e289afa01a68aa66cdeee3bc8f6538b69c32a665b97d836f063636ddd64f",
-      "commit": "5b0314fb6ded95ade51712d6cca7876cbaec933b",
-      "updated": "2026-12-30T20:09:23+08:00",
+      "size": 2519040,
+      "sha256": "0c72e52fb895f7086995ea06be3070cc4ede30f96d24aaa05992cca2908dcfde",
+      "commit": "82a7c4da70260559f3ae0b3e1a4bbcb8f14d0263",
+      "updated": "2026-12-30T22:40:57+08:00",
       "native_modules": []
     },
     {
