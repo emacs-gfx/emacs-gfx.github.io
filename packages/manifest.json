@@ -226,7 +226,7 @@
     },
     {
       "name": "egaf-telegram",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "summary": "Declarative GPU Telegram Desktop client for Emacs",
       "requirements": [
         [
@@ -235,15 +235,15 @@
         ],
         [
           "egfx",
-          "0.2.33"
+          "0.2.35"
         ],
         [
           "egaf",
-          "0.1.27"
+          "0.1.32"
         ]
       ],
-      "url": "https://github.com/emacs-gfx/emacs-gfx",
-      "repo": "emacs-gfx/emacs-gfx",
+      "url": "https://github.com/emacs-gfx/egaf-telegram",
+      "repo": "emacs-gfx/egaf-telegram",
       "group": "applications",
       "relpath": "apps/egaf-telegram",
       "keywords": [
@@ -254,12 +254,12 @@
         "gui",
         "egaf"
       ],
-      "file": "egaf-telegram-0.1.4.tar",
-      "files": 10,
-      "size": 1085440,
-      "sha256": "f2463174d0161b71929bda852949fd8e470ee45e5bc04e1d8c6e71da6463d78d",
-      "commit": "4ab1e69dc15666ab90173d5412fc82459005b1bf",
-      "updated": "2026-12-30T08:49:39+08:00",
+      "file": "egaf-telegram-0.1.5.tar",
+      "files": 11,
+      "size": 1095680,
+      "sha256": "15ca66b85d4c9a6aee330c9220fad526979192fbd9845fa2ce3880fdc444fdee",
+      "commit": "e754131dd9d8c7f6f0b4e7ab138e2cb31aaf9dea",
+      "updated": "2026-12-31T12:38:08+08:00",
       "native_modules": []
     },
     {
