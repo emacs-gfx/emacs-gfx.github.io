@@ -37,7 +37,7 @@
     },
     {
       "name": "egaf-market",
-      "version": "0.2.19",
+      "version": "0.2.20",
       "summary": "Multi-market F5/F9 research, screener & charting workstation",
       "requirements": [
         [
@@ -64,12 +64,12 @@
         "gui",
         "graphics"
       ],
-      "file": "egaf-market-0.2.19.tar",
+      "file": "egaf-market-0.2.20.tar",
       "files": 36,
-      "size": 3123200,
-      "sha256": "f5d7c3174e9adadf726ac0e590323c3b557da1eb0fae70cec00daaf73bb47a60",
-      "commit": "b99f1dfe80830e44b6019d4db80cc499ae3bae04",
-      "updated": "2027-01-01T22:30:32+08:00",
+      "size": 3143680,
+      "sha256": "a792ef60707a37023c1a0841a2902dc08ccc584c048ed4fc6c39d582db8e843e",
+      "commit": "f22c3c1e86f627faed15f16dd0642748a6be5b3a",
+      "updated": "2027-01-02T00:36:46+08:00",
       "native_modules": []
     },
     {
