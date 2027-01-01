@@ -4,7 +4,7 @@
   "packages": [
     {
       "name": "egaf",
-      "version": "0.1.38",
+      "version": "0.1.39",
       "summary": "Emacs Graphical Application Framework over EGFX",
       "requirements": [
         [
@@ -27,17 +27,17 @@
         "framework",
         "tools"
       ],
-      "file": "egaf-0.1.38.tar",
+      "file": "egaf-0.1.39.tar",
       "files": 35,
       "size": 2273280,
-      "sha256": "f377e503e22ba7c2f32f9fc5b7f1b1344388dab960c52007ace0dec8739a9339",
-      "commit": "",
-      "updated": "",
+      "sha256": "e44a82c989b577074324189819449b3de836f5be55837a4f63054240d0ea018a",
+      "commit": "b99f1dfe80830e44b6019d4db80cc499ae3bae04",
+      "updated": "2027-01-01T22:30:32+08:00",
       "native_modules": []
     },
     {
       "name": "egaf-market",
-      "version": "0.2.18",
+      "version": "0.2.19",
       "summary": "Multi-market F5/F9 research, screener & charting workstation",
       "requirements": [
         [
@@ -50,7 +50,7 @@
         ],
         [
           "egaf",
-          "0.1.38"
+          "0.1.39"
         ]
       ],
       "url": "https://github.com/emacs-gfx/egaf-market",
@@ -64,12 +64,12 @@
         "gui",
         "graphics"
       ],
-      "file": "egaf-market-0.2.18.tar",
+      "file": "egaf-market-0.2.19.tar",
       "files": 36,
-      "size": 3112960,
-      "sha256": "c401a14a548e84386439484c325176671042b1a7213c7ee20c09349151da61d8",
-      "commit": "",
-      "updated": "",
+      "size": 3123200,
+      "sha256": "f5d7c3174e9adadf726ac0e590323c3b557da1eb0fae70cec00daaf73bb47a60",
+      "commit": "b99f1dfe80830e44b6019d4db80cc499ae3bae04",
+      "updated": "2027-01-01T22:30:32+08:00",
       "native_modules": []
     },
     {
@@ -109,8 +109,8 @@
       "files": 7,
       "size": 153600,
       "sha256": "a6766ad976f24713bc56dfef8df56ebc634bd58f6481b2dec0c073e8a3430222",
-      "commit": "",
-      "updated": "",
+      "commit": "a51e8b6d1d5b78ecb7e775c34f9026aa26540efb",
+      "updated": "2026-12-31T13:04:50+08:00",
       "native_modules": []
     },
     {
@@ -146,8 +146,8 @@
       "files": 7,
       "size": 143360,
       "sha256": "b43996d6874fdf695911a662aa96e17310750782b8dab76085e7c2e6a75e5723",
-      "commit": "",
-      "updated": "",
+      "commit": "a51e8b6d1d5b78ecb7e775c34f9026aa26540efb",
+      "updated": "2026-12-31T13:04:50+08:00",
       "native_modules": []
     },
     {
@@ -182,8 +182,8 @@
       "files": 10,
       "size": 778240,
       "sha256": "1db8bc1d74b54a9e13da1413984e4b0fca9819bdd027c430d09c575ff01439ef",
-      "commit": "",
-      "updated": "",
+      "commit": "c7c2e03a4eb2571c15c83affa1dfbd8bc564fab6",
+      "updated": "2027-01-01T17:16:36+08:00",
       "native_modules": []
     },
     {
@@ -220,8 +220,8 @@
       "files": 11,
       "size": 737280,
       "sha256": "c345ff876b0952a31d03c8f2948f5128154205ef629f4d0d6305da19bb6795c3",
-      "commit": "",
-      "updated": "",
+      "commit": "c7c2e03a4eb2571c15c83affa1dfbd8bc564fab6",
+      "updated": "2027-01-01T17:16:36+08:00",
       "native_modules": []
     },
     {
@@ -258,8 +258,8 @@
       "files": 11,
       "size": 1095680,
       "sha256": "82d44981fdfe984f1a0816daaaf9d6fab4d1291c6d554abc9d73059a83cb42bb",
-      "commit": "",
-      "updated": "",
+      "commit": "c7c2e03a4eb2571c15c83affa1dfbd8bc564fab6",
+      "updated": "2027-01-01T17:16:36+08:00",
       "native_modules": []
     },
     {
@@ -296,8 +296,8 @@
       "files": 13,
       "size": 389120,
       "sha256": "bef9ac351969f25eebe762a9cae6eb3216b30ce49d0ec494356b875dbf9d64b0",
-      "commit": "",
-      "updated": "",
+      "commit": "c7c2e03a4eb2571c15c83affa1dfbd8bc564fab6",
+      "updated": "2027-01-01T17:16:36+08:00",
       "native_modules": []
     },
     {
@@ -324,8 +324,8 @@
       "files": 71,
       "size": 1976320,
       "sha256": "1c22151d23378c6e4a83205e4bddd15e7cd1cc1b7046fc102318b458472a07d9",
-      "commit": "",
-      "updated": "",
+      "commit": "c7c2e03a4eb2571c15c83affa1dfbd8bc564fab6",
+      "updated": "2027-01-01T17:16:36+08:00",
       "native_modules": [
         {
           "name": "egfx-core",
@@ -388,8 +388,8 @@
       "files": 35,
       "size": 5120000,
       "sha256": "bd1a321f0fd43d4d323e572e8abe051e085b9db14ad42aa39f53d6d1f3c59897",
-      "commit": "",
-      "updated": "",
+      "commit": "b71f6c75aa47ac8f3b608507332ef99032a73599",
+      "updated": "2026-12-27T10:54:29+08:00",
       "native_modules": []
     },
     {
@@ -415,8 +415,8 @@
       "files": 12,
       "size": 337920,
       "sha256": "d6e684b67cc19abc57352b3c0011333eaeb0180df24eb0346ed8086f32bb85a5",
-      "commit": "",
-      "updated": "",
+      "commit": "cbcbd80d2df290c636a537d5b4fe8c6e5dade7c7",
+      "updated": "2026-12-18T20:15:44+08:00",
       "native_modules": [
         {
           "name": "egfx-audio-native",
@@ -467,8 +467,8 @@
       "files": 11,
       "size": 245760,
       "sha256": "143ccef564e224889b6baa377b1c2773cfa733a5ce7ff812cba7c1a3a43c614a",
-      "commit": "",
-      "updated": "",
+      "commit": "226b0d08bdd1f6cfdecb31a87ae0f6e3323b12c2",
+      "updated": "2027-01-01T15:59:43+08:00",
       "native_modules": [
         {
           "name": "egfx-bevy-native",
@@ -515,8 +515,8 @@
       "files": 71,
       "size": 5488640,
       "sha256": "57e4dbe434b8ae470e7e93dbf58103d6985739b5e3e364d22745f62a0f02a824",
-      "commit": "",
-      "updated": "",
+      "commit": "226b0d08bdd1f6cfdecb31a87ae0f6e3323b12c2",
+      "updated": "2027-01-01T15:59:43+08:00",
       "native_modules": [
         {
           "name": "egfx-browser-webview",
@@ -587,8 +587,8 @@
       "files": 191,
       "size": 1884160,
       "sha256": "f73b57410f15083a785c497720cddccbb22617bbe496d097c316d5f0c31f3aa6",
-      "commit": "",
-      "updated": "",
+      "commit": "cbcbd80d2df290c636a537d5b4fe8c6e5dade7c7",
+      "updated": "2026-12-18T20:15:44+08:00",
       "native_modules": [
         {
           "name": "egfx-doom-native",
@@ -639,8 +639,8 @@
       "files": 25,
       "size": 430080,
       "sha256": "cd93098d50854347ecb4cb164335bae34140066ebb1338d84848c92d71161a7b",
-      "commit": "",
-      "updated": "",
+      "commit": "4fd117ed5918d387cd880fea3ef70c277771f1fc",
+      "updated": "2026-12-16T17:09:06+08:00",
       "native_modules": []
     },
     {
@@ -672,8 +672,8 @@
       "files": 14,
       "size": 296960,
       "sha256": "5a2eb3e831771cf58dd271381c619c5437258e2bef16ffd2dcab691793744102",
-      "commit": "",
-      "updated": "",
+      "commit": "226b0d08bdd1f6cfdecb31a87ae0f6e3323b12c2",
+      "updated": "2027-01-01T15:59:43+08:00",
       "native_modules": [
         {
           "name": "egfx-meshd",
@@ -720,8 +720,8 @@
       "files": 14,
       "size": 686080,
       "sha256": "3056bffa658fb60731f21f78e8abfff621a6292c45f7779867363760382e3492",
-      "commit": "",
-      "updated": "",
+      "commit": "a51e8b6d1d5b78ecb7e775c34f9026aa26540efb",
+      "updated": "2026-12-31T13:04:50+08:00",
       "native_modules": [
         {
           "name": "egfx-retro-native",
@@ -768,8 +768,8 @@
       "files": 121,
       "size": 1474560,
       "sha256": "0d2dc562bfb368803740cc844554c18cb162961192a90238d73065bf8344f934",
-      "commit": "",
-      "updated": "",
+      "commit": "cbcbd80d2df290c636a537d5b4fe8c6e5dade7c7",
+      "updated": "2026-12-18T20:15:44+08:00",
       "native_modules": [
         {
           "name": "egfx-tyrian-native",
@@ -813,8 +813,8 @@
       "files": 19,
       "size": 296960,
       "sha256": "48eb20ed298c5acaead88481a8357912409424f5db057bbdfcd0d05825a34ccb",
-      "commit": "",
-      "updated": "",
+      "commit": "226b0d08bdd1f6cfdecb31a87ae0f6e3323b12c2",
+      "updated": "2027-01-01T15:59:43+08:00",
       "native_modules": [
         {
           "name": "egfx-wgpu-native",
@@ -862,8 +862,8 @@
       "files": 14,
       "size": 276480,
       "sha256": "cef7007f80ef9022f6721fcdf547a0a28a58cfaadfb25ea8e26fe5ae4ace8d3f",
-      "commit": "",
-      "updated": "",
+      "commit": "9f70825719513c3cb1d6c848c70c6165d365b677",
+      "updated": "2026-12-28T01:03:52+08:00",
       "native_modules": []
     },
     {
@@ -899,8 +899,8 @@
       "files": 13,
       "size": 573440,
       "sha256": "b30b31f49a4adc6bf97f7162817afb67ebe1cf0739dbf308722be3897f957b64",
-      "commit": "",
-      "updated": "",
+      "commit": "c7c2e03a4eb2571c15c83affa1dfbd8bc564fab6",
+      "updated": "2027-01-01T17:16:36+08:00",
       "native_modules": []
     }
   ]
