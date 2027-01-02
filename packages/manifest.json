@@ -4,7 +4,7 @@
   "packages": [
     {
       "name": "egaf",
-      "version": "0.1.42",
+      "version": "0.1.43",
       "summary": "Emacs Graphical Application Framework over EGFX",
       "requirements": [
         [
@@ -27,10 +27,10 @@
         "framework",
         "tools"
       ],
-      "file": "egaf-0.1.42.tar",
+      "file": "egaf-0.1.43.tar",
       "files": 35,
-      "size": 2304000,
-      "sha256": "a90f0bb6b31d0c9f0092bf3de7c76cd22bed2e2e7c971b5aa42a757a62ea2825",
+      "size": 2314240,
+      "sha256": "f12a78b586d8147a931d0ba6a61220be61d3f04d9753f53bf1de402bf6ad3f75",
       "commit": "",
       "updated": "",
       "native_modules": []
@@ -226,7 +226,7 @@
     },
     {
       "name": "egaf-telegram",
-      "version": "0.1.8",
+      "version": "0.1.9",
       "summary": "Declarative GPU Telegram Desktop client for Emacs",
       "requirements": [
         [
@@ -235,11 +235,11 @@
         ],
         [
           "egfx",
-          "0.2.42"
+          "0.2.43"
         ],
         [
           "egaf",
-          "0.1.41"
+          "0.1.43"
         ]
       ],
       "url": "https://github.com/emacs-gfx/egaf-telegram",
@@ -254,10 +254,10 @@
         "gui",
         "egaf"
       ],
-      "file": "egaf-telegram-0.1.8.tar",
-      "files": 11,
-      "size": 1146880,
-      "sha256": "eb880cf0acca9d78b5484b742a85fb3e889ed15ab3e6c1a588a1d6168090d866",
+      "file": "egaf-telegram-0.1.9.tar",
+      "files": 12,
+      "size": 1331200,
+      "sha256": "ebc6d7aa175333fbb008ac15caa3762f28b2e9418b47c2ec545ef3cbc84dadc5",
       "commit": "",
       "updated": "",
       "native_modules": []
