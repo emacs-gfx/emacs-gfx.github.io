@@ -302,7 +302,7 @@
     },
     {
       "name": "egfx",
-      "version": "0.2.40",
+      "version": "0.2.41",
       "summary": "Pure-Elisp hardware-accelerated canvas and graphics engine for Emacs",
       "requirements": [
         [
@@ -320,10 +320,10 @@
         "gpu",
         "tools"
       ],
-      "file": "egfx-0.2.40.tar",
+      "file": "egfx-0.2.41.tar",
       "files": 71,
-      "size": 1976320,
-      "sha256": "817cebc73ff321ba3a9fc3f44411eb3e283dc698b74615d370abb4aabccd6b4e",
+      "size": 1986560,
+      "sha256": "63890668f34ca2a9d4f8f28adbea920caa5910ed2390606b79742d4ceed7d474",
       "commit": "",
       "updated": "",
       "native_modules": [
@@ -434,7 +434,7 @@
     },
     {
       "name": "egfx-bevy",
-      "version": "0.1.31",
+      "version": "0.1.32",
       "summary": "Prism Orbit 3D Bevy 0.15 ECS game & live Emacs ECS editor",
       "requirements": [
         [
@@ -443,11 +443,11 @@
         ],
         [
           "egfx",
-          "0.2.38"
+          "0.2.41"
         ],
         [
           "egfx-wgpu",
-          "0.1.31"
+          "0.1.32"
         ],
         [
           "egfx-game",
@@ -463,10 +463,10 @@
         "multimedia",
         "gpu"
       ],
-      "file": "egfx-bevy-0.1.31.tar",
+      "file": "egfx-bevy-0.1.32.tar",
       "files": 11,
       "size": 245760,
-      "sha256": "143ccef564e224889b6baa377b1c2773cfa733a5ce7ff812cba7c1a3a43c614a",
+      "sha256": "576382d38b847c76f8183a586b48597b7e11a1427ea094d366d3de84bca59b8a",
       "commit": "",
       "updated": "",
       "native_modules": [
@@ -486,7 +486,7 @@
     },
     {
       "name": "egfx-browser",
-      "version": "0.8.38",
+      "version": "0.8.39",
       "summary": "Cross-platform native WebView browser for Emacs",
       "requirements": [
         [
@@ -495,11 +495,11 @@
         ],
         [
           "egfx",
-          "0.2.38"
+          "0.2.41"
         ],
         [
           "egaf",
-          "0.1.36"
+          "0.1.40"
         ]
       ],
       "url": "https://github.com/emacs-gfx/egfx-browser",
@@ -511,10 +511,10 @@
         "web",
         "tools"
       ],
-      "file": "egfx-browser-0.8.38.tar",
+      "file": "egfx-browser-0.8.39.tar",
       "files": 71,
-      "size": 5488640,
-      "sha256": "57e4dbe434b8ae470e7e93dbf58103d6985739b5e3e364d22745f62a0f02a824",
+      "size": 5498880,
+      "sha256": "a65de66cfeef1c6bdcc1ee1f30fc4bbc5c3b9fd30f91f430d5a50b1df06f3981",
       "commit": "",
       "updated": "",
       "native_modules": [
@@ -645,7 +645,7 @@
     },
     {
       "name": "egfx-mesh",
-      "version": "0.1.28",
+      "version": "0.1.29",
       "summary": "Multi-machine P2P persistent terminal, VFS & Agent runtime",
       "requirements": [
         [
@@ -654,7 +654,7 @@
         ],
         [
           "egfx",
-          "0.2.38"
+          "0.2.41"
         ]
       ],
       "url": "https://github.com/emacs-gfx/emacs-gfx",
@@ -668,10 +668,10 @@
         "files",
         "tools"
       ],
-      "file": "egfx-mesh-0.1.28.tar",
+      "file": "egfx-mesh-0.1.29.tar",
       "files": 14,
       "size": 296960,
-      "sha256": "5a2eb3e831771cf58dd271381c619c5437258e2bef16ffd2dcab691793744102",
+      "sha256": "620137570edcd77ba28786e72f7b4e78311150edcaac35398ac7b6f42c4e308e",
       "commit": "",
       "updated": "",
       "native_modules": [
@@ -787,7 +787,7 @@
     },
     {
       "name": "egfx-wgpu",
-      "version": "0.1.31",
+      "version": "0.1.32",
       "summary": "Zero-copy Rust wgpu direct-GPU & WGSL bridge for Emacs",
       "requirements": [
         [
@@ -796,7 +796,7 @@
         ],
         [
           "egfx",
-          "0.2.38"
+          "0.2.41"
         ]
       ],
       "url": "https://github.com/emacs-gfx/egfx-wgpu",
@@ -809,10 +809,10 @@
         "gpu",
         "tools"
       ],
-      "file": "egfx-wgpu-0.1.31.tar",
+      "file": "egfx-wgpu-0.1.32.tar",
       "files": 19,
       "size": 296960,
-      "sha256": "48eb20ed298c5acaead88481a8357912409424f5db057bbdfcd0d05825a34ccb",
+      "sha256": "1eadbc81ece33d1e36dc523eefc236e832739a0bd0705a0060fb1c257e4ac3d0",
       "commit": "",
       "updated": "",
       "native_modules": [
